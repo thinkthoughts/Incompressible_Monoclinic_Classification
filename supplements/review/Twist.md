@@ -9,9 +9,11 @@ This is a mathematical source review of the frozen definitions, statements and p
 In `Base/Cartesian.lean` lines 16–41 and 102–135 the two smooth fields are defined on ambient real three-space, with smoothness, unit lengths and orthogonality required on the same nonempty open patch. The normal is their ordered cross product. Each test is curl of row divergence equal to zero, applied to uu, vv or the **sum** of the two mixed dyads. This is local pressure compatibility. A global primitive on a multiply connected patch would be an extra assumption. Restriction keeps the fields and hence the three differential tests.
 
 I compared the connection rows against Appendix F, lines 13–23. The three angular entries per walk are n·∂v, −n·∂u and v·∂u. They give the positive cross product in the frame equation. In the normal components of the three forces this gives −x₁, x₃ and x₀−x₄. Consequently
-\[
-  \tau=-x_0-x_4,\qquad K=-x_1-x_3+i(x_0-x_4).
-\]
+
+```math
+\tau=-x_0-x_4,\qquad K=-x_1-x_3+i(x_0-x_4).
+```
+
 See `Twist/Connection.lean` lines 13–50, `Twist/FrameLaws.lean` lines 118–163 and `Twist/Shear.lean` lines 10–65. A common rotation by θ multiplies K by exp(−2iθ).
 
 Two direct calibration checks on patches away from the axis distinguish the tangential reading J from K. For u = eᵣ and v = eθ, the only nonzero connection entry is x₅ = 1/r. The forces are eᵣ/r, −eᵣ/r and 2eθ/r. Thus J = 2/r and K = 0. For u = eθ and v = e_z, the only nonzero entry is x₁ = 1/r. The first force is −grad log r and the other two vanish, giving J = 0 and K = −1/r. Both frames pass all three curl tests and have τ = 0. These also check the factor of two in the mixed term in `sections/05_frame.tex` lines 67–73 and 291–308.
@@ -21,10 +23,12 @@ Two direct calibration checks on patches away from the axis distinguish the tang
 Theorem 32.1 in `sections/07_algebra.tex` lines 86–98 inherits the standing assumptions at lines 3 and 7. I recommend repeating “satisfying the three force conditions of Theorem 28.1” in its statement. The formal component theorem requires exactly these tests together with nonvanishing twist and shear on the patch.
 
 Here is an independent check of the consequence of omitting the tests. In fixed coordinates put
-\[
- \alpha=x+(x^2+y^2+z^2)/2,\qquad u=e_x,\qquad
- v=\cos\alpha\,e_y+\sin\alpha\,e_z .
-\]
+
+```math
+\alpha=x+(x^2+y^2+z^2)/2,\qquad u=e_x,\qquad
+v=\cos\alpha\thinspace e_y+\sin\alpha\thinspace e_z .
+```
+
 Then n = u × v and the three connection rows are (∂ᵢα, 0, 0) with derivatives along u, v, n. At the origin X = diag(1,0,0), so τ = −1 and K = i. Both remain nonzero nearby. The spatial Jacobian of (x₀,x₃,x₆) at the origin is the identity because the derivatives of v and n are perpendicular to grad α there. The fourth reading x₁ is identically zero before changing phase, and its phase derivative is x₄−x₀ = −1. These four outputs therefore have real rank four, even at fixed scale. Their open image precludes dimension at most three on every component by the polynomial argument below. For the mixed force, its x component is −sin(α) αᵧ + cos(α) α_z and its y component is −sin(α) αₓ. Their cross derivatives give z component of curl equal to −1 at the origin. This example checks the scope of the wording. It poses no conflict with the tested theorem.
 
 ## Shear-free twist and the measured family
@@ -50,9 +54,11 @@ The graph is finite on that open set and has the same fraction field. `SorrelBui
 **stationary.** `SliceMinimum.lean` lines 87–139 takes a minimal stable quotient away from the vertex at K₊ = 2i. The residual field R = 2E+Z, projected walks Yᵢ and pressure bracket equations descend. The remaining span condition is proved in `MinimalSpan.lean` lines 12–24, `AffineSpan.lean` lines 14–38 and `ProjectionSpan.lean` lines 45–57 using contractions and a finite projection. Its premise asks for some nonzero projected walk. `StationaryCut.lean` lines 36–79 proves existence of a nonvertex character and at every such character the identities Yᵢ = rᵢR on all ring elements. `StationaryFibre.lean` lines 187–207 discharges the span condition, then lines 271–389 use the ordinary and opposite-shear exclusions to reach the boundary table. In particular, lines 284–317 handle the zero-spin specialization of type I separately before using the nonzero-spin exclusion. Type II has its own test. This addresses the stationary conclusion of H.11 through an algebraic argument.
 
 **ordinaryCut.** Appendix H, lines 736–780 requires a specific order. Form the 17 commutator rows before restricting to x₀ = 1, x₁ = 0. Keep the nine q and five r entries with the seven centered x entries. In the ordinary local presentation the extra inverse is 1/t, valid at t = 1. See `Twist/DirectionRows.lean` lines 31–66, `Twist/DirectionReal.lean` lines 10–16 and `SignedModel.lean` lines 15–70. At 1009 the image of i is 469, whose square is −1 by `Twist/DirectionPivot.lean` lines 11–14. The containment in `OrdinarySix.lean` lines 12–20 is
-\[
- M^6\subseteq I_{\rm pre}+(x_2-i+x_3)+M^7 .
-\]
+
+```math
+M^6\subseteq I_{\mathrm{pre}}+(x_2-i+x_3)+M^7 .
+```
+
 Differential stability is required only of the ideal before the last hyperplane. The cut is never differentiated. `LiftArithmetic.lean` lines 18–39, `OrdinaryFibre.lean` lines 23–35 and `LiftComponent.lean` lines 42–55 connect the special fibre to the marked section in characteristic zero. `OrdinaryHeight.lean` lines 18–36 supplies the closed rows and the remaining carry tests, bounding height by three. This verifies the needed consequence with one prime. It leaves the separate printed dimension counts and second run at 1013 outside this claim.
 
 ## Boundary lifts and the return to the same component

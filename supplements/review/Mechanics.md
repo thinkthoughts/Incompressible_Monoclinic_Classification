@@ -30,12 +30,12 @@ The 164-monomial result follows by expanding these rows in weakly ordered monomi
 The paper invokes the smooth local case in `02b_classification.tex:7–37` and identifies the upstream use of Morrey regularity. `J/RavelClassification.lean:350–359` asks for the following forward implication.
 
 1. Take a smooth chart with smooth inverse on open sets, positive orientation throughout and unit determinant near the material base.
-2. For each smooth law on an open set containing the base pair $(\operatorname{tr}B,\operatorname{tr}\operatorname{adj}B)$, require a current neighborhood with readings in that set and differentiable pressure satisfying $\operatorname{div}(2W_1 B-2W_2\operatorname{adj}B)=\nabla p$.
+2. For each smooth law on an open set containing the base pair $(\mathrm{tr}\thinspace B,\mathrm{tr}\thinspace \mathrm{adj}\thinspace B)$, require a current neighborhood with readings in that set and differentiable pressure satisfying $\mathrm{div}(2W_1 B-2W_2\mathrm{adj}\thinspace B)=\nabla p$.
 3. Obtain a single family, fixed motions $g,h$, a connected open material neighborhood $N$ of the base and a connected open regular parameter set $T$. The reference development through $g$ is injective on $T$, lands in $N$ and has dense image there. The actual placement agrees with the current development through $h$ for every parameter. The image may omit the base.
 
 See `M/EricksenStatement.lean:27–68,90–145`. This precise chart conclusion and the smooth-law quantifier need comparison with any proposed outside proof. The separate `incompressible` and `necessity` at lines 70–75 and 151 quantify over $C^3$ laws. A result demanding equilibrium for that larger class in its hypotheses would require a bridge from the smooth-law premise. The earlier six-test formulation is also distinct. No such substitutions are needed to read the final conditional theorem.
 
-`M/SmoothRestriction.lean:15–70` projects the law domain, uses $\operatorname{adj}B=B^{-1}$ at unit determinant and obtains stress equality on an open set before taking divergence. `M/ListedNormal.lean:16–45` derives matching determinant signs for the motions. `M/ListedCanonical.lean:44` transports the two fields together. `J/RegularTests.lean:15–69` extends the finite curls by continuity across the omitted set. For accepted nonaffine markings `J/ObservedGerm.lean:20–38` subsequently obtains a smaller full chart. This extra conclusion is downstream of the material argument.
+`M/SmoothRestriction.lean:15–70` projects the law domain, uses $\mathrm{adj}\thinspace B=B^{-1}$ at unit determinant and obtains stress equality on an open set before taking divergence. `M/ListedNormal.lean:16–45` derives matching determinant signs for the motions. `M/ListedCanonical.lean:44` transports the two fields together. `J/RegularTests.lean:15–69` extends the finite curls by continuity across the omitted set. For accepted nonaffine markings `J/ObservedGerm.lean:20–38` subsequently obtains a smaller full chart. This extra conclusion is downstream of the material argument.
 
 ## The actual pair on the actual map
 
@@ -63,7 +63,7 @@ For an unknown map, `J/SmoothBody.lean:124–157` and `J/RavelClassification.lea
 
 At unit left strain throughout a ball, `M/RigidMap.lean:14–58` gives a proper rigid motion. At fixed signed opening the three tests on the squares of $N_1,N_2,N_1+N_2$ suffice (`J/FrameCriterion.lean:10`). With variable opening the first six readings are constant and the final two equal $q^2$. Obliquity permits cancellation of $2q$. The Gram curls must hold, the gradient of $q$ must be normal and the three forces must be normal where this gradient is nonzero (`J/CommonBall.lean:33–103`, `J/RegularFrame.lean:52`).
 
-`J/FrameConclusion.lean:10` supplies the Euclidean result. Its converse uses the drawings alone. The older `PlateauAtlas` criterion includes an extra test. `Z/LiteralScalar.lean:42–160` makes the opening a plane or radius profile in P or R and constant in Q. `J/Inclinations.lean:16,46` and `J/RigidRow.lean:13–61` restore the second arrow $q u+\sqrt{1-q^2}\,v$ and pull both arrows back through the proper motion. `J/RigidRowPressure.lean:29–73` gives the return direction.
+`J/FrameConclusion.lean:10` supplies the Euclidean result. Its converse uses the drawings alone. The older `PlateauAtlas` criterion includes an extra test. `Z/LiteralScalar.lean:42–160` makes the opening a plane or radius profile in P or R and constant in Q. `J/Inclinations.lean:16,46` and `J/RigidRow.lean:13–61` restore the second arrow $q u+\sqrt{1-q^2}\thinspace v$ and pull both arrows back through the proper motion. `J/RigidRowPressure.lean:29–73` gives the return direction.
 
 ## Independent checks and index cautions
 

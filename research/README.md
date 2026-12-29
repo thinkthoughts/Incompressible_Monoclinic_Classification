@@ -5,9 +5,11 @@ The [reading copy](Monoclinic_44_Laws.pdf) opens with a key to the eight reading
 ## Reproduce Table 6
 
 [laws44.tsv](laws44.tsv) has one row per law. Read the first entry as an integer degree $m$ and the next eight as an integer vector $c$ in the column order $(1,2,4,5,6,7,8,9)$. Use
-$$
+
+```math
 W(y)=\frac{(c\cdot y)^m}{m!}.
-$$
+```
+
 In particular the final row means $(y_1+3y_4+3y_6+3y_9)^2/2$. Check the entire ball for each row. The centre used to isolate a cubic is a constant linear combination of the tested laws up to an additive constant in the energy. No specimen-dependent choice of additional tests is required.
 
 Run from the root of the extracted package with Python assertions enabled.

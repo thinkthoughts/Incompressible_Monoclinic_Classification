@@ -1,0 +1,17 @@
+Mono.Audit.collisionExample : Mono.Incidence.Family ℕ
+def Mono.Audit.collisionExample : Mono.Incidence.Family ℕ :=
+{ C := Unit, fibre := fun x => Bool,
+  record := fun x x => { state := { x := fun x => 0, q := fun x => 0, r := fun x => 0 }, w := 0 },
+  fullDim := fun x => 2, sliceDim := fun x => 0, incoming := fun x x => False }
+'Mono.Audit.collisionExample' does not depend on any axioms
+Mono.Audit.distinct_lifts_same_record :
+  ∃ p q, p ≠ q ∧ Mono.Audit.collisionExample.record () p = Mono.Audit.collisionExample.record () q
+theorem Mono.Audit.distinct_lifts_same_record : ∃ p q,
+  p ≠ q ∧ Mono.Audit.collisionExample.record () p = Mono.Audit.collisionExample.record () q :=
+Exists.intro false
+  (Exists.intro true
+    ⟨fun h =>
+      Eq.casesOn (motive := fun a t => true = a → HEq h t → False) h (fun h_1 => Bool.noConfusion h_1) (Eq.refl true)
+        (HEq.refl h),
+      rfl⟩)
+'Mono.Audit.distinct_lifts_same_record' does not depend on any axioms

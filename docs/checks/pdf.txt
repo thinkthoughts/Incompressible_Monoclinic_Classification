@@ -1,0 +1,21 @@
+No unresolved references or destinations, duplicate labels, overfull boxes or missing glyphs in compiler log.
+350 printed page numbers checked. All pages rendered without raster artwork. Text and ink margins passed. 513 outline entries, 1990 resolved internal links, 99 numbered figures and 50 tables.
+4 contents pages. Each appendix needs an entry, a live link, an opening statement and its own roadmap in its opening sequence.
+A  opening 135  roadmap 136
+B  opening 139  roadmap 140
+C  opening 143  roadmap 144
+D  opening 146  roadmap 147
+E  opening 166  roadmap 167
+F  opening 175  roadmap 176
+G  opening 179  roadmap 180
+H  opening 192  roadmap 193
+I  opening 214  roadmap 215
+J  opening 274  roadmap 275
+K  opening 324  roadmap 325
+L  opening 336  roadmap 337
+Source includes 37 local result tables, 28 guides. No unwrapped artwork or tabular inputs detected.
+All identifiers, predecessor positions, roadmap placements and caption pages agree.
+Output routine, including local and appendix maps: {'bottom': 118, 'top': 59}
+110 technical equation tags in the print text.
+All indexed technical equation tags are distinct. These checks are editorial and do not prove the mathematics.
+177 measured boxes on 151 pages. No body text precedes a top stack or follows a bottom stack.

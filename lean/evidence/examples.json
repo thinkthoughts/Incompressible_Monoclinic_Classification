@@ -1,0 +1,17 @@
+{
+ "exit": 0,
+ "command": [
+  "lean",
+  "-j1",
+  "-s",
+  "131072",
+  "--stdin"
+ ],
+ "seconds": 781.6268365383148,
+ "peak_rss_kb": 3215832,
+ "query_sha256": "567e34f0026d2cdfa30c23ccc4fe15cfdc6362177d723e843aa8841c619ad4c3",
+ "cmds": "#check Mono.Audit.collisionExample\n#print Mono.Audit.collisionExample\n#print axioms Mono.Audit.collisionExample\n#check Mono.Audit.distinct_lifts_same_record\n#print Mono.Audit.distinct_lifts_same_record\n#print axioms Mono.Audit.distinct_lifts_same_record\n",
+ "output_sha256": "672c02bc5b221e736f92b064c0a6aa08d267b70795708ddf5b968fc7a0ddecef",
+ "examples_sha256": "259a6cb1169c03a36295578941e2aa0d7a54403e92dd375104074eb4aaee40c0",
+ "stock_group1_sha256": "e8b96ba836d7b527080e7eee87d14ee00b97b9e73068f459faefd4b6e81df73e"
+}

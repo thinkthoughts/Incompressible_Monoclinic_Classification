@@ -1,0 +1,74 @@
+% Merge-ready TikZ picture. Requires tikz and arrows.meta, calc, positioning, fit.
+% The figure uses the same subdued geometry/algebra palette as the manuscript.
+\begingroup
+\definecolor{monoTeal}{HTML}{24555C}
+\definecolor{monoNavy}{HTML}{253C4B}
+\definecolor{monoWash}{HTML}{EDF2F3}
+\definecolor{monoGeom}{HTML}{65547F}
+\definecolor{monoAlg}{HTML}{7C4D23}
+\begin{tikzpicture}[
+  x=1cm,y=1cm,
+  base/.style={rounded corners=3pt,draw=monoTeal!65,fill=monoWash,
+    line width=.55pt,align=center,inner xsep=5pt,inner ysep=5pt,
+    outer sep=0pt,font=\fontsize{9.4}{11.1}\selectfont,text=monoNavy},
+  wide/.style={base,text width=14.5cm},
+  rightbox/.style={base,text width=9.05cm},
+  geom/.style={rightbox,draw=monoGeom!75,fill=monoGeom!5},
+  alg/.style={base,draw=monoAlg!76,fill=monoAlg!5,text width=4.25cm},
+  arrow/.style={-{Stealth[length=3.8pt,width=3.8pt]},draw=monoTeal!90!black,line width=.65pt,shorten <=1.4pt,shorten >=1.5pt},
+  line/.style={draw=monoTeal!90!black,line width=.65pt}
+]
+\node[wide] (start) at (0,0) {\textbf{Universal equilibrium of an undeformed monoclinic solid}\\
+  At constant mutual angle, three curl-divergence constraints on the material directions.};
+\node[wide,below=13pt of start] (normal) {\textbf{Geometry of the material normal}\\
+  Twist determines whether material surfaces exist.\\Shear further distinguishes the cases.};
+\draw[arrow] (start)--(normal);
+
+% The right-hand branch records the excursion from differential to algebraic geometry.
+\coordinate (rightaxis) at (2.65,0);
+\node[rightbox,anchor=north] (state) at ([yshift=-13pt]normal.south -| rightaxis) {
+  \textbf{Nonzero twist and nonzero shear}\\
+  Complex closure of the frame measurements\\(23 coordinates, with scale and phase varied).};
+\draw[arrow] (state.north |- normal.south)--(state.north);
+\node[geom,below=13pt of state] (projective) {
+  \textbf{Projective geometry and topology}\\
+  Normalize the variety and restore regular motions.\\Positive scale bundle forces a stationary orbit.};
+\node[geom,below=13pt of projective] (dynamics) {
+  \textbf{Dynamics on the algebraic variety}\\
+  Stationary configurations and connecting curves;\\incidence and multiplicity of branches.};
+\draw[arrow] (state)--(projective);
+\draw[arrow] (projective)--(dynamics);
+\node[alg,anchor=north] (contract) at ([xshift=-2.36cm,yshift=-13pt]dynamics.south) {
+  \textbf{Contracting contact}\\
+  Positive grading;\\normal cone along a curve;\\pressure divisor.};
+\node[alg,anchor=north] (nilpotent) at ([xshift=2.36cm,yshift=-13pt]dynamics.south) {
+  \textbf{Nilpotent contact}\\
+  Weighted degeneration;\\limiting dynamics;\\orders of departure.};
+\node[fit=(contract)(nilpotent),inner sep=0pt] (contacts) {};
+\draw[arrow] (contract.north |- dynamics.south)--(contract.north);
+\draw[arrow] (nilpotent.north |- dynamics.south)--(nilpotent.north);
+\node[rightbox,anchor=north,draw=monoAlg!76,fill=monoAlg!5] (dim) at ([yshift=-13pt]contacts.south -| rightaxis){
+  \textbf{Algebraic rigidity}\\
+  Complex dimension at most one on the quotient;\\at most three with scale and phase retained.};
+\draw[arrow] (contract.south)--(contract.south |- dim.north);
+\draw[arrow] (nilpotent.south)--(nilpotent.south |- dim.north);
+\node[rightbox,below=13pt of dim,fill=monoTeal!11,draw=monoTeal] (return) {
+  \textbf{Return to Euclidean geometry}\\
+  Recover two similarities with independent\\spatial velocities by transport of kernel relations.\\Their coexistence is impossible in this case.};
+\draw[arrow] (dim)--(return);
+
+% Direct branch is deliberately centered in the space between case division and classification.
+\node[wide,anchor=north,fill=monoTeal!11,draw=monoTeal,line width=.8pt] (result) at ([yshift=-13pt]return.south -| start.center) {
+  \textbf{Geometric rigidity and classification}\\
+  Integrable material planes with straight normal trajectories;\\parallel planes with profiles or polar markings; coaxial cylinders with radial profiles.};
+\draw[arrow] (return.south)--(return.south |- result.north);
+\coordinate (leftaxis) at (-4.95,0);
+\coordinate (mid) at ($(normal.south)!0.5!(result.north)$);
+\node[base,text width=4.4cm,fill=monoGeom!5,draw=monoGeom!75] (direct) at (leftaxis |- mid) {
+  \textbf{Case-dependent geometry}\\
+  Zero twist: pressure grids,\\surface geometry,\\and straight normals.\\[2pt]
+  Twist without shear:\\exclude screw geometry.};
+\draw[arrow] (direct.north |- normal.south)--(direct.north);
+\draw[arrow] (direct.south)--(direct.south |- result.north);
+\end{tikzpicture}
+\endgroup

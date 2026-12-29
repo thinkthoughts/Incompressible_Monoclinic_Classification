@@ -1,0 +1,9 @@
+350 PDF pages. Printed numbers and PDF labels agree on 1–5, i–iv, 6–346.
+Running titles checked on all author pages and references.
+preface.tex matches the supplied source after accounting for two paragraph joins, the added sentence on placement-material layout pairs and two revised sentence openings.
+concluding-remarks.tex matches the supplied 27 December source.
+monoclinic_geometry.tex matches the supplied 27 December source.
+The definition names the placement-material layout pair and retains the local pressure qualification.
+Reference 14 links to the isotropic paper repository.
+Unnumbered closing diagram on p. 341 and reference to Figure 69 on p. 111 checked.
+The standalone title agrees across both PDFs, README, citation and license attribution.

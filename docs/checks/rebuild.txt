@@ -1,0 +1,10 @@
+Stage 056, preface wording, 29 December 2026
+A clean build in a second directory reproduced release/Monoclinic.pdf
+byte for byte with make exact in the recorded environment.
+Bytes 3949019
+SHA-256 66aaa620e6f422c7701e2aa3cc75f8565386f169c34b37cbac4f500a74b7b5c7
+See pages.txt for the independent pdfLaTeX rendering comparison.
+No historical credentials are embedded in this PDF.
+Compared with the preceding release candidate, only printed pages
+ii and iv have different content streams. The other 348 page streams,
+outline, page labels and all 689 labelled addresses agree.

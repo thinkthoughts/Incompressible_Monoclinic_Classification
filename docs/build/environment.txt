@@ -1,0 +1,21 @@
+Python 3.12.16
+pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)
+g++ (Debian 14.2.0-19) 14.2.0
+# Python 3.12
+sympy==1.14.0
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+PyMuPDF==1.26.6
+Pillow==13.0.0
+
+Reproduction of the 28 December 2026 PDF
+LaTeX2e 2024-11-01 patch level 2
+L3 programming layer 2025-01-18
+US English hyphen.tex, left and right hyphenation minima 2 and 2
+Latin Modern and AMS Type 1 fonts, supplied PDF figures and TikZ sources
+Three pdfLaTeX passes with shell escape disabled
+SOURCE_DATE_EPOCH=1798498800, FORCE_SOURCE_DATE=1, TZ=UTC
+The release writer normalizes only the pdfTeX trailer ID.
+The log records the raw typesetting. Local build paths have been shortened.
+See docs/checks/rebuild.txt for the complete release size and SHA-256.

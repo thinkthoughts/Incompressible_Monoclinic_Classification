@@ -1,0 +1,57 @@
+application	name	kind	source	line	registered_key
+§11 · Finite law test	Mono.Join.fortyfour	theorem	Mechanics/MCJoin/FortyFour.lean	12	fortyfour
+§§12–13 · Assumption, prescribed placement and nonrigid germ	Mono.Join.Classification.SmoothIsotropic	def	Mechanics/MCJoin/RavelClassification.lean	350	sec:restore
+§§12–13 · Assumption, prescribed placement and nonrigid germ	Mono.Join.prescribed_iff	theorem	Mechanics/MCJoin/Prescribed.lean	56	tab:fixed
+§§12–13 · Assumption, prescribed placement and nonrigid germ	Mono.Join.prescribed_tangents_iff	theorem	Mechanics/MCJoin/ObservedTable.lean	16	tab:fixed
+§§12–13 · Assumption, prescribed placement and nonrigid germ	Mono.Join.Classification.nonrigid_necessary	theorem	Mechanics/MCJoin/RavelClassification.lean	403	sec:restore
+§§12–13 · Assumption, prescribed placement and nonrigid germ	Mono.Join.Classification.nonrigid_converse	theorem	Mechanics/MCJoin/RavelClassification.lean	395	sec:restore
+§§12–13 · Assumption, prescribed placement and nonrigid germ	Mono.Join.Classification.nonrigid	theorem	Mechanics/MCJoin/RavelClassification.lean	407	sec:restore
+§14 · Two labeled directions and pressure neighborhoods	Mono.Join.Classification.RigidGerm	def	Mechanics/MCJoin/RavelClassification.lean	361	sec:restore
+§14 · Two labeled directions and pressure neighborhoods	Mono.Join.Classification.AffineRow	def	Mechanics/MCJoin/RavelClassification.lean	365	sec:restore
+§14 · Two labeled directions and pressure neighborhoods	Mono.Join.Classification.SectorRow	def	Mechanics/MCJoin/RavelClassification.lean	371	sec:restore
+§14 · Two labeled directions and pressure neighborhoods	Mono.Join.Classification.Atlas	def	Mechanics/MCJoin/RavelClassification.lean	375	sec:restore
+§14 · Two labeled directions and pressure neighborhoods	Mono.Join.Classification.local_atlas	theorem	Mechanics/MCJoin/RavelClassification.lean	416	sec:restore
+§14 · Two labeled directions and pressure neighborhoods	Mono.Join.Classification.atlas_converse	theorem	Mechanics/MCJoin/RavelClassification.lean	384	sec:restore
+§14 · Two labeled directions and pressure neighborhoods	Mono.Join.Classification.atlas_fixed_ball	theorem	Mechanics/MCJoin/RavelClassification.lean	390	sec:restore
+§14 · Two labeled directions and pressure neighborhoods	Mono.Join.Classification.fixed_ball_atlas	theorem	Mechanics/MCJoin/RavelClassification.lean	419	sec:restore
+§14 · Two labeled directions and pressure neighborhoods	Mono.Join.Classification.OnSubballs	def	Mechanics/MCJoin/FixedNeighborhood.lean	12	atlas
+§14 · Two labeled directions and pressure neighborhoods	Mono.Join.Classification.atlas_on_subballs	theorem	Mechanics/MCJoin/FixedNeighborhood.lean	20	atlas
+§14 · Two labeled directions and pressure neighborhoods	Mono.Join.Classification.subballs_atlas	theorem	Mechanics/MCJoin/FixedNeighborhood.lean	29	atlas
+Given current ball	Mono.Join.Classification.BodyRows	def	Mechanics/MCJoin/RavelClassification.lean	440	sec:restore
+Given current ball	Mono.Join.Classification.body_necessary	theorem	Mechanics/MCJoin/RavelClassification.lean	465	sec:restore
+Given current ball	Mono.Join.Classification.body_converse	theorem	Mechanics/MCJoin/RavelClassification.lean	458	sec:restore
+Given current ball	Mono.Join.Classification.body_atlas	theorem	Mechanics/MCJoin/RavelClassification.lean	474	sec:restore
+Given current ball	Mono.Join.Classification.experiments	theorem	Mechanics/MCJoin/RavelClassification.lean	477	sec:restore
+Given current ball	Mono.Join.Classification.all_particles	theorem	Mechanics/MCJoin/RavelClassification.lean	480	sec:restore
+Given current ball	Mono.Join.Classification.fixed_witness	theorem	Mechanics/MCJoin/RavelClassification.lean	489	sec:restore
+§28 · Euclidean and calibrated claims	Mono.Join.Classification.Drawings	def	Mechanics/MCJoin/RavelClassification.lean	298	sec:restore
+§28 · Euclidean and calibrated claims	Mono.Join.Classification.euclidean_necessary	theorem	Mechanics/MCJoin/RavelClassification.lean	317	sec:restore
+§28 · Euclidean and calibrated claims	Mono.Join.Classification.euclidean_converse	theorem	Mechanics/MCJoin/RavelClassification.lean	321	sec:restore
+§28 · Euclidean and calibrated claims	Mono.Join.Classification.euclidean	theorem	Mechanics/MCJoin/RavelClassification.lean	314	sec:restore
+§28 · Euclidean and calibrated claims	Mono.Join.Classification.frame_theorem	theorem	Mechanics/MCJoin/FrameConclusion.lean	10	rigid
+§28 · Euclidean and calibrated claims	Mono.Join.Classification.calibrated_angles	theorem	Mechanics/MCJoin/RavelClassification.lean	323	sec:restore
+§28 · Euclidean and calibrated claims	Mono.Join.Classification.rigid_criterion	theorem	Mechanics/MCJoin/RavelClassification.lean	398	sec:restore
+§28 · Euclidean and calibrated claims	Mono.Join.Classification.rigid_pressure	theorem	Mechanics/MCJoin/RavelClassification.lean	280	sec:restore
+§§31–32 and Appendices H–K · Measured component	Mono.Join.Line.fibre_endpoints	theorem	Mechanics/MCJoin/Endpoints.lean	24	s:M17
+§§31–32 and Appendices H–K · Measured component	Mono.Join.PressureSpin.Sorrel.System.return_data	theorem	Mechanics/MCJoin/WindlassReturn.lean	31	s:M17
+§§31–32 and Appendices H–K · Measured component	Mono.Join.Ferry.Windlass.positive_character	theorem	Mechanics/MCJoin/WindlassGlobal.lean	43	s:N18
+§§31–32 and Appendices H–K · Measured component	Mono.Join.Ferry.Windlass.exclude_zero	theorem	Mechanics/MCJoin/WindlassZero.lean	32	s:U19
+§§31–32 and Appendices H–K · Measured component	Mono.Join.RecordedAxis.zero_cut	theorem	Mechanics/MCJoin/AxisZeroExclude.lean	19	s:U19
+§§31–32 and Appendices H–K · Measured component	Mono.Join.PressureSpin.Sorrel.System.endpoint	theorem	Mechanics/MCJoin/WindlassPhysical.lean	27	s:N18
+§§31–32 and Appendices H–K · Measured component	Mono.Join.Ferry.Lockgate.comparison	theorem	Mechanics/MCJoin/LockgateTest.lean	32	s:S18
+§§31–32 and Appendices H–K · Measured component	Mono.Join.AtMinus.Ravel.assemble	theorem	Mechanics/MCJoin/RavelAssembly.lean	39	s:Q14
+§§31–32 and Appendices H–K · Measured component	Mono.Join.AtMinus.Ravel.observed_hit	theorem	Mechanics/MCJoin/RavelObserved.lean	40	s:S18
+§§31–32 and Appendices H–K · Measured component	Mono.Join.PressureSpin.Sorrel.by_systems	theorem	Mechanics/MCJoin/SorrelAvailable.lean	58	dimension
+§§31–32 and Appendices H–K · Measured component	Mono.Join.PressureSpin.Ravel.component	theorem	Mechanics/MCJoin/RavelPhysical.lean	40	dimension
+§37 · Rank and twist	Mono.Join.family_rank_three	theorem	Mechanics/MCJoin/OutputRank.lean	19	dimension
+§37 · Rank and twist	Mono.Join.family_range	theorem	Twist/MCTwist/FamilyRank.lean	79	s:kernel
+§37 · Rank and twist	Mono.Join.PressureSpin.Ravel.augmented_rank_of_components	theorem	Mechanics/MCJoin/MeasuredRank.lean	17	matrix
+§37 · Rank and twist	Mono.Join.PressureSpin.Ravel.five_column_rank	theorem	Mechanics/MCJoin/MeasuredRank.lean	28	matrix
+§37 · Rank and twist	Mono.Join.PressureSpin.Ravel.twist	theorem	Mechanics/MCJoin/RavelClassification.lean	26	sec:restore
+§§28 and 37 · Regular levels and integral curves	Mono.Join.LevelNormals.tangent_level	theorem	Mechanics/MCJoin/LevelNormals.lean	13	rigid
+§§28 and 37 · Regular levels and integral curves	Mono.Join.LevelNormals.trajectory	theorem	Mechanics/MCJoin/LevelNormals.lean	30	rigid
+§§28 and 37 · Regular levels and integral curves	Mono.Join.LevelNormals.same_normal	theorem	Mechanics/MCJoin/LevelNormals.lean	58	rigid
+§§28 and 37 · Regular levels and integral curves	Mono.Join.LevelNormals.Surfaces	def	Mechanics/MCJoin/LevelNormals.lean	107	rigid
+§§28 and 37 · Regular levels and integral curves	Mono.Join.LevelNormals.Trajectories	def	Mechanics/MCJoin/LevelNormals.lean	121	rigid
+§§28 and 37 · Regular levels and integral curves	Mono.Join.LevelNormals.surfaces	theorem	Mechanics/MCJoin/LevelNormals.lean	172	rigid
+§§28 and 37 · Regular levels and integral curves	Mono.Join.LevelNormals.trajectories	theorem	Mechanics/MCJoin/LevelNormals.lean	217	rigid

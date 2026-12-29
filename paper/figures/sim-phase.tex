@@ -1,0 +1,22 @@
+% Exact example: n=e_z, u=(cos kz,sin kz,0), v=n cross u.
+% Translation in z with k d=30 degrees. Compare at two heights in top view.
+\begin{tikzpicture}[>=Stealth,font=\small,text=navy,x=1cm,y=1cm]
+\foreach \cx/\theta/\ttl in {0/0/{At the first image point},6.9/45/{At the second image point}}{
+  \begin{scope}[shift={(\cx,0)}]
+    \node[font=\small\bfseries] at (2.65,2.36){\ttl};
+    \fill[wash] (0,-1.48) rectangle (5.30,1.82);
+    \coordinate (P) at (2.32,-.25);
+    % copied pair dashed, resident pair solid, same oriented normal
+    \draw[water!85,densely dashed,thick,->] (P)--++(\theta:1.47) node[below right,inner sep=1.5pt] {$Qu$};
+    \draw[navy!85,densely dashed,thick,->] (P)--++({\theta+90}:1.47) node[above,inner sep=1.5pt] {$Qv$};
+    \draw[water,very thick,->] (P)--++({\theta+30}:1.47) node[above,inner sep=1.5pt] {$u^\prime$};
+    \draw[navy,very thick,->] (P)--++({\theta+120}:1.47) node[left,inner sep=1.5pt] {$v^\prime$};
+    \draw[clay,thick,->] ($(P)+(\theta:.77)$) arc[start angle=\theta,end angle={\theta+30},radius=.77];
+    \node[clay,fill=wash,inner sep=1pt] at ($(P)+({\theta+15}:.98)$) {$\alpha$};
+    \draw[navy,fill=white] (P) circle(3.8pt);
+    \fill[navy] (P) circle(1.25pt);
+    \node[below] at ($(P)+(0,-.18)$) {$Qn(x)=n(\varphi(x))$};
+    \node[font=\footnotesize] at (2.65,-1.79){\ifnum\theta=0 $z=z_1+d$\else $z=z_2+d$\fi};
+  \end{scope}}
+\node[clay,font=\bfseries] at (6.1,-2.23){The same extra turn $\alpha=kd$ at both points};
+\end{tikzpicture}

@@ -1,0 +1,3 @@
+350 raw pdfLaTeX pages match the reference in text, size, labels, content streams and RGB pixels at 72 and 144 dpi.
+513 outline entries, 1297 named destinations and 2076 links agree.
+Release matches every byte of the revised PDF. SHA-256 66aaa620e6f422c7701e2aa3cc75f8565386f169c34b37cbac4f500a74b7b5c7

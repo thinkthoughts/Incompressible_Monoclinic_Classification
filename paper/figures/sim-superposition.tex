@@ -1,0 +1,47 @@
+% A single radial normal field, two transformations of the same 3x3 sample.
+% Old points p=(1.8+.52 i,.52 j).  Success: a R p, a=1.25,R=R90.
+% Failure: p+(0,1.8). Both arrows at a sample have the same plotted length.
+\begin{tikzpicture}[>=Stealth,font=\small,text=navy,x=1cm,y=1cm]
+\foreach \cx/\h/\mode in {0/{Rotate and dilate about the axis}/0,7.8/{Translate transversely}/1}{
+  \begin{scope}[shift={(\cx,0)}]
+    \node[font=\small\bfseries] at (2.8,3.45) {\h};
+    \fill[wash] (.0,-.12) rectangle (5.62,2.93);
+    % Physical samples, magnified uniformly and placed for readable comparison.
+    \foreach \i in {-1,0,1}{\foreach \j in {-1,0,1}{
+      \pgfmathsetmacro{\px}{1.8+.52*\i}
+      \pgfmathsetmacro{\py}{.52*\j}
+      \pgfmathsetmacro{\rr}{veclen(\px,\py)}
+      \ifnum\mode=0
+        \pgfmathsetmacro{\qx}{-1.25*\py}
+        \pgfmathsetmacro{\qy}{1.25*\px}
+        \pgfmathsetmacro{\tx}{-\py/\rr}
+        \pgfmathsetmacro{\ty}{\px/\rr}
+        \pgfmathsetmacro{\sx}{2.75+1.50*\qx}
+        \pgfmathsetmacro{\sy}{1.26+1.50*(\qy-2.25)}
+      \else
+        \pgfmathsetmacro{\qx}{\px}
+        \pgfmathsetmacro{\qy}{\py+1.8}
+        \pgfmathsetmacro{\tx}{\px/\rr}
+        \pgfmathsetmacro{\ty}{\py/\rr}
+        \pgfmathsetmacro{\sx}{2.65+1.74*(\qx-1.8)}
+        \pgfmathsetmacro{\sy}{1.25+1.74*(\qy-1.8)}
+      \fi
+      \pgfmathsetmacro{\ss}{veclen(\qx,\qy)}
+      \fill[navy!75] (\sx,\sy) circle(1.35pt);
+      % resident normal: solid thick; transported normal: thinner, dotted atop
+      \draw[water,very thick,->] (\sx,\sy)--++({.57*\qx/\ss},{.57*\qy/\ss});
+      \draw[clay,densely dashed,thick,->] (\sx,\sy)--++({.57*\tx},{.57*\ty});
+    }}
+    \ifnum\mode=0
+      \node[font=\bfseries,text=water] at (2.8,-.50) {Directions coincide};
+      \node at (2.8,-.91) {$n(\varphi(x))=Qn(x)$};
+    \else
+      \node[font=\bfseries,text=clay] at (2.8,-.50) {Directions disagree};
+      \node at (2.8,-.91) {$n(\varphi(x))\ne n(x)$};
+    \fi
+  \end{scope}}
+\draw[water,very thick,->] (3.05,-1.59)--(3.78,-1.59);
+\node[anchor=west] at (3.88,-1.59) {Normal already there};
+\draw[clay,thick,densely dashed,->] (8.0,-1.59)--(8.73,-1.59);
+\node[anchor=west] at (8.83,-1.59) {Normal carried by copy};
+\end{tikzpicture}

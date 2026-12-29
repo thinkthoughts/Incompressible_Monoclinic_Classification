@@ -1,0 +1,69 @@
+% The two coordinate readings are exact samples of the SAME radial field.
+% Plan view of n=e_r; physical chart origins (1.8,0) and (0,2.25).
+% The map of the first grid is a=5/4, Q a +90 degree rotation about the radial center.
+\begin{tikzpicture}[>=Stealth,font=\small,text=navy,x=1cm,y=1cm]
+% Panel A: one stationary physical drawing.
+\node[font=\small\bfseries] at (2.75,4.07){Two grids on one fixed field};
+\begin{scope}[shift={(2.0,.28)}]
+  \fill[wash] (-1.18,-.85) rectangle (3.28,3.52);
+  \foreach \r in {1.2,2.4,3.4}{
+    \begin{scope}\clip (-1.18,-.85) rectangle (3.28,3.52);
+    \draw[navy!14] (0,0) circle(\r);\end{scope}}
+  \foreach \px/\py in {-.85/.85,.85/.85,3.0/.95,1.4/2.8,2.3/2.5,-.75/3.15,2.97/1.75}{
+    \pgfmathsetmacro{\rad}{veclen(\px,\py)}
+    \draw[water!60,->] (\px,\py)--++({.28*\px/\rad},{.28*\py/\rad});}
+  \fill[navy] (0,0) circle(1.5pt) node[below left,font=\footnotesize] {axis};
+  % old grid, 3x3 equal-coordinate marks and unit axes
+  \begin{scope}[shift={(1.8,0)}]
+    \foreach \j in {-1,0,1}{
+      \draw[navy!45] ({.52*\j},-.52)--({.52*\j},.52);
+      \draw[navy!45] (-.52,{.52*\j})--(.52,{.52*\j});}
+    \draw[navy!80,->] (0,0)--(.98,0) node[below,font=\footnotesize] {$x_1$};
+    \draw[navy!80,->] (0,0)--(0,.95) node[above,font=\footnotesize] {$x_2$};
+    \node[navy,below left,font=\footnotesize] at (0,0) {$O$};
+    \foreach \i in {-1,0,1}{\foreach \j in {-1,0,1}{
+      \pgfmathsetmacro{\px}{1.8+.52*\i}
+      \pgfmathsetmacro{\py}{.52*\j}
+      \pgfmathsetmacro{\rad}{veclen(\px,\py)}
+      \draw[water,thick,->] ({.52*\i},{.52*\j})--++({.30*\px/\rad},{.30*\py/\rad});}}
+    \fill[navy] (.52,0) circle(1.55pt);
+  \end{scope}
+  % new grid with 90-degree axes and 5/4 scale
+  \begin{scope}[shift={(0,2.25)}]
+    \foreach \j in {-1,0,1}{
+      \draw[clay!56] ({.65*\j},-.65)--({.65*\j},.65);
+      \draw[clay!56] (-.65,{.65*\j})--(.65,{.65*\j});}
+    \draw[clay,->] (0,0)--(0,1.03) node[right,font=\footnotesize] {$x'_1$};
+    \draw[clay,->] (0,0)--(-1.02,0) node[above,font=\footnotesize] {$x'_2$};
+    \node[clay,below left,font=\footnotesize] at (0,0) {$O'$};
+    \foreach \i in {-1,0,1}{\foreach \j in {-1,0,1}{
+      \pgfmathsetmacro{\px}{-.65*\j}
+      \pgfmathsetmacro{\py}{2.25+.65*\i}
+      \pgfmathsetmacro{\rad}{veclen(\px,\py)}
+      \draw[water,thick,->] (\px,{.65*\i})--++({.30*\px/\rad},{.30*\py/\rad});}}
+    \fill[clay] (0,.65) circle(1.55pt);
+  \end{scope}
+\end{scope}
+\node[align=center] at (2.75,-.95){One radial field on grids with different\\origins, axes and unit lengths};
+% Panels B and C: both records drawn in their respective upright axes.
+\foreach \cx/\ttl/\ink/\nexpr in {8.05/{Old coordinate record}/navy/{n(x)},12.65/{New coordinate record}/clay/{Q^\top n(\varphi(x))}}{
+  \begin{scope}[shift={(\cx,1.38)}]
+    \node[font=\small\bfseries] at (0,2.69){\ttl};
+    \fill[wash] (-1.47,-1.47) rectangle (1.47,1.47);
+    \foreach \j in {-1,0,1}{
+      \draw[\ink!40] (\j,-1.2)--(\j,1.2);
+      \draw[\ink!40] (-1.2,\j)--(1.2,\j);}
+    \draw[\ink,->] (0,0)--(1.52,0) node[right,font=\footnotesize] {$1$};
+    \draw[\ink,->] (0,0)--(0,1.66) node[above,font=\footnotesize] {$2$};
+    \foreach \i in {-1,0,1}{\foreach \j in {-1,0,1}{
+      \pgfmathsetmacro{\px}{1.8+.52*\i}
+      \pgfmathsetmacro{\py}{.52*\j}
+      \pgfmathsetmacro{\rad}{veclen(\px,\py)}
+      \draw[water,thick,->] (\i,\j)--++({.39*\px/\rad},{.39*\py/\rad});}}
+    \fill[\ink] (1,0) circle(1.65pt);
+    \node[font=\footnotesize,below] at (.55,-.20) {$(1,0)$};
+    \node at (0,-1.93) {$\nexpr$};
+  \end{scope}}
+\draw[navy!65] (5.60,-.52)--(5.60,3.8);
+\node[water,font=\bfseries] at (10.35,-1.14) {Identical direction records};
+\end{tikzpicture}

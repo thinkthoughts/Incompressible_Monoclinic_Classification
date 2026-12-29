@@ -1,0 +1,36 @@
+{
+ "modules": 12500,
+ "public": 69183,
+ "project_counts": [
+  182654,
+  145082,
+  1577603,
+  469,
+  5797
+ ],
+ "totals": {
+  "reachable": 247072,
+  "total": 3311612
+ },
+ "logical_axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "runtime_only_axioms": 5832,
+ "unresolved_runtime_names": 1486300,
+ "sha256": "efc741dbd3de9daf5f712c2d9caa18ffc4b9b3b4646a5e6de503e05b57d84800",
+ "name_flags": [
+  15838,
+  76018,
+  33489,
+  1578072
+ ],
+ "receipt": {
+  "exit": 0,
+  "seconds": 1481.906968832016,
+  "process_maxrss_kb": 6778008,
+  "driver": "145e887465ee96a3ef48bed1c6e60933193d4b9dca786c81eef65f7ccc85db33",
+  "sha256": "efc741dbd3de9daf5f712c2d9caa18ffc4b9b3b4646a5e6de503e05b57d84800"
+ }
+}

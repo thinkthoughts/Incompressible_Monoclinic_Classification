@@ -1,0 +1,1 @@
+Verified 689 current addresses, 35 statement blocks and 50 comparisons in both PDF and Markdown.

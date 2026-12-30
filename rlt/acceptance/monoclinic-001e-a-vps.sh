@@ -12,15 +12,41 @@ export PYTHON
 df -h "$HOME"
 free -h
 [[ $(df -PB1 "$HOME" | awk 'NR==2 {print $4}') -ge $((28*1024*1024*1024)) ]] || { echo "Insufficient disk reserve"; exit 1; }
-W=$(mktemp -d "$HOME/rlt-monoclinic-001e-a.XXXXXX")
+# Only resume an early stop before successful evidence replay; keep original receipts.
+if [[ $# == 2 && $1 == --resume ]]; then
+  W=$(realpath -e "$2")
+  [[ -x "$W/run/venv/bin/python" && -f "$W/run/evidence/runs/07-evidence.json" ]]
+  [[ ! -e "$W/run/evidence/runs/08-review.json" ]]
+  [[ $(git -C "$W/source" rev-parse HEAD) == "$PIN" ]]
+  ARCHIVE=$(mktemp -d "$W/attempt-07-failed.XXXXXX")
+  cp -a "$W/run/evidence" "$ARCHIVE/"
+  [[ ! -f "$W/evidence.log" ]] || cp -a "$W/evidence.log" "$ARCHIVE/"
+  echo "Previous attempt preserved at: $ARCHIVE"
+  RESUME=1
+elif [[ $# == 0 ]]; then
+  W=$(mktemp -d "$HOME/rlt-monoclinic-001e-a.XXXXXX")
+  RESUME=0
+else
+  echo "Usage: $0 [--resume EXISTING_WORKSPACE]" >&2
+  exit 64
+fi
 trap 'rc=$?; echo "Evidence retained at: $W (exit $rc)"' EXIT
 echo "Acceptance workspace: $W"
-git -C "$REPO" worktree add --detach "$W/source" "$PIN"
+if [[ $RESUME == 0 ]]; then
+  git -C "$REPO" worktree add --detach "$W/source" "$PIN"
+fi
 [[ $(git -C "$W/source" rev-parse HEAD) == "$PIN" ]]
 cd "$W/source/rlt/monoclinic-001e-a"
 "$PYTHON" scripts/accept.py
 "$PYTHON" scripts/accept.py --selftest
+# replay.sh uses PYTHON to bootstrap the venv; make must use the venv itself.
+export MAKEFLAGS="PYTHON=$W/run/venv/bin/python"
+if [[ $RESUME == 1 ]]; then
+  "$W/run/venv/bin/python" -c 'import zstandard; print("venv zstandard", zstandard.__version__)'
+fi
 bash scripts/replay.sh "$W/run" evidence | tee "$W/evidence.log"
+PYTHON="$W/run/venv/bin/python"
+export PYTHON
 PATH="$W/run/venv/bin:$PATH" XDG_CACHE_HOME="$W/run/cache" MATHLIB_CACHE_DIR="$W/run/cache/mathlib" \
   "$PYTHON" scripts/record.py "$W/run/evidence" 09-check "$W/run/src" -- make check
 bash scripts/replay.sh "$W/run" calculations cone | tee "$W/replay.log"

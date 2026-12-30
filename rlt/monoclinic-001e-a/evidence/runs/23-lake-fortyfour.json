@@ -1,0 +1,19 @@
+{
+ "label": "23-lake-fortyfour",
+ "command": [
+  "lake",
+  "build",
+  "MCJoin.FortyFour"
+ ],
+ "cwd": "/srv/rlt-e-a/src/build/lean056/Mechanics",
+ "started_utc": "2026-12-30T02:47:28+00:00",
+ "seconds": 482.37,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 2518772,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/23-lake-fortyfour.txt",
+ "log_bytes": 3475,
+ "log_sha256": "10cf66bb65ab2135cec141658d89a012a74a6b6f397b7adb5bd702a813f33c94"
+}

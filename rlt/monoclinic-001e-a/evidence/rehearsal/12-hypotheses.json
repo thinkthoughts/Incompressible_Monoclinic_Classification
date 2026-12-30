@@ -1,0 +1,22 @@
+{
+ "label": "12-hypotheses",
+ "command": [
+  "/srv/rlt-replay/r/venv/bin/python",
+  "-I",
+  "/srv/rlt-e-a/final/scripts/hypotheses.py",
+  "src",
+  "x",
+  "evidence/hypotheses.json"
+ ],
+ "cwd": "/srv/rlt-replay/r",
+ "started_utc": "2026-12-30T03:15:38+00:00",
+ "seconds": 8.62,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 256532,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/12-hypotheses.txt",
+ "log_bytes": 338,
+ "log_sha256": "e4eaa747d137372a644971cb185184343cf2aca96beac918e14d3eb412eb6aee"
+}

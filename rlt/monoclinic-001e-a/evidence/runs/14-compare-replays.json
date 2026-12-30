@@ -1,0 +1,21 @@
+{
+ "label": "14-compare-replays",
+ "command": [
+  "/srv/rlt-e-a/venv/bin/python",
+  "-I",
+  "tools/compare_replays.py",
+  "src",
+  "evidence/replays.json"
+ ],
+ "cwd": "/srv/rlt-e-a",
+ "started_utc": "2026-12-30T03:00:21+00:00",
+ "seconds": 0.04,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 16232,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/14-compare-replays.txt",
+ "log_bytes": 87,
+ "log_sha256": "c278f45dbce3a2fa088d5f8d42d4fc3785dc32e0bfcd85df66235ca27bff12b5"
+}

@@ -1,0 +1,74 @@
+{
+ "ericksen_commit": "01f45c0de702b718703aeade8366584ecc1d0c2b",
+ "statement_file": {
+  "stage056": "fd5ceaed5b8dea0b762b4064224d451054cf389e02803b7a959dc8613dd0b3bb",
+  "ericksen": "fd5ceaed5b8dea0b762b4064224d451054cf389e02803b7a959dc8613dd0b3bb",
+  "identical": true
+ },
+ "ericksen_namespace_names_in_stage056": 2467,
+ "of_these_also_declared_in_ericksen_source": 2467,
+ "smoothness_of_law": {
+  "SmoothIsotropic premise": "ContDiffOn ℝ ∞ W Ω",
+  "Ericksen.Local.incompressible": "ContDiffOn ℝ 3 W Ω"
+ },
+ "ericksen_source_mentions": {
+  "incompressible_iff_six_trial_pressures": [
+   "lean/Ericksen/SixConstitutiveCriterion.lean"
+  ],
+  "six_trial_smooth": [
+   "lean/Ericksen/SixConstitutiveGerms.lean"
+  ],
+  "chart_classification": [
+   "lean-appendix-j/integration/PaperClassification.lean"
+  ]
+ },
+ "theorems_naming_analyticConstraintInterior": {
+  "count": 35,
+  "inside_terminal_import_cone": 0,
+  "names": [
+   "Ericksen.Variable.mixed_of_analytic_constraint_interior",
+   "Mono.Checkpoint.action_atlas_C3",
+   "Mono.Checkpoint.action_nonrigid",
+   "Mono.Checkpoint.analytic_from_mixed",
+   "Mono.Checkpoint.analytic_from_trace",
+   "Mono.Checkpoint.analytic_particle",
+   "Mono.Checkpoint.analytic_patch",
+   "Mono.Checkpoint.analytic_tests",
+   "Mono.Checkpoint.atlas_split_C3",
+   "Mono.Checkpoint.fixed_inputs_atlas_C3",
+   "Mono.Checkpoint.fixed_inputs_nonrigid",
+   "Mono.Checkpoint.geometric_atlas_C3",
+   "Mono.Checkpoint.geometric_necessity",
+   "Mono.Checkpoint.geometric_nonrigid",
+   "Mono.Checkpoint.marked_necessity",
+   "Mono.Checkpoint.moving_input_atlas_C3",
+   "Mono.Checkpoint.moving_input_nonrigid",
+   "Mono.Checkpoint.nonrigid_split",
+   "Mono.Checkpoint.patch_atlas_C3",
+   "Mono.Checkpoint.patch_nonrigid",
+   "Mono.Checkpoint.remaining_varying",
+   "Mono.Checkpoint.simple_input_atlas_C3",
+   "Mono.Checkpoint.simple_input_nonrigid",
+   "Mono.Checkpoint.varying_chart",
+   "Mono.Checkpoint.varying_material_C3",
+   "Mono.Checkpoint.varying_material_iff",
+   "Mono.Checkpoint.varying_of_regular_subpatch",
+   "Mono.Checkpoint.varying_six",
+   "Mono.Join.ShellAxis.listed_from_stationary",
+   "Mono.Join.ShellAxis.moving_dense_C3",
+   "Mono.Join.ShellAxis.narrow_C3",
+   "Mono.Join.ShellAxis.paired_density_C3",
+   "Mono.Join.ShellAxis.replay_C3",
+   "Mono.Join.ShellAxis.stationary_nonrigid_C3",
+   "Mono.Join.ShellAxis.straight_density_C3"
+  ]
+ },
+ "theorems_with_unfolded_isotropic_premise": {
+  "count": 56,
+  "inside_terminal_import_cone": 15
+ },
+ "header_examples_in_public_index": [
+  "Mono.Audit.collisionExample",
+  "Mono.Audit.distinct_lifts_same_record"
+ ]
+}

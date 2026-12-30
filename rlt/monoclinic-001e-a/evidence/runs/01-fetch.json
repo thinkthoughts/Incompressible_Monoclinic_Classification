@@ -1,0 +1,19 @@
+{
+ "label": "01-fetch",
+ "command": [
+  "bash",
+  "-c",
+  "git init -q src && cd src && git remote add origin https://github.com/johndtuesday/Incompressible_Monoclinic_Classification && git fetch -q --depth 1 origin f3ee6f1cbee971b332490dfb650b1ba795d7d4a1 && git checkout -q --detach FETCH_HEAD && git rev-parse HEAD HEAD^{tree} && git status --porcelain | wc -l && git ls-files | wc -l"
+ ],
+ "cwd": "/srv/rlt-e-a",
+ "started_utc": "2026-12-30T02:35:03+00:00",
+ "seconds": 3.17,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 282320,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/01-fetch.txt",
+ "log_bytes": 88,
+ "log_sha256": "38dcbfe66c97e6a8af908d34a1e65bcba172efb4991f0fd18b76b01221f7357e"
+}

@@ -1,0 +1,18 @@
+{
+ "label": "07-evidence",
+ "command": [
+  "make",
+  "evidence"
+ ],
+ "cwd": "/srv/rlt-replay/r/src",
+ "started_utc": "2026-12-30T03:12:35+00:00",
+ "seconds": 9.77,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 290900,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/07-evidence.txt",
+ "log_bytes": 515,
+ "log_sha256": "a59df626ad416b16545b9c918eeabb209b9ddef1c834f0ec98ccffebef412e18"
+}

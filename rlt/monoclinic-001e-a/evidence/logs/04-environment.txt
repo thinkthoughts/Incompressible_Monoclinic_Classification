@@ -1,0 +1,14 @@
+Linux vm 6.18.44-fc-v5796 #1 SMP PREEMPT_DYNAMIC @0 x86_64 x86_64 x86_64 GNU/Linux
+2
+               total        used        free      shared  buff/cache   available
+Mem:      8413343744   374939648  7881310208    17301504   395108352  8038404096
+Swap:              0           0           0
+Filesystem        1B-blocks        Used   Available Use% Mounted on
+/dev/vda       270553174016 14479339520 63699492864  19% /
+Python 3.12.3
+GNU Make 4.3
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)
+kpathsea version 6.3.5
+git version 2.43.0
+no Lean installed

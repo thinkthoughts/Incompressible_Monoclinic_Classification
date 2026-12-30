@@ -1,0 +1,282 @@
+{
+ "summary": {
+  "groups": 24,
+  "run": 24,
+  "passed": 24,
+  "commands": 31,
+  "identical_after_masking": 24
+ },
+ "groups": {
+  "H": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 138.07,
+   "sha256": "574d81564d99db49937572fe282433ceb2cab8463540980139ebe7f79b2f68f7",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "I": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 116.37,
+   "sha256": "a33d718ba0b3004eb6f766d50124a1361098150aecd8cf09c351a10f35c7bb0f",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "J": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 75.87,
+   "sha256": "8ccb091056d35a04ee868769a25708c03ab7aaf7deb3a6bc3741fd7ecf8c88ae",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "K": {
+   "status": "PASS",
+   "commands": 3,
+   "exits": [
+    0,
+    0,
+    0
+   ],
+   "seconds": 325.39,
+   "sha256": "d55299f20221b16d67c56be9cbaa913432abe5dbad884cdf24fbb586446d909e",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "L": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 157.02,
+   "sha256": "e66d91226f1371a88ec55a42dc788ae149463e7dfaaa7f369b1d857c15cbe5d0",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "M": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 309.07,
+   "sha256": "337a227eb7e6d6c27e6d7aa432e96b3ea705d4e63e848c13ad9577ab762550e0",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "N": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 65.66,
+   "sha256": "dbb3920fccf854bc18900157555c46f28f7e8a1155016cf8a916bd3f19067073",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "O": {
+   "status": "PASS",
+   "commands": 2,
+   "exits": [
+    0,
+    0
+   ],
+   "seconds": 606.39,
+   "sha256": "cb011b7e7f5cf3149385a0b45cc67b0e1e3af1a034988f4dc7b261a5fbeabfce",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "P-sources": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 3.54,
+   "sha256": "993fff14d345f953d9585dc482855580a9985a20ead3a7a4b2994d63812872a1",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "P": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 11.78,
+   "sha256": "59c5e8bb8e5d1e6dfafbccfaff33c46ae0e2b4b442b829981402dad3ebd20c8b",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "Q-sources": {
+   "status": "PASS",
+   "commands": 2,
+   "exits": [
+    0,
+    0
+   ],
+   "seconds": 73.39,
+   "sha256": "8f3ac3c00e4f67954a75300a0743c13eaded9e8ea571ca7fcec30766405bc9f6",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "Q": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 178.15,
+   "sha256": "b52f5fb877774cf012a2ec67bf5144e7071673cd1cca6e4b10ea9f430ce24d27",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "R-sources": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 7.81,
+   "sha256": "0eae4509e92e7d0530a7921251496d2a4621c3da99b7d438cf1c7fad006dd29e",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "R": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 114.41,
+   "sha256": "100805dfc579f1943128d64f964026a5ff3a45735a2991ac3f54aa2f78897edb",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "S-sources": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 27.86,
+   "sha256": "674d4e08778b5c6884cd1c8d2c8a14a472cb584ac908bae40ed03c8c736bd136",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "S": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 88.16,
+   "sha256": "63dc1043bcd1c33b3b14f8a0759313236ea37418b3883e18caed1053ec66b3ab",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "T-sources": {
+   "status": "PASS",
+   "commands": 2,
+   "exits": [
+    0,
+    0
+   ],
+   "seconds": 12.44,
+   "sha256": "d57dff2d33e9d96c35b462aa4b81935df0f7990da844b7405fcac411a9248521",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "T": {
+   "status": "PASS",
+   "commands": 3,
+   "exits": [
+    0,
+    0,
+    0
+   ],
+   "seconds": 213.6,
+   "sha256": "5f7eacca05e2e0a7113d98c364cea9787044318e346cb69dfcadbb0aa97a12e2",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "U-sources": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 8.54,
+   "sha256": "6fb8b62748da600dec3b5f570f00f3079de9b916a93855266a3e9e7266d68140",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "U": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 330.72,
+   "sha256": "0cd7f70623883fad5cbe93e71ad821d6c74dca44919f46f2e0dbba910377c05c",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "check": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 267.88,
+   "sha256": "6212f99dbb3a867cead029399eceb278b1961f085e51975bd10bd084b14fdd54",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "fibre": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 22.92,
+   "sha256": "651f48c3aecdf8a005a3d0b127513955e4e759f6a1c8a1d38ede5b140da29cc5",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "lines": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 26.48,
+   "sha256": "6c87ece0de81de2e72b93fc306caf908b428702ea4ea7357cf08dfd793da9175",
+   "same_output_as_release": true,
+   "differing_lines": []
+  },
+  "supplement": {
+   "status": "PASS",
+   "commands": 1,
+   "exits": [
+    0
+   ],
+   "seconds": 43.96,
+   "sha256": "32ab0aa6dd02a8117fe355672dbcf58447b3c14c62d4262382ce5ad8838c64c0",
+   "same_output_as_release": true,
+   "differing_lines": []
+  }
+ }
+}

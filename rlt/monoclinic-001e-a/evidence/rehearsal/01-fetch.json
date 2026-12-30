@@ -1,0 +1,19 @@
+{
+ "label": "01-fetch",
+ "command": [
+  "bash",
+  "-c",
+  "git init -q 'src' && cd 'src' && git fetch -q --depth 1 'https://github.com/johndtuesday/Incompressible_Monoclinic_Classification' f3ee6f1cbee971b332490dfb650b1ba795d7d4a1 && git checkout -q --detach FETCH_HEAD && [ $(git rev-parse HEAD) = f3ee6f1cbee971b332490dfb650b1ba795d7d4a1 ]"
+ ],
+ "cwd": "/srv/rlt-replay/r",
+ "started_utc": "2026-12-30T03:12:18+00:00",
+ "seconds": 3.02,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 232612,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/01-fetch.txt",
+ "log_bytes": 0,
+ "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

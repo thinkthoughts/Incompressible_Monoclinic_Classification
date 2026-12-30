@@ -1,0 +1,18 @@
+{
+ "label": "21-lean-unpack",
+ "command": [
+  "make",
+  "lean-unpack"
+ ],
+ "cwd": "/srv/rlt-e-a/src",
+ "started_utc": "2026-12-30T02:42:08+00:00",
+ "seconds": 6.38,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 292236,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/21-lean-unpack.txt",
+ "log_bytes": 264,
+ "log_sha256": "8cbcf461a3892834805e2858c93cd18fe4b941b4e53f87fb0a5045632d22c13b"
+}

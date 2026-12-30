@@ -1,0 +1,19 @@
+{
+ "label": "20-toolchain",
+ "command": [
+  "bash",
+  "-c",
+  "mkdir -p toolchain && curl -sSfL -o toolchain/lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst && echo \"6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  toolchain/lean.tar.zst\" | sha256sum -c - && python -c \"\nimport zstandard,tarfile\ntarfile.open(fileobj=zstandard.ZstdDecompressor().stream_reader(open(\\\"toolchain/lean.tar.zst\\\",\\\"rb\\\")),mode=\\\"r|\\\").extractall(\\\"toolchain\\\",filter=\\\"tar\\\")\" && toolchain/lean-4.19.0-linux/bin/lean --version"
+ ],
+ "cwd": "/srv/rlt-replay/r",
+ "started_utc": "2026-12-30T03:27:00+00:00",
+ "seconds": 12.54,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 54804,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/20-toolchain.txt",
+ "log_bytes": 105,
+ "log_sha256": "0bd601a276c400718a8ca4cf2dac561a63d1191c4647059bbf4c3960f0bd5d11"
+}

@@ -1,0 +1,167 @@
+{
+ "checker": "lean/check.py at the pinned commit",
+ "cases": [
+  {
+   "id": "D1",
+   "kind": "DETECT",
+   "mutation": "one bit flipped in the Lean archive",
+   "mode": [
+    "--source"
+   ],
+   "expected": "refused",
+   "observed": "refused",
+   "exit": 1,
+   "message": "AssertionError: Monoclinic-Lean-056.zip",
+   "files_flagged_by_repository_manifest": [
+    "assets/Monoclinic-Lean-056.zip"
+   ],
+   "as_expected": true
+  },
+  {
+   "id": "D2",
+   "kind": "DETECT",
+   "mutation": "isotropic premise replaced by True in one theorem, archive digest refreshed",
+   "mode": [
+    "--source"
+   ],
+   "expected": "refused",
+   "observed": "refused",
+   "exit": 1,
+   "message": "AssertionError: Mechanics/MCJoin/RavelClassification.lean",
+   "files_flagged_by_repository_manifest": [
+    "assets/Monoclinic-Lean-056.zip",
+    "lean/ASSETS.sha256"
+   ],
+   "as_expected": true
+  },
+  {
+   "id": "D3",
+   "kind": "DETECT",
+   "mutation": "one Lean file missing, archive digest refreshed",
+   "mode": [
+    "--source"
+   ],
+   "expected": "refused",
+   "observed": "refused",
+   "exit": 1,
+   "message": "AssertionError",
+   "files_flagged_by_repository_manifest": [
+    "assets/Monoclinic-Lean-056.zip",
+    "lean/ASSETS.sha256"
+   ],
+   "as_expected": true
+  },
+  {
+   "id": "D4",
+   "kind": "DETECT",
+   "mutation": "sorryAx added to one index row",
+   "mode": [
+    "index"
+   ],
+   "expected": "refused",
+   "observed": "refused",
+   "exit": 1,
+   "message": "AssertionError",
+   "files_flagged_by_repository_manifest": [
+    "lean/declarations.tsv.gz"
+   ],
+   "as_expected": true
+  },
+  {
+   "id": "D5",
+   "kind": "DETECT",
+   "mutation": "one theorem removed from the index",
+   "mode": [
+    "index"
+   ],
+   "expected": "refused",
+   "observed": "refused",
+   "exit": 1,
+   "message": "AssertionError",
+   "files_flagged_by_repository_manifest": [
+    "lean/declarations.tsv.gz"
+   ],
+   "as_expected": true
+  },
+  {
+   "id": "D6",
+   "kind": "DETECT",
+   "mutation": "one build receipt changed to a failure",
+   "mode": [
+    "index"
+   ],
+   "expected": "refused",
+   "observed": "refused",
+   "exit": 1,
+   "message": "AssertionError",
+   "files_flagged_by_repository_manifest": [
+    "lean/evidence/build.tsv.gz"
+   ],
+   "as_expected": true
+  },
+  {
+   "id": "D7",
+   "kind": "DETECT",
+   "mutation": "sorryAx in one axiom report, digests and part receipt refreshed",
+   "mode": [
+    "--evidence"
+   ],
+   "expected": "refused",
+   "observed": "refused",
+   "exit": 1,
+   "message": "AssertionError",
+   "files_flagged_by_repository_manifest": [
+    "assets/Monoclinic-Prints-056.zip",
+    "lean/ASSETS.sha256"
+   ],
+   "as_expected": true
+  },
+  {
+   "id": "B1",
+   "kind": "BOUNDARY",
+   "mutation": "object digest and build time replaced in one build receipt",
+   "mode": [
+    "index"
+   ],
+   "expected": "accepted",
+   "observed": "accepted",
+   "exit": 0,
+   "message": "Indexed 69,183 declarations, 48,810 theorems, 50 interfaces and 56 selected entries. Build receipts cover 12,499 imported modules.",
+   "files_flagged_by_repository_manifest": [
+    "lean/evidence/build.tsv.gz"
+   ],
+   "as_expected": true
+  },
+  {
+   "id": "B2",
+   "kind": "BOUNDARY",
+   "mutation": "reachable total changed consistently in traversal and receipt",
+   "mode": [
+    "--evidence"
+   ],
+   "expected": "accepted",
+   "observed": "accepted",
+   "exit": 0,
+   "message": "Closure evidence matches for 182,654 safe roots and 247,072 reachable constants. Runtime details are recorded separately.",
+   "files_flagged_by_repository_manifest": [
+    "assets/Monoclinic-Kernel-056.zip",
+    "lean/ASSETS.sha256",
+    "lean/evidence/kernel.json"
+   ],
+   "as_expected": true
+  },
+  {
+   "id": "P0",
+   "kind": "POSITIVE",
+   "mutation": "none",
+   "mode": [
+    "--source"
+   ],
+   "expected": "accepted",
+   "observed": "accepted",
+   "exit": 0,
+   "as_expected": true
+  }
+ ],
+ "all_as_expected": true
+}

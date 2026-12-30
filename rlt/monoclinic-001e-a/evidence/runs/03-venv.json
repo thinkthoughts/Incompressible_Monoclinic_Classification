@@ -1,0 +1,19 @@
+{
+ "label": "03-venv",
+ "command": [
+  "bash",
+  "-c",
+  "/usr/bin/python3.12 -m venv venv && venv/bin/pip install -q -r src/requirements.txt -r src/lean/requirements.txt && venv/bin/pip freeze"
+ ],
+ "cwd": "/srv/rlt-e-a",
+ "started_utc": "2026-12-30T02:35:06+00:00",
+ "seconds": 3.28,
+ "exit": 1,
+ "timed_out": false,
+ "max_child_rss_kib": 78940,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/03-venv.txt",
+ "log_bytes": 146,
+ "log_sha256": "8fd5adc3a6df42f16b1d346a5df3e99c62fa34eef8eba863330c02c82cdb4b36"
+}

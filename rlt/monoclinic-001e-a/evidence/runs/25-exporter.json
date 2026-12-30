@@ -1,0 +1,19 @@
+{
+ "label": "25-exporter",
+ "command": [
+  "bash",
+  "-c",
+  "git checkout -q v4.19.0 && git rev-parse HEAD && cat lean-toolchain && lake build && sha256sum .lake/build/bin/lean4export"
+ ],
+ "cwd": "/srv/rlt-e-a/ref/lean4export",
+ "started_utc": "2026-12-30T02:48:28+00:00",
+ "seconds": 33.99,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 946624,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/25-exporter.txt",
+ "log_bytes": 314,
+ "log_sha256": "ec2ea2d09ea5b32ed28272fb805f2eeb9afd1bb8787eee4bd08b4168684658f7"
+}

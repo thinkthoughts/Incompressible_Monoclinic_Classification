@@ -1,0 +1,18 @@
+{
+ "label": "06-lean-source",
+ "command": [
+  "make",
+  "lean-source"
+ ],
+ "cwd": "/srv/rlt-replay/r/src",
+ "started_utc": "2026-12-30T03:12:31+00:00",
+ "seconds": 3.67,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 290888,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/06-lean-source.txt",
+ "log_bytes": 263,
+ "log_sha256": "43b9970f5dc6f8bebfb6b65d478487c75f503d5d760fe9254453f5617e6a643a"
+}

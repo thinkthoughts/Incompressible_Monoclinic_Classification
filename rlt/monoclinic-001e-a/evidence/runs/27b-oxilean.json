@@ -1,0 +1,19 @@
+{
+ "label": "27b-oxilean",
+ "command": [
+  "bash",
+  "-c",
+  "git fetch -q --depth 1 https://github.com/thinkthoughts/oxilean rlt-oxi-001 && git rev-parse FETCH_HEAD && git show FETCH_HEAD:Cargo.lock > Cargo.lock && sha256sum Cargo.lock && cargo build -q --release --locked -p oxilean-verify && sha256sum target/release/oxilean-verify && target/release/oxilean-verify --version"
+ ],
+ "cwd": "/srv/rlt-e-a/ref/oxilean",
+ "started_utc": "2026-12-30T02:51:15+00:00",
+ "seconds": 84.97,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 1014640,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/27b-oxilean.txt",
+ "log_bytes": 428,
+ "log_sha256": "589283f06fa82e4ed98e26796a74664694b6633766d3f3880ffe947e83fe2244"
+}

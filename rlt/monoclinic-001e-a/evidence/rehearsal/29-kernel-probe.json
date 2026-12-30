@@ -1,0 +1,20 @@
+{
+ "label": "29-kernel-probe",
+ "command": [
+  "bash",
+  "/srv/rlt-e-a/final/scripts/kernel_probe.sh",
+  "/srv/rlt-replay/r",
+  "/srv/rlt-replay/r/probe"
+ ],
+ "cwd": "/srv/rlt-replay/r",
+ "started_utc": "2026-12-30T03:38:18+00:00",
+ "seconds": 30.61,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 2618936,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/29-kernel-probe.txt",
+ "log_bytes": 6130,
+ "log_sha256": "5a4575e775a4ceba9061028a27e12db3b133c1159b99efb15107c5b3e966702e"
+}

@@ -1,0 +1,18 @@
+{
+ "label": "05-lean-index",
+ "command": [
+  "make",
+  "lean-index"
+ ],
+ "cwd": "/srv/rlt-e-a/src",
+ "started_utc": "2026-12-30T02:35:27+00:00",
+ "seconds": 1.59,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 212100,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/05-lean-index.txt",
+ "log_bytes": 152,
+ "log_sha256": "1dabd7d5ce6c02540922eb387edc8674543cdfcc979ffc49195546890df99f66"
+}

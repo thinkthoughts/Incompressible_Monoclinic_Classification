@@ -1,0 +1,505 @@
+{
+ "fresh_objects": 83,
+ "identical_to_receipts": 83,
+ "different": [],
+ "objects": [
+  {
+   "module": "MCBase.Cartesian",
+   "sha256": "9e1ca1dbb5b17de835e2e2568b3e0eab225fcf7914cb71a6079e76481ed34e5c",
+   "bytes": 431232,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase.Closed",
+   "sha256": "32155ac13e9485b0a1f826ba616ce465bcf29b4ccdd8b37fe4bab4a12794579d",
+   "bytes": 148056,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase.Exact",
+   "sha256": "f329c0f5df47279cd9eb926dc860288f21d1593be03c2890db4bb38687d70e5d",
+   "bytes": 204056,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase.Local",
+   "sha256": "0a694a5d85749ce08da82d98e7148a907679d0aefd9e9d3d18dc9f2f2ebc9386",
+   "bytes": 129632,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase.Moving",
+   "sha256": "9dd6f7b3a20bc56856a03199bcb43124a977cfc92dfe59d9c59b32137e591837",
+   "bytes": 533696,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase.Pressure",
+   "sha256": "06dc2f66aba0aff922c1f7d834b79f37bb3f645edc3b50de785e664b5db4dfd4",
+   "bytes": 178640,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase.PressureUpgrade",
+   "sha256": "c03079e1faefb24cf10f8105975b3801876278c09bde99f5d91d60b84378cc9a",
+   "bytes": 119904,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase.Product",
+   "sha256": "8b1bf7f1fc0809119b7fa839244254b48a31f2bdc29a45c9b580403cb7df0e8d",
+   "bytes": 414928,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase.Radial",
+   "sha256": "4c3e5321853fcd744be2c7ccbe4daa0064176327c1f76f675395c49d9aeb299b",
+   "bytes": 434024,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase.Regularity",
+   "sha256": "138a915d236ac088d2414e8372a901a640323b2b3926f014ccd94e0a1e9790f3",
+   "bytes": 185768,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase.Surface",
+   "sha256": "d8431cb7de153f7a41cc51395205611042a5d61349298b85603a94a1e29b8371",
+   "bytes": 195472,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase.Work",
+   "sha256": "5c4117ef1d5c0304be247cf3b7f790ef6f6fa73a3abf4609821f9a0968f07e6d",
+   "bytes": 288992,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCBase",
+   "sha256": "cc89b482680ae1763dcf444bb08750cc755e2331525b5bf6625ecc027d0ecb6f",
+   "bytes": 30112,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.Azimuthal",
+   "sha256": "e9bf8d9df0531423104bd03546f0134b826e7f4d313c6953f922448e4b3cde46",
+   "bytes": 356080,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.Continuation",
+   "sha256": "eca1a35d8bb0bd37b3d665a0976c4e61642bf7101dd77395275698a0a1b57b95",
+   "bytes": 488128,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.Meridian",
+   "sha256": "ec75ade31d40836572b6fca9bcf7b76f1d678b58ba57d53eb7ce78c14468f1b0",
+   "bytes": 255640,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.Normal",
+   "sha256": "e77dfd5ce364006a9098b50243f44c19dd207aac1f5acfef7aa3742d039b3990",
+   "bytes": 253152,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.Phase",
+   "sha256": "75a7556ff34cd1f8b464cfc4045cdcfb4117dc82698fb8065d5dea84e55f4cce",
+   "bytes": 981128,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.PlaneCylinder",
+   "sha256": "8f3bc964abd07854fd018ccbc64715fed9f336fb419012c1ee899658ad18084f",
+   "bytes": 370024,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.PlaneFactor",
+   "sha256": "ed2fc028621ecde70bde078b08f5b340ca73dc1897124698922e4650c62f47fb",
+   "bytes": 196312,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.PlaneForce",
+   "sha256": "fb9626517d5fb36dfad5cf6f659fbbb225bde90461c575d9f721595baf46cefb",
+   "bytes": 480224,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.PlaneFrame",
+   "sha256": "7f4efeba1c491b8532807feec403bd7219b1c935eda88528fd029ff7edbf8464",
+   "bytes": 950536,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.PlaneMark",
+   "sha256": "43429f9550b700bfcb32bb3c5256965f2709b95cf569fbee5b5b74be93bfb3bb",
+   "bytes": 527344,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.PlaneProfiles",
+   "sha256": "9f83da073be4a93797b00ec869226fdbd3ee5927e8be5e38bf4e8b324cc146dc",
+   "bytes": 328832,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.Polyanalytic",
+   "sha256": "32357ddfc7a0aa691cd7c454d9f2c0dd8be9d84989549d414dd5e10c43936bd6",
+   "bytes": 302720,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.Polynomial",
+   "sha256": "bfad3f1ef36ab816e3bc6737b3201257f1705e93d522c7e071d899b2d3641ff2",
+   "bytes": 400080,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.Pullback",
+   "sha256": "39425509e310a150c3daf8f5854f0fbf3f8b8ae63a2677aee6badce40d6f8820",
+   "bytes": 908496,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.Real",
+   "sha256": "f9d0e1e6733e70110b0fdae6ef3ff2aa234292f22972013ba9af7b2e1d131649",
+   "bytes": 318840,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.Shell",
+   "sha256": "daefc090476bdefd40712c9d5c6858136ce763b0820a736086720f155c856025",
+   "bytes": 681232,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.ShellAngle",
+   "sha256": "408aa760ef8ff8cd98d5b5b202fcdbc3086c8fd0fb5ab37f0925390e5c65eb3c",
+   "bytes": 199936,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.ShellAxes",
+   "sha256": "319b7ccb7e701e09131ce76534d9f8e4c37e905d85091234b29379f780677e7a",
+   "bytes": 932080,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.ShellLayout",
+   "sha256": "0998a1bf0befc2dfef9e66379890d2d9a5fe9e967d6d62c224b94c9852bf7354",
+   "bytes": 381152,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.ShellLocal",
+   "sha256": "69b8a1dbc9e9c43a1819d4cfba46dd2d6de5a2205c063434bc1d7335c976ef4c",
+   "bytes": 297840,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.ShellProfile",
+   "sha256": "87126709979ca30e3626ec9efc5610aa50c3073ab5c0d4a6fdb543bac16b0a56",
+   "bytes": 759712,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.ShellSection",
+   "sha256": "279202bb29197ad9e92bbfac99fdbc436cba6128abf51a5f9c92f32eeb87c2ef",
+   "bytes": 362056,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.ShellSpin",
+   "sha256": "abb2bb4dfe3ead0be0e511a1513c76e9ba5d411603102e78e2d12d4673037766",
+   "bytes": 237760,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.ShellStress",
+   "sha256": "e5d6542106790108a95bd8e913420dc6c3f98a8261ec0b07c404ba8904fd43c6",
+   "bytes": 487368,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.ShellWork",
+   "sha256": "3f96427c33d564cb5aa3423db77c7ebf0380261488099c22f801df5131af2787",
+   "bytes": 346200,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.Sphere",
+   "sha256": "8611b3b1bd4996dfad127d865f958d8bcf005aca4bbbd22547056551aea15526",
+   "bytes": 194784,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.SphereAmbient",
+   "sha256": "8d35d027ced12878f8d7cc0a399e958f5a6adcf7b88a9cfae80d36d4146b56aa",
+   "bytes": 226088,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.SphereChart",
+   "sha256": "3d188025760d46cf8ba9705152087e80c27cd1cdae68d82cc0096748773d354f",
+   "bytes": 516648,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.SphereForce",
+   "sha256": "94527ebe58d3fbe6db9ab010ae3f1d0d8669582eb3e8d9cdb9f2e19756502462",
+   "bytes": 352424,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.SphereFrame",
+   "sha256": "fe97b1228de3f856beecaa4c3a212e642b624ad8f2b4345d201c717eb6678c4f",
+   "bytes": 659736,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.SphereMetric",
+   "sha256": "74aa72eb019e352fff4ab9e5cfb32dee74d11f9f2d3f13ea51568e48a1f26646",
+   "bytes": 299872,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.SphereNull",
+   "sha256": "9c452385e89658766f5700adce6e8c5a49cf57d6f2eb7b304d509e675d54a406",
+   "bytes": 406264,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly.SpherePDE",
+   "sha256": "b40ac15eae53d8eeb342ca49efa146289a5fb1738f02215baf92036b8ef5bc6d",
+   "bytes": 425624,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCEarly",
+   "sha256": "e6a2febc81a8785cbc29c953119f3ec55d62e4be9c4b9cd45c0df1f2aa18b537",
+   "bytes": 33440,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCJoin.FortyFour",
+   "sha256": "b160e2a52f70e8641f61b1ce50425fe92709f7c6d5da84eaaa5e81859bb35b3b",
+   "bytes": 76680,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCJoin.Nonprincipal",
+   "sha256": "3ad210a41a5f52c3b5c27fe4f42662179b246c2da76b9f78000804711ee467b5",
+   "bytes": 183696,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Centre",
+   "sha256": "46d7aed62e4583e8cfd3481dcbee868751a5d91af9b402a19d71295834b5a084",
+   "bytes": 311632,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Channels",
+   "sha256": "4ca9d7275d6d9006a96a9f3db27041aa5c9029eab38fffc186512fba416460a1",
+   "bytes": 298032,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Core",
+   "sha256": "5a833633791c93dbf5ce5089d7cd1d177089211472c82b619a3f8ecb6a118276",
+   "bytes": 696688,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Experiments",
+   "sha256": "f995a9e4475f6be10e210be25c683b10fb0ea279ee14317a6c9e025ca13d6fa8",
+   "bytes": 352720,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.FifthStress",
+   "sha256": "91af05e4bc507ca91592d2b553d4e85e43ee25315a3f1a925808e504c98e3d16",
+   "bytes": 454080,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.FiveComparisons",
+   "sha256": "30719a38f8a0981ba615653f2acd75632ac7a54de6eeee4aff66a9acab105d83",
+   "bytes": 242040,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.FiveReadings",
+   "sha256": "1979c63ac299df97a5f0693b7bf77ddb127c49a404fb4dbfa7b5ef0eab1052e7",
+   "bytes": 349960,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.FourSamples",
+   "sha256": "8d0910ac53d672c7147aaa970fd284916d3a62513d8f46b1560812e4690dd5e0",
+   "bytes": 290120,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.GramPencil",
+   "sha256": "6d01afbb4e62f38ac0d0f1bac736e8b756d55faa3b2e8e3bac7315143475a805",
+   "bytes": 831768,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.LocalLaw",
+   "sha256": "6deb310c14dfaac9e7c39a233c564d0073cbcfc145b68597838b7118ac363a4b",
+   "bytes": 270736,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.NormalForces",
+   "sha256": "ad092565811c2ef332e5ca36ec488163c19db348ea38f0c712bd755cb6da3958",
+   "bytes": 589928,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Polarization",
+   "sha256": "af26384179116908532589f7479f6842126effd53e96331fe15f80ba0062eabc",
+   "bytes": 263888,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.PrincipalClosed",
+   "sha256": "e9c53a4a26c59d90a6c722967772908ffb038ede099da41d5ee0734d16ce938a",
+   "bytes": 217936,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.PrincipalData",
+   "sha256": "07d3e7732ccc115046d11b4496b4f2cf857aba338548263bfa6bee9069f897cd",
+   "bytes": 634296,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Real",
+   "sha256": "ee029d7623492333e2f62b168e4d18545ca020be3816d835d70b0670985f312e",
+   "bytes": 330000,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Reduced",
+   "sha256": "51f263ba695b6b385e8d52b6b439feefe9395c25d8bce80848f513e6aa237615",
+   "bytes": 662720,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.ReducedSmooth",
+   "sha256": "7ea14fc653150883f7ca6238121e41455f5395af6dc02d457dec92e7dafc7453",
+   "bytes": 285640,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Response",
+   "sha256": "d889f6d3b4b7b82265a6f8d5b4769b2433cfcc64c53bcc6848c4095b346788eb",
+   "bytes": 358856,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Sample",
+   "sha256": "4be49a058454d0d404463408d2bb7da31022f475ee082e3ffb3442f4162d1c1e",
+   "bytes": 239048,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Semicircle",
+   "sha256": "9633a19db9917d978d785cf885eccd6ce305cf0d088fd87118154f58a6f15332",
+   "bytes": 440416,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.ShortCubic",
+   "sha256": "6a4ccb9d97bd607c7ea86a9c3a610b023fdb8727b75dc8d52a54807c8446e05b",
+   "bytes": 613616,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.ShortSquare",
+   "sha256": "25ebc30168f3ad44212b6e349b980e968d03d9b449d13460d95b9c40178eb630",
+   "bytes": 199360,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.SquareElimination",
+   "sha256": "43850d1321e301ac7e823760d2c627a0ba086e57d8e8da94f6f9f65acd3f78c3",
+   "bytes": 450480,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Tip",
+   "sha256": "593f00769b9cde39072412ea74ceb0724613099bef04403f12cedcf94b21a1f5",
+   "bytes": 424344,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.TipAxes",
+   "sha256": "a5517d47ce3801195a0b24d8764ff05139b056a00cba6e5d91675bc2712333b6",
+   "bytes": 576512,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.TipBlock",
+   "sha256": "6a848c338ddb8dc4a8f894048754e514f5e005582fe86910f3fb94f0beb331ed",
+   "bytes": 687000,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.TipCircle",
+   "sha256": "eebb189b546faf77f1e0257268c644dfb82d6b956818ba240186812429c51333",
+   "bytes": 710208,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.TipEigen",
+   "sha256": "49f5ef9f71aa551b0e7e00995ecf787ae15f6b49c2554a1dfef35a8b8779451d",
+   "bytes": 610704,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.TipLocal",
+   "sha256": "117a711bdd7d7fab9741a7849404975c2039ead3fdd38e4b333adbd3a85574ec",
+   "bytes": 300280,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.TipPhysical",
+   "sha256": "b7c3d0fcd8710e4c196b2a003642801b87a0b04c4e6627b0b7ff9b23e8c2a2e0",
+   "bytes": 318648,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.TraceSamples",
+   "sha256": "3a2af4c5698f8b5fb387c219a5f7172f05fbb5d8360813993a1240d092318f46",
+   "bytes": 1083520,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.TraceStress",
+   "sha256": "588e8911c81d27f96ead5c5936b76a296af8baa34165148b1474c9a48254840f",
+   "bytes": 387480,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Triad",
+   "sha256": "7de412121bec4be90b56c416800ebeb5940d2349a994c76e6f2158aaf5d2907c",
+   "bytes": 1930240,
+   "same_as_receipt": true
+  },
+  {
+   "module": "MCMechanics.Virtual",
+   "sha256": "feb197ef663589cdeaf6a6534ea592903941fe70e755864ff892ab9f203f4a0f",
+   "bytes": 540536,
+   "same_as_receipt": true
+  }
+ ]
+}

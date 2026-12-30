@@ -1,0 +1,22 @@
+{
+ "label": "11-account",
+ "command": [
+  "/srv/rlt-replay/r/venv/bin/python",
+  "-I",
+  "/srv/rlt-e-a/final/scripts/account.py",
+  "src",
+  "x",
+  "evidence/accounting.json"
+ ],
+ "cwd": "/srv/rlt-replay/r",
+ "started_utc": "2026-12-30T03:13:26+00:00",
+ "seconds": 132.34,
+ "exit": 1,
+ "timed_out": false,
+ "max_child_rss_kib": 1251548,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/11-account.txt",
+ "log_bytes": 127,
+ "log_sha256": "58b4b614552b9fb3be5b0cf19fe164aceb5b401b3bfb9fa1bf2b93f1325bfb56"
+}

@@ -1,0 +1,8 @@
+fb610ffe3c2b3228f0ce064af50f89efe50ba484
+7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13  Cargo.lock
+3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f  target/release/oxilean-verify
+oxilean-verify 0.1.7
+exporter:           lean4export 3.1.0 (bin/leanexport, bundled with Lean)
+lean4export commit: 0b77e12952ad39077d80d8bd6b66d601f225c321
+Lean toolchain:     v4.37.0-rc1
+NDJSON format:      3.1.0

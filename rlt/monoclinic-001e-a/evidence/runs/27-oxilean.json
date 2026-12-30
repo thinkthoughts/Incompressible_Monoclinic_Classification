@@ -1,0 +1,19 @@
+{
+ "label": "27-oxilean",
+ "command": [
+  "bash",
+  "-c",
+  "git init -q oxilean && cd oxilean && git fetch -q --depth 1 https://github.com/thinkthoughts/oxilean 906967a92fe89636fbf6c03b4baba748c0d30345 && git checkout -q FETCH_HEAD && git rev-parse HEAD && ls && cat rust-toolchain* 2>/dev/null; grep -rln \"oxilean-verify\" --include=Cargo.toml . ; cargo build -q --release --locked --bin oxilean-verify && ls -la target/release/oxilean-verify && sha256sum target/release/oxilean-verify && target/release/oxilean-verify --help"
+ ],
+ "cwd": "/srv/rlt-e-a/ref",
+ "started_utc": "2026-12-30T02:50:27+00:00",
+ "seconds": 7.8,
+ "exit": 101,
+ "timed_out": false,
+ "max_child_rss_kib": 143052,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/27-oxilean.txt",
+ "log_bytes": 629,
+ "log_sha256": "6986f52853babe16f2f2350c71464fd11da038275b6640cf5b6c4170c890bec2"
+}

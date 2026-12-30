@@ -1,0 +1,176 @@
+laws export exit 0 bytes 155886 sha256 95a859f207c1eec2e9c5bff9c83c4e8a1a3aab4bd6018fc7dd2ce40452dbed50
+{"meta":{"lean":{"version":"4.19.0","githash":"6caaee842e9495688c1567e78c0e68dbb96942aa"},"format":{"version":"3.1.0"},"exporter":{"version":"3.1.0","name":"lean4export"}}}
+laws nanoda exit 0
+nanoda verdicts {'verified': 110} targets {'Mono.Mechanics.lawCount': 'verified'}
+laws oxilean exit 0
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.19.0",
+    "file_lean_githash": "6caaee842e9495688c1567e78c0e68dbb96942aa"
+  },
+  "input": {
+    "path": "/srv/rlt-e-a/probe/laws.ndjson",
+    "sha256": "95a859f207c1eec2e9c5bff9c83c4e8a1a3aab4bd6018fc7dd2ce40452dbed50",
+    "size_bytes": 155886,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 76,
+    "unsupported": 0,
+    "rejected": 0,
+    "wall_ms": 12
+  },
+  "unsupported_features": [],
+  "rejected": []
+}
+76 verified · 0 unsupported · 0 rejected
+
+polarize export exit 0 bytes 58981 sha256 1a8f945af55d3bfe3aba3c087e26d8a87974acfe31f1285e5cc70d199bf20cb5
+{"meta":{"lean":{"version":"4.19.0","githash":"6caaee842e9495688c1567e78c0e68dbb96942aa"},"format":{"version":"3.1.0"},"exporter":{"version":"3.1.0","name":"lean4export"}}}
+polarize nanoda exit 0
+nanoda verdicts {'verified': 40} targets {'Mono.Mechanics.sum_test_iff': 'verified'}
+polarize oxilean exit 0
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.19.0",
+    "file_lean_githash": "6caaee842e9495688c1567e78c0e68dbb96942aa"
+  },
+  "input": {
+    "path": "/srv/rlt-e-a/probe/polarize.ndjson",
+    "sha256": "1a8f945af55d3bfe3aba3c087e26d8a87974acfe31f1285e5cc70d199bf20cb5",
+    "size_bytes": 58981,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 23,
+    "unsupported": 0,
+    "rejected": 0,
+    "wall_ms": 4
+  },
+  "unsupported_features": [],
+  "rejected": []
+}
+23 verified · 0 unsupported · 0 rejected
+
+ballmem export exit 0 bytes 33753985 sha256 99c30b1f23c709b4ebaa1e331917d8dc61a2c1ceac9e779531193b8eafab31e3
+{"meta":{"lean":{"version":"4.19.0","githash":"6caaee842e9495688c1567e78c0e68dbb96942aa"},"format":{"version":"3.1.0"},"exporter":{"version":"3.1.0","name":"lean4export"}}}
+ballmem nanoda exit 0
+nanoda verdicts {'verified': 9559} targets {'Mono.Cartesian.Ball.mem': 'verified'}
+ballmem oxilean exit 0
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.19.0",
+    "file_lean_githash": "6caaee842e9495688c1567e78c0e68dbb96942aa"
+  },
+  "input": {
+    "path": "/srv/rlt-e-a/probe/ballmem.ndjson",
+    "sha256": "99c30b1f23c709b4ebaa1e331917d8dc61a2c1ceac9e779531193b8eafab31e3",
+    "size_bytes": 33753985,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 8827,
+    "unsupported": 0,
+    "rejected": 0,
+    "wall_ms": 5814
+  },
+  "unsupported_features": [],
+  "rejected": []
+}
+8827 verified · 0 unsupported · 0 rejected
+
+semicircle export exit 0 bytes 40108275 sha256 661a158fc7067eca362dc56e7d0c506c41b993da59a2b4746791e28d27084e4f
+{"meta":{"lean":{"version":"4.19.0","githash":"6caaee842e9495688c1567e78c0e68dbb96942aa"},"format":{"version":"3.1.0"},"exporter":{"version":"3.1.0","name":"lean4export"}}}
+semicircle nanoda exit 0
+nanoda verdicts {'verified': 9750} targets {'Mono.Mechanics.semicircle': 'verified'}
+semicircle oxilean exit 0
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.19.0",
+    "file_lean_githash": "6caaee842e9495688c1567e78c0e68dbb96942aa"
+  },
+  "input": {
+    "path": "/srv/rlt-e-a/probe/semicircle.ndjson",
+    "sha256": "661a158fc7067eca362dc56e7d0c506c41b993da59a2b4746791e28d27084e4f",
+    "size_bytes": 40108275,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 9012,
+    "unsupported": 0,
+    "rejected": 0,
+    "wall_ms": 6707
+  },
+  "unsupported_features": [],
+  "rejected": []
+}
+9012 verified · 0 unsupported · 0 rejected
+
+laws-mutant export exit 0 bytes 155886 sha256 72ac857c301d685d9028194e4acb7219f98a1e4933eea52f6c7a7781c3514a72
+{"meta":{"lean":{"version":"4.19.0","githash":"6caaee842e9495688c1567e78c0e68dbb96942aa"},"format":{"version":"3.1.0"},"exporter":{"version":"3.1.0","name":"lean4export"}}}
+laws-mutant nanoda exit 1
+nanoda verdicts {'verified': 109, 'rejected': 1} targets {'Mono.Mechanics.lawCount': 'rejected'}
+laws-mutant oxilean exit 1
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.19.0",
+    "file_lean_githash": "6caaee842e9495688c1567e78c0e68dbb96942aa"
+  },
+  "input": {
+    "path": "/srv/rlt-e-a/probe/laws-mutant.ndjson",
+    "sha256": "72ac857c301d685d9028194e4acb7219f98a1e4933eea52f6c7a7781c3514a72",
+    "size_bytes": 155886,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 75,
+    "unsupported": 0,
+    "rejected": 1,
+    "wall_ms": 15
+  },
+  "unsupported_features": [],
+  "rejected": [
+    {
+      "name": "Mono.Mechanics.lawCount",
+      "reason": "TypeMismatch { expected: App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Co75 verified · 0 unsupported · 1 rejected
+

@@ -1,0 +1,18 @@
+{
+ "label": "10-replay",
+ "command": [
+  "make",
+  "replay"
+ ],
+ "cwd": "/srv/rlt-replay/r/src",
+ "started_utc": "2026-12-30T03:16:24+00:00",
+ "seconds": 635.6,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 269944,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/10-replay.txt",
+ "log_bytes": 262,
+ "log_sha256": "caad7a4c2ef9cce02553600eaf7120fff8fa8a00a0afae311bfebff186005a20"
+}

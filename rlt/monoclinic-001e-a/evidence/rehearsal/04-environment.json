@@ -1,0 +1,19 @@
+{
+ "label": "04-environment",
+ "command": [
+  "bash",
+  "-c",
+  "uname -a; nproc; free -b; df -B1 .; python --version; make --version | head -1; g++ --version | head -1; git --version"
+ ],
+ "cwd": "/srv/rlt-replay/r",
+ "started_utc": "2026-12-30T03:12:30+00:00",
+ "seconds": 0.02,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 16328,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/04-environment.txt",
+ "log_bytes": 509,
+ "log_sha256": "d4c8dcbc646e45bd3cb44b289f7147ef49081d9783016c1f0463f71e97ae2809"
+}

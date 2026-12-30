@@ -1,0 +1,1 @@
+{'fresh_objects': 83, 'identical_to_receipts': 83, 'different': []}

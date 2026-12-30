@@ -1,0 +1,5 @@
+6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  lean.tar.zst
+-rw-r--r-- 1 auditor auditor 343842845 Dec 30 02:42 lean.tar.zst
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+1.6G	/srv/rlt-e-a/elan

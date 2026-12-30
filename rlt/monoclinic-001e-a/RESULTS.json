@@ -1,0 +1,549 @@
+{
+ "assignment": "RLT-MONOCLINIC-001E-A",
+ "role": "developer candidate, awaiting independent acceptance",
+ "upstream_commit": "f3ee6f1cbee971b332490dfb650b1ba795d7d4a1",
+ "specification": "thinkthoughts/Incompressible_Monoclinic_Classification_PreLean@6157a2cb5a378cc6e637817978859175564aeb3b:RLT-MONOCLINIC-001E-A.md",
+ "verdict_vocabulary": {
+  "PASS": "the stated criterion was met and is backed by the listed evidence",
+  "FAIL": "the criterion was tested and missed",
+  "UNSUPPORTED": "the released data or tool cannot decide it",
+  "TIMEOUT": "stopped at its time limit",
+  "BLOCKED": "a prerequisite was unavailable",
+  "NOT_RUN": "left undone, with the reason"
+ },
+ "obligations": [
+  {
+   "id": "E-A01",
+   "obligation": "Intake",
+   "verdict": "PASS",
+   "basis": "Fresh checkout of the upstream commit by a non-root user; tree equal to the fork; licence, layout, pins and machine resources recorded.",
+   "runs": {
+    "01-fetch": 0,
+    "04-environment": 0,
+    "03-venv": 1,
+    "03b-venv": 0
+   },
+   "evidence": [
+    {
+     "file": "integrity.json",
+     "at": "commit",
+     "value": "f3ee6f1cbee971b332490dfb650b1ba795d7d4a1"
+    },
+    {
+     "file": "integrity.json",
+     "at": "tree",
+     "value": "e46df95d7cfdbceb9870523eb4618f494e150df7"
+    },
+    {
+     "file": "integrity.json",
+     "at": "tracked_files",
+     "value": 557
+    },
+    {
+     "file": "integrity.json",
+     "at": "pins_agree",
+     "value": true
+    }
+   ],
+   "remaining": []
+  },
+  {
+   "id": "E-A02",
+   "obligation": "Artifact integrity",
+   "verdict": "PASS",
+   "basis": "Manifest run first on the untouched checkout, then an independent digest, member and path check of the tree and all three archives.",
+   "runs": {
+    "02-manifest": 0,
+    "16-integrity": 0
+   },
+   "evidence": [
+    {
+     "file": "integrity.json",
+     "at": "manifest_entries",
+     "value": 556
+    },
+    {
+     "file": "integrity.json",
+     "at": "manifest_digest_failures",
+     "value": []
+    },
+    {
+     "file": "integrity.json",
+     "at": "source_inventory_digest_failures",
+     "value": []
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Lean-056.zip/sha256",
+     "value": "cbea9e0fb7b39cc94a8219b77d56cb8629e9c7806ed1a73366a1750cc0751c27"
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Lean-056.zip/members",
+     "value": 12512
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Lean-056.zip/missing",
+     "value": []
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Lean-056.zip/unexpected",
+     "value": []
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Prints-056.zip/sha256",
+     "value": "618105b2cbb03b20cfe8e42f6449330492ae8c95d0b1569c81aa1cdb110c3d79"
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Prints-056.zip/members",
+     "value": 630
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Prints-056.zip/missing",
+     "value": []
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Prints-056.zip/unexpected",
+     "value": []
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Kernel-056.zip/sha256",
+     "value": "59c4ff96b7ddefb4d63745388656445acef58605b8b08953da185970549352cb"
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Kernel-056.zip/members",
+     "value": 5
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Kernel-056.zip/missing",
+     "value": []
+    },
+    {
+     "file": "integrity.json",
+     "at": "archives/Monoclinic-Kernel-056.zip/unexpected",
+     "value": []
+    }
+   ],
+   "remaining": []
+  },
+  {
+   "id": "E-A03",
+   "obligation": "Architecture",
+   "verdict": "PASS",
+   "basis": "Project, import and entry-point inventory recomputed from the Lean text.",
+   "runs": {
+    "06-lean-source": 0
+   },
+   "evidence": [
+    {
+     "file": "accounting.json",
+     "at": "projects/Leaves/lean_files",
+     "value": 1006
+    },
+    {
+     "file": "accounting.json",
+     "at": "projects/Twist/lean_files",
+     "value": 1043
+    },
+    {
+     "file": "accounting.json",
+     "at": "projects/Contact/lean_files",
+     "value": 1448
+    },
+    {
+     "file": "accounting.json",
+     "at": "projects/Mechanics/lean_files",
+     "value": 9003
+    },
+    {
+     "file": "accounting.json",
+     "at": "terminal_coverage/modules",
+     "value": 9223
+    },
+    {
+     "file": "accounting.json",
+     "at": "terminal_coverage/modules_outside",
+     "value": 3276
+    },
+    {
+     "file": "accounting.json",
+     "at": "terminal_coverage/public_theorems_outside",
+     "value": 12514
+    },
+    {
+     "file": "integrity.json",
+     "at": "schedule/longest_import_chain",
+     "value": 247
+    }
+   ],
+   "remaining": []
+  },
+  {
+   "id": "E-A04",
+   "obligation": "Declaration accounting",
+   "verdict": "PASS",
+   "basis": "Every count that the released files can support was recomputed. One mismatch is reported: safe roots are module-by-name rows, 175,044 distinct names.",
+   "runs": {
+    "11b-account": 1
+   },
+   "evidence": [
+    {
+     "file": "accounting.json",
+     "at": "mismatches/0/observed",
+     "value": 175044
+    },
+    {
+     "file": "accounting.json",
+     "at": "mismatches/0/expected",
+     "value": 182654
+    },
+    {
+     "file": "accounting.json",
+     "at": "closure/repeated_root_names/extra_rows",
+     "value": 7610
+    },
+    {
+     "file": "accounting.json",
+     "at": "closure/repeated_root_names/all_equation_lemmas",
+     "value": true
+    },
+    {
+     "file": "accounting.json",
+     "at": "header_examples_in_public_index",
+     "value": [
+      "Mono.Audit.collisionExample",
+      "Mono.Audit.distinct_lifts_same_record"
+     ]
+    },
+    {
+     "file": "accounting.json",
+     "at": "closure/reachable_reported",
+     "value": 247072
+    },
+    {
+     "file": "accounting.json",
+     "at": "closure/reachable_names_released",
+     "value": 0
+    }
+   ],
+   "parts": {
+    "reachable constant count": "UNSUPPORTED by the released data"
+   },
+   "remaining": [
+    "The 247,072 reachable constants are recorded as one number, without names. Recounting them needs a fresh traversal."
+   ]
+  },
+  {
+   "id": "E-A05",
+   "obligation": "Evidence replay",
+   "verdict": "PASS",
+   "basis": "Index, source, archived evidence, review, selected check and all 24 calculation groups under the pinned Python packages; nine controls on the checker.",
+   "runs": {
+    "05-lean-index": 0,
+    "06-lean-source": 0,
+    "07-evidence": 0,
+    "08-review": 0,
+    "09-check": 0,
+    "10-replay": 0,
+    "13-controls": 0,
+    "14-compare-replays": 0
+   },
+   "evidence": [
+    {
+     "file": "replays.json",
+     "at": "summary/passed",
+     "value": 24
+    },
+    {
+     "file": "replays.json",
+     "at": "summary/commands",
+     "value": 31
+    },
+    {
+     "file": "replays.json",
+     "at": "summary/identical_after_masking",
+     "value": 24
+    },
+    {
+     "file": "controls.json",
+     "at": "all_as_expected",
+     "value": true
+    }
+   ],
+   "parts": {
+    "make exact": "NOT_RUN"
+   },
+   "remaining": [
+    "`make exact`: this machine has TeX Live 2023, the record asks for the Debian 13 TeX environment."
+   ]
+  },
+  {
+   "id": "E-A06",
+   "obligation": "Mathematical map",
+   "verdict": "PASS",
+   "basis": "Principal printed claims, the 50 comparisons and the exact types read and mapped in CLAIM-MAP.tsv, with direction and assumptions. An overview by an AI reader; semantic equivalence stays a question for mathematicians.",
+   "runs": {
+    "12-hypotheses": 0
+   },
+   "evidence": [
+    {
+     "file": "hypotheses.json",
+     "at": "terminal/Mono.Join.fortyfour/isotropic_premise_in_type",
+     "value": false
+    },
+    {
+     "file": "hypotheses.json",
+     "at": "terminal/Mono.Join.Classification.frame_theorem/isotropic_premise_in_type",
+     "value": false
+    },
+    {
+     "file": "hypotheses.json",
+     "at": "terminal/Mono.Join.PressureSpin.Ravel.component/isotropic_premise_in_type",
+     "value": false
+    },
+    {
+     "file": "hypotheses.json",
+     "at": "terminal/Mono.Join.Classification.body_converse/isotropic_premise_in_type",
+     "value": false
+    },
+    {
+     "file": "hypotheses.json",
+     "at": "terminal/Mono.Join.Classification.body_necessary/isotropic_premise_in_type",
+     "value": true
+    },
+    {
+     "file": "hypotheses.json",
+     "at": "terminal/Mono.Join.Classification.subballs_atlas/isotropic_premise_in_type",
+     "value": true
+    }
+   ],
+   "remaining": []
+  },
+  {
+   "id": "E-A07",
+   "obligation": "Trust boundary",
+   "verdict": "PASS",
+   "basis": "Logical axioms, explicit premises, runtime inventory and the reach of the public checker recorded separately.",
+   "runs": {
+    "15-interface": 0
+   },
+   "evidence": [
+    {
+     "file": "accounting.json",
+     "at": "axiom_sets_of_public_theorems",
+     "value": {
+      "Classical.choice Quot.sound propext": 41619,
+      "Quot.sound propext": 3219,
+      "propext": 3151,
+      "none": 788,
+      "Classical.choice propext": 18,
+      "Quot.sound": 12,
+      "Classical.choice": 3
+     }
+    },
+    {
+     "file": "accounting.json",
+     "at": "source_token_scan/sorry/occurrences",
+     "value": 0
+    },
+    {
+     "file": "accounting.json",
+     "at": "source_token_scan/native_decide/occurrences",
+     "value": 0
+    },
+    {
+     "file": "accounting.json",
+     "at": "source_token_scan/axiom/occurrences",
+     "value": 0
+    },
+    {
+     "file": "accounting.json",
+     "at": "source_token_scan/skipKernelTC/occurrences",
+     "value": 0
+    },
+    {
+     "file": "accounting.json",
+     "at": "source_token_scan/decide +kernel/occurrences",
+     "value": 7674
+    },
+    {
+     "file": "interface.json",
+     "at": "statement_file/identical",
+     "value": true
+    },
+    {
+     "file": "interface.json",
+     "at": "smoothness_of_law",
+     "value": {
+      "SmoothIsotropic premise": "ContDiffOn ℝ ∞ W Ω",
+      "Ericksen.Local.incompressible": "ContDiffOn ℝ 3 W Ω"
+     }
+    },
+    {
+     "file": "interface.json",
+     "at": "ericksen_namespace_names_in_stage056",
+     "value": 2467
+    },
+    {
+     "file": "interface.json",
+     "at": "theorems_naming_analyticConstraintInterior/count",
+     "value": 35
+    },
+    {
+     "file": "interface.json",
+     "at": "theorems_naming_analyticConstraintInterior/inside_terminal_import_cone",
+     "value": 0
+    },
+    {
+     "file": "interface.json",
+     "at": "theorems_with_unfolded_isotropic_premise/count",
+     "value": 56
+    }
+   ],
+   "remaining": [
+    "SmoothIsotropic is an assumption of general necessity. No joint build with the Ericksen project exists."
+   ]
+  },
+  {
+   "id": "E-A08",
+   "obligation": "Independent replay readiness",
+   "verdict": "PASS",
+   "basis": "The assessment is complete. A bounded probe compiled the 83-module cone of Theorem 11.2 and ran two further kernels on four small exports.",
+   "runs": {
+    "20-elan": 1,
+    "20b-toolchain": 0,
+    "21-lean-unpack": 0,
+    "22-lean-cache": 0,
+    "23-lake-fortyfour": 0,
+    "28-fresh-cone": 0,
+    "30-objects": 0,
+    "25-exporter": 0,
+    "26-nanoda": 0,
+    "27-oxilean": 101,
+    "27b-oxilean": 0,
+    "29-kernel-probe": 0,
+    "29b-kernel-probe": 0,
+    "29c-kernel-probe": 0
+   },
+   "evidence": [
+    {
+     "file": "fresh_cone.json",
+     "at": "modules",
+     "value": 83
+    },
+    {
+     "file": "fresh_cone.json",
+     "at": "comparison",
+     "value": {
+      "type same": 638,
+      "print same": 638,
+      "axioms same": 457
+     }
+    },
+    {
+     "file": "objects.json",
+     "at": "fresh_objects",
+     "value": 83
+    },
+    {
+     "file": "objects.json",
+     "at": "identical_to_receipts",
+     "value": 83
+    },
+    {
+     "file": "accounting.json",
+     "at": "receipts/all_modules/cpu_hours_recorded",
+     "value": 65.12
+    },
+    {
+     "file": "accounting.json",
+     "at": "receipts/all_modules/object_bytes",
+     "value": 12411333072
+    },
+    {
+     "file": "accounting.json",
+     "at": "receipts/terminal_closure/cpu_hours_recorded",
+     "value": 37.25
+    },
+    {
+     "file": "integrity.json",
+     "at": "schedule/critical_path_hours_all",
+     "value": 2.46
+    }
+   ],
+   "parts": {
+    "full cold build": "NOT_RUN, excluded by the assignment",
+    "large export": "NOT_RUN, excluded by the assignment"
+   },
+   "remaining": [
+    "Fresh Lean verification of the other 12,416 modules, which include every step of Theorems 28.1, 32.1, 13.1 and 14.1 beyond the probe.",
+    "Large exports to Nanoda and OxiLean."
+   ]
+  },
+  {
+   "id": "E-A09",
+   "obligation": "Acceptance and handoff",
+   "verdict": "PASS",
+   "basis": "Report, results, scripts, receipts, run sheet and manifest delivered; a clean replay from an empty directory was rehearsed on this machine.",
+   "runs": {},
+   "evidence": [],
+   "parts": {
+    "independent acceptance": "NOT_RUN"
+   },
+   "remaining": [
+    "Independent acceptance on another machine."
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "class": "documentation",
+   "status": "confirmed",
+   "where": "lean/README.md line 35; kernel/Scope.md",
+   "text": "The two header examples are rows 153 and 154 of the public index, and one is among the 48,810 theorems. The text places them outside it, and Scope.md counts them twice in 69,183 + 2 + 113,469. The additional roots are 113,471 rows."
+  },
+  {
+   "id": "F2",
+   "class": "documentation",
+   "status": "confirmed",
+   "where": "lean/README.md; kernel/Scope.md",
+   "text": "182,654 safe roots and 145,082 theorem constants count module-by-name rows. 1,754 equation lemmas were generated in several modules, giving 7,610 repeated rows. Distinct names: 175,044."
+  },
+  {
+   "id": "F3",
+   "class": "tooling",
+   "status": "confirmed",
+   "where": "lean/check.py, final message of kernel()",
+   "text": "The numbers 182,654 and 247,072 are literal text in the success message. After a consistent change of the recorded total to 247,000 the checker still printed 247,072 (control B2). SHA256SUMS catches the change."
+  },
+  {
+   "id": "Q1",
+   "class": "open question",
+   "status": "for discussion",
+   "where": "SmoothIsotropic; Ericksen.Local.necessity",
+   "text": "Stage 056 assumes balance for smooth laws only. The Ericksen statement assumes it for every C3 law. The stage 056 premise is therefore the stronger implication, and a connecting lemma is needed."
+  },
+  {
+   "id": "Q2",
+   "class": "open question",
+   "status": "for discussion",
+   "where": "Ericksen namespace",
+   "text": "All 2,467 public Ericksen names in Stage 056 are also declared in the Ericksen project, so a joint import needs one copy removed or renamed."
+  }
+ ],
+ "disclosure": {
+  "executor": "Claude Opus 5.6 (Anthropic), one session, 29 December 2026",
+  "exposure": "The executor read upstream documentation, scripts and reports before and during the audit, and the RLT specification. It did not open the RLT Theorem A.2 note.",
+  "reused": "Compiled mathlib objects at c44e0c8e came from the public mathlib cache and were not rebuilt."
+ }
+}

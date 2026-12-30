@@ -1,0 +1,18 @@
+{
+ "label": "22-lean-cache",
+ "command": [
+  "make",
+  "lean-cache"
+ ],
+ "cwd": "/srv/rlt-e-a/src",
+ "started_utc": "2026-12-30T02:42:51+00:00",
+ "seconds": 132.44,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 632216,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/22-lean-cache.txt",
+ "log_bytes": 3809,
+ "log_sha256": "1451fc2264c314f671a00fcf6ad283d1f7a014c2c6c0216a2a39fb6d7048236b"
+}

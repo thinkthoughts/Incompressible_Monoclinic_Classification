@@ -1,0 +1,3 @@
+python lean/check.py --source --assets "assets"
+Indexed 69,183 declarations, 48,810 theorems, 50 interfaces and 56 selected entries. Build receipts cover 12,499 imported modules.
+All 12,512 source and configuration files, imports and 315 driver partitions match.

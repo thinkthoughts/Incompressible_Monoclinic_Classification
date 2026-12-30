@@ -1,0 +1,22 @@
+{
+ "label": "11b-account",
+ "command": [
+  "/srv/rlt-e-a/venv/bin/python",
+  "-I",
+  "tools/account.py",
+  "src",
+  "x",
+  "evidence/accounting.json"
+ ],
+ "cwd": "/srv/rlt-e-a",
+ "started_utc": "2026-12-30T03:08:24+00:00",
+ "seconds": 130.46,
+ "exit": 1,
+ "timed_out": false,
+ "max_child_rss_kib": 1250028,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/11b-account.txt",
+ "log_bytes": 127,
+ "log_sha256": "58b4b614552b9fb3be5b0cf19fe164aceb5b401b3bfb9fa1bf2b93f1325bfb56"
+}

@@ -1,0 +1,19 @@
+{
+ "label": "04-environment",
+ "command": [
+  "bash",
+  "-c",
+  "uname -a; nproc; free -b; df -B1 /srv; python --version; make --version|head -1; g++ --version|head -1; pdflatex --version|head -2; git --version; which elan lean lake || echo 'no Lean installed'"
+ ],
+ "cwd": "/srv/rlt-e-a",
+ "started_utc": "2026-12-30T02:35:10+00:00",
+ "seconds": 0.05,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 17192,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/04-environment.txt",
+ "log_bytes": 604,
+ "log_sha256": "226a624322c6f07e1f0dcd1027f1fbea19306f0d4c095cdfc8cc749a41ed1221"
+}

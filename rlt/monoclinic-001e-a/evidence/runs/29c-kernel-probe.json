@@ -1,0 +1,20 @@
+{
+ "label": "29c-kernel-probe",
+ "command": [
+  "bash",
+  "tools/kernel_probe.sh",
+  "/srv/rlt-e-a",
+  "/srv/rlt-e-a/probe"
+ ],
+ "cwd": "/srv/rlt-e-a",
+ "started_utc": "2026-12-30T03:07:21+00:00",
+ "seconds": 31.0,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 2577524,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/29c-kernel-probe.txt",
+ "log_bytes": 6110,
+ "log_sha256": "2e4934d84c52895f131148dd76eac7e9642ea3ea86265dc030fead69ff437a8f"
+}

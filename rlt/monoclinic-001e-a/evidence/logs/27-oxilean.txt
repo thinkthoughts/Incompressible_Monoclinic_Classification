@@ -1,0 +1,27 @@
+906967a92fe89636fbf6c03b4baba748c0d30345
+CHANGELOG.md
+CONTRIBUTING.md
+Cargo.toml
+LICENSE
+MANIFEST.md
+README.md
+TODO.md
+TODO_VERIFY.md
+crates
+deny.toml
+docs
+publish.sh
+riemann_verified.en.md
+riemann_verified.md
+scripts
+tests
+tools
+verify
+web
+./Cargo.toml
+./crates/oxilean-verify/Cargo.toml
+./crates/oxilean-kernel/Cargo.toml
+./crates/oxilean-export/Cargo.toml
+./crates/oxilean-verify-wasm/Cargo.toml
+error: cannot create the lock file /srv/rlt-e-a/ref/oxilean/Cargo.lock because --locked was passed to prevent this
+help: to generate the lock file without accessing the network, remove the --locked flag and use --offline instead.

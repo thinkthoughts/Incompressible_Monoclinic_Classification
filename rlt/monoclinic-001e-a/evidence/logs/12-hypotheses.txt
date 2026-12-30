@@ -1,0 +1,1 @@
+12 theorems name SmoothIsotropic; 56 carry a premise ending in 'listed c' {'narrower or older isotropic input': 31, 'smooth two-trace implication, unfolded': 25} {'Ericksen.Variable.analyticConstraintInterior': 35, 'Ericksen.Variable.orderedSpectralDimensionBound': 0, 'analyticConstraintInterior': 0, 'orderedSpectralDimensionBound': 0}

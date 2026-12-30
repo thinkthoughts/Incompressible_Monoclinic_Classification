@@ -1,0 +1,10 @@
+D1 DETECT refused | manifest flags 1 | one bit flipped in the Lean archive | AssertionError: Monoclinic-Lean-056.zip
+D2 DETECT refused | manifest flags 2 | isotropic premise replaced by True in one theorem, archive digest refreshed | AssertionError: Mechanics/MCJoin/RavelClassification.lean
+D3 DETECT refused | manifest flags 2 | one Lean file missing, archive digest refreshed | AssertionError
+D4 DETECT refused | manifest flags 1 | sorryAx added to one index row | AssertionError
+D5 DETECT refused | manifest flags 1 | one theorem removed from the index | AssertionError
+D6 DETECT refused | manifest flags 1 | one build receipt changed to a failure | AssertionError
+D7 DETECT refused | manifest flags 2 | sorryAx in one axiom report, digests and part receipt refreshed | AssertionError
+B1 BOUNDARY accepted | manifest flags 1 | object digest and build time replaced in one build receipt | Indexed 69,183 declarations, 48,810 theorems, 50 interfaces and 56 selected entries. Build
+B2 BOUNDARY accepted | manifest flags 3 | reachable total changed consistently in traversal and receipt | Closure evidence matches for 182,654 safe roots and 247,072 reachable constants. Runtime d
+P0 POSITIVE accepted

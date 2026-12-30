@@ -1,0 +1,19 @@
+{
+ "label": "02-manifest",
+ "command": [
+  "/usr/bin/python3.12",
+  "-I",
+  "scripts/manifest.py"
+ ],
+ "cwd": "/srv/rlt-e-a/src",
+ "started_utc": "2026-12-30T02:35:06+00:00",
+ "seconds": 0.27,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 145332,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/02-manifest.txt",
+ "log_bytes": 44,
+ "log_sha256": "39864d534af90c02eafaba2eb0fb03956c45c313673144576ca7e45e295181ee"
+}

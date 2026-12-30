@@ -1,0 +1,19 @@
+{
+ "label": "26-nanoda",
+ "command": [
+  "bash",
+  "-c",
+  "git checkout -q 5b8a95e3541be478cee18e3a52305681daa41641 && NANODA_SOURCE=/srv/rlt-e-a/ref/nanoda_lib PYTHON=/usr/bin/python3.12 sh backends/nanoda/build.sh pinned /srv/rlt-e-a/nanoda"
+ ],
+ "cwd": "/srv/rlt-e-a/ref/rlt-rv",
+ "started_utc": "2026-12-30T02:49:03+00:00",
+ "seconds": 71.28,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 386488,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/26-nanoda.txt",
+ "log_bytes": 123,
+ "log_sha256": "121d3134d0bc5c58f626bc5815aeebeccd700bf28c1b9709b2a22b197b069c7b"
+}

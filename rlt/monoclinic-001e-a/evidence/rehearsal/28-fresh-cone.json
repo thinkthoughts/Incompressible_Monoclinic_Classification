@@ -1,0 +1,23 @@
+{
+ "label": "28-fresh-cone",
+ "command": [
+  "/srv/rlt-replay/r/venv/bin/python",
+  "-I",
+  "/srv/rlt-e-a/final/scripts/fresh_cone.py",
+  "src",
+  "x",
+  "MCJoin.FortyFour",
+  "evidence/fresh_cone.json"
+ ],
+ "cwd": "/srv/rlt-replay/r",
+ "started_utc": "2026-12-30T03:32:30+00:00",
+ "seconds": 347.67,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 2507048,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/28-fresh-cone.txt",
+ "log_bytes": 545,
+ "log_sha256": "f97ccc83415e70fdfd8c68d05e53296a5af03876915788e99a3605a611bce97a"
+}

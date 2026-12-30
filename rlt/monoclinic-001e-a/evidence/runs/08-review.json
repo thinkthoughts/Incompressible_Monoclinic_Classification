@@ -1,0 +1,18 @@
+{
+ "label": "08-review",
+ "command": [
+  "make",
+  "review"
+ ],
+ "cwd": "/srv/rlt-e-a/src",
+ "started_utc": "2026-12-30T02:35:46+00:00",
+ "seconds": 39.31,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 212236,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/08-review.txt",
+ "log_bytes": 13208,
+ "log_sha256": "3a90a3555786787288ea858021887cf417340cba9171cfc38a5312c0d56c7293"
+}

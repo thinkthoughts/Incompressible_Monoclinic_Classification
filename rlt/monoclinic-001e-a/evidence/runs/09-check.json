@@ -1,0 +1,18 @@
+{
+ "label": "09-check",
+ "command": [
+  "make",
+  "check"
+ ],
+ "cwd": "/srv/rlt-e-a/src",
+ "started_utc": "2026-12-30T02:36:46+00:00",
+ "seconds": 215.91,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 212212,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/09-check.txt",
+ "log_bytes": 13250,
+ "log_sha256": "8b65e54bf4d1aa6c5b88349f3b305cc631cb7456811666fa45d03878e0a6312a"
+}

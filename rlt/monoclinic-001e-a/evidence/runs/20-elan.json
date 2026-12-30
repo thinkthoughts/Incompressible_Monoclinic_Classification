@@ -1,0 +1,19 @@
+{
+ "label": "20-elan",
+ "command": [
+  "bash",
+  "-c",
+  "set -e; mkdir -p dl && cd dl; curl -sSfL -o elan.tgz https://github.com/leanprover/elan/releases/download/v4.1.2/elan-x86_64-unknown-linux-gnu.tar.gz; sha256sum elan.tgz; tar xzf elan.tgz; ./elan-init -y --no-modify-path --default-toolchain none; elan --version; elan toolchain install leanprover/lean4:v4.19.0; ls $ELAN_HOME/toolchains; elan run leanprover/lean4:v4.19.0 lean --version; du -sh $ELAN_HOME"
+ ],
+ "cwd": "/srv/rlt-e-a",
+ "started_utc": "2026-12-30T02:42:08+00:00",
+ "seconds": 0.72,
+ "exit": 1,
+ "timed_out": false,
+ "max_child_rss_kib": 16644,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/20-elan.txt",
+ "log_bytes": 151,
+ "log_sha256": "8ccec1e0b52e18edc16c70da001484b2e7efcc5b5d1813dce894679b05712bf4"
+}

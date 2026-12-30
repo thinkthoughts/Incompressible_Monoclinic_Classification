@@ -1,0 +1,134 @@
+{
+ "commit": "f3ee6f1cbee971b332490dfb650b1ba795d7d4a1",
+ "tree": "e46df95d7cfdbceb9870523eb4618f494e150df7",
+ "tracked_files": 557,
+ "manifest_entries": 556,
+ "tracked_not_in_manifest": [
+  "SHA256SUMS"
+ ],
+ "manifest_not_tracked": [],
+ "manifest_digest_failures": [],
+ "archives": {
+  "Monoclinic-Lean-056.zip": {
+   "sha256": "cbea9e0fb7b39cc94a8219b77d56cb8629e9c7806ed1a73366a1750cc0751c27",
+   "matches_ASSETS": true,
+   "bytes": 50763387,
+   "members": 12512,
+   "duplicates": 0,
+   "missing": [],
+   "unexpected": [],
+   "unsafe_paths": [],
+   "crc_failure": null,
+   "uncompressed_bytes": 153015130
+  },
+  "Monoclinic-Prints-056.zip": {
+   "sha256": "618105b2cbb03b20cfe8e42f6449330492ae8c95d0b1569c81aa1cdb110c3d79",
+   "matches_ASSETS": true,
+   "bytes": 82008062,
+   "members": 630,
+   "duplicates": 0,
+   "missing": [],
+   "unexpected": [],
+   "unsafe_paths": [],
+   "crc_failure": null,
+   "uncompressed_bytes": 82099758
+  },
+  "Monoclinic-Kernel-056.zip": {
+   "sha256": "59c4ff96b7ddefb4d63745388656445acef58605b8b08953da185970549352cb",
+   "matches_ASSETS": true,
+   "bytes": 18216468,
+   "members": 5,
+   "duplicates": 0,
+   "missing": [],
+   "unexpected": [],
+   "unsafe_paths": [],
+   "crc_failure": null,
+   "uncompressed_bytes": 18218136
+  }
+ },
+ "source_inventory_digest_failures": [],
+ "pins": {
+  "Leaves": {
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "siblings": [],
+   "git": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+   }
+  },
+  "Twist": {
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "siblings": [
+    "mc_leaves"
+   ],
+   "git": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+   }
+  },
+  "Contact": {
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "siblings": [
+    "mc_twist",
+    "mc_leaves"
+   ],
+   "git": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+   }
+  },
+  "Mechanics": {
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "siblings": [
+    "mc_contact",
+    "mc_twist",
+    "mc_leaves"
+   ],
+   "git": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+   }
+  }
+ },
+ "pins_agree": true,
+ "schedule": {
+  "critical_path_hours_all": 2.46,
+  "critical_path_hours_terminal": 2.46,
+  "longest_import_chain": 247,
+  "note": "Recorded per-module seconds along the longest import chain. This bounds wall time from below on the audited machine, for any number of cores."
+ },
+ "probe_disk": {
+  "olean_bytes": 35426072,
+  "all_build_bytes": 37031517,
+  "oleans": 83
+ },
+ "pass": true
+}

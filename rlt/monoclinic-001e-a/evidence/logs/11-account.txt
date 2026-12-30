@@ -1,0 +1,2 @@
+28 comparisons, 1 mismatches
+MISMATCH {'check': 'distinct safe roots', 'observed': 175044, 'expected': 182654, 'agree': False}

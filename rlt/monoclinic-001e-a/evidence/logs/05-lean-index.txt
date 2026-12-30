@@ -1,0 +1,2 @@
+python lean/check.py
+Indexed 69,183 declarations, 48,810 theorems, 50 interfaces and 56 selected entries. Build receipts cover 12,499 imported modules.

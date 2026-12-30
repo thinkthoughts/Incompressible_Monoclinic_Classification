@@ -1,0 +1,596 @@
+{
+ "isotropic": {
+  "named": [
+   "Mono.Join.Classification.all_particles",
+   "Mono.Join.Classification.atlas_necessary",
+   "Mono.Join.Classification.body_atlas",
+   "Mono.Join.Classification.body_necessary",
+   "Mono.Join.Classification.compatibility",
+   "Mono.Join.Classification.experiments",
+   "Mono.Join.Classification.fixed_ball_atlas",
+   "Mono.Join.Classification.fixed_witness",
+   "Mono.Join.Classification.local_atlas",
+   "Mono.Join.Classification.nonrigid",
+   "Mono.Join.Classification.nonrigid_necessary",
+   "Mono.Join.Classification.subballs_atlas"
+  ],
+  "unfolded": [
+   {
+    "name": "Mono.Checkpoint.action_atlas_C3",
+    "file": "Mechanics/MCJoin/PhysicalActions.lean:83",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.action_nonrigid",
+    "file": "Mechanics/MCJoin/PhysicalActions.lean:23",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.fixed_inputs_atlas_C3",
+    "file": "Mechanics/MCJoin/PhysicalVarying.lean:60",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.fixed_inputs_nonrigid",
+    "file": "Mechanics/MCJoin/PhysicalVarying.lean:23",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.geometric_atlas_C3",
+    "file": "Mechanics/MCJoin/GeometricAtlas.lean:63",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.geometric_necessity",
+    "file": "Mechanics/MCMechanics/IsoGeometry.lean:13",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.geometric_nonrigid",
+    "file": "Mechanics/MCJoin/GeometricAtlas.lean:23",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.moving_input_atlas_C3",
+    "file": "Mechanics/MCJoin/MotionAtlas.lean:52",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.moving_input_nonrigid",
+    "file": "Mechanics/MCJoin/MotionAtlas.lean:23",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.patch_atlas_C3",
+    "file": "Mechanics/MCJoin/PhysicalPatches.lean:62",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.patch_nonrigid",
+    "file": "Mechanics/MCJoin/PhysicalPatches.lean:23",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.simple_input_atlas_C3",
+    "file": "Mechanics/MCJoin/SimpleInput.lean:65",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Checkpoint.simple_input_nonrigid",
+    "file": "Mechanics/MCJoin/SimpleInput.lean:44",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.AffineContact.body_formula",
+    "file": "Mechanics/MCJoin/BodyLayout.lean:24",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.AffineContact.body_iff",
+    "file": "Mechanics/MCJoin/ContactPhysical.lean:114",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.AffineContact.body_layout_iff",
+    "file": "Mechanics/MCJoin/BodyLayout.lean:33",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.AffineContact.body_rigid",
+    "file": "Mechanics/MCJoin/BodyLayout.lean:46",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.AffineContact.curved_iff",
+    "file": "Mechanics/MCJoin/ContactPhysical.lean:54",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.AffineContact.flat_iff",
+    "file": "Mechanics/MCJoin/ContactPhysical.lean:69",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.AffineContact.rigid_germ",
+    "file": "Mechanics/MCJoin/ContactPhysical.lean:97",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.ShellAxis.smooth_body_iff",
+    "file": "Mechanics/MCJoin/SmoothBody.lean:84",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.ShellAxis.smooth_nonrigid_iff",
+    "file": "Mechanics/MCJoin/SmoothUniform.lean:13",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.ShellAxis.smooth_rows",
+    "file": "Mechanics/MCJoin/SmoothBody.lean:63",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.atlas_inside_iff",
+    "file": "Mechanics/MCJoin/FixedBall.lean:48",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.atlas_of_six_classification",
+    "file": "Mechanics/MCJoin/AtlasImport.lean:14",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.chart_atlas_C3",
+    "file": "Mechanics/MCJoin/ChartAtlas.lean:81",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.material_atlas_iff",
+    "file": "Mechanics/MCJoin/MaterialAtlas.lean:50",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.nonrigid_chart_iff",
+    "file": "Mechanics/MCJoin/ChartAtlas.lean:40",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.nonrigid_iff",
+    "file": "Mechanics/MCJoin/Nonrigid.lean:46",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.nonrigid_material_iff",
+    "file": "Mechanics/MCJoin/ListedLayout.lean:59",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.observed_atlas_exact_iff",
+    "file": "Mechanics/MCJoin/ObservedCriterion.lean:19",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.observed_atlas_iff",
+    "file": "Mechanics/MCJoin/ObservedNecessity.lean:16",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.observed_atlas_small_iff",
+    "file": "Mechanics/MCJoin/SmallCriterion.lean:16",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.reduced_of_six",
+    "file": "Mechanics/MCJoin/ListedReduction.lean:47",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Join.smooth_cone",
+    "file": "Mechanics/MCJoin/SmoothCone.lean:42",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_divisor",
+    "file": "Mechanics/MCJoin/SmoothDivisor.lean:42",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_endpoints",
+    "file": "Mechanics/MCJoin/SmoothEndpoints.lean:42",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_exceptional",
+    "file": "Mechanics/MCJoin/SmoothExceptional.lean:39",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_failure",
+    "file": "Mechanics/MCJoin/SmoothMaterial.lean:145",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_finite_order_iff",
+    "file": "Mechanics/MCJoin/SmoothMaterial.lean:118",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_marks_signed",
+    "file": "Mechanics/MCJoin/AxisSmooth.lean:434",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_material_iff",
+    "file": "Mechanics/MCJoin/SmoothMaterial.lean:20",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_nonrigid_material_iff",
+    "file": "Mechanics/MCJoin/SmoothBody.lean:124",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_nonrigid_tangents_iff",
+    "file": "Mechanics/MCJoin/ObservedGerm.lean:116",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_outgoing",
+    "file": "Mechanics/MCJoin/SmoothOutgoing.lean:42",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_pressure_split",
+    "file": "Mechanics/MCJoin/ObservedPressure.lean:17",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_sector_at",
+    "file": "Mechanics/MCJoin/SmoothBody.lean:18",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_single",
+    "file": "Mechanics/MCJoin/SmoothSingle.lean:41",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_stationary",
+    "file": "Mechanics/MCJoin/SmoothStationary.lean:42",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_tracks_signed",
+    "file": "Mechanics/MCJoin/TrackSmooth.lean:456",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_twist_iff",
+    "file": "Mechanics/MCJoin/SmoothMaterial.lean:55",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Join.smooth_varied_iff",
+    "file": "Mechanics/MCJoin/SmoothMaterial.lean:91",
+    "shape": "smooth two-trace implication, unfolded"
+   },
+   {
+    "name": "Mono.Mechanics.Isotropic.guarded_forward",
+    "file": "Mechanics/MCMechanics/SixForward.lean:65",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Mechanics.Isotropic.of_six_classification",
+    "file": "Mechanics/MCMechanics/SixForward.lean:13",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Mechanics.Listed.normal_form",
+    "file": "Mechanics/MCMechanics/ListedNormal.lean:25",
+    "shape": "narrower or older isotropic input"
+   },
+   {
+    "name": "Mono.Mechanics.Listed.smooth_sector",
+    "file": "Mechanics/MCMechanics/SmoothRestriction.lean:58",
+    "shape": "smooth two-trace implication, unfolded"
+   }
+  ],
+  "unfolded_by_shape": {
+   "narrower or older isotropic input": 31,
+   "smooth two-trace implication, unfolded": 25
+  }
+ },
+ "other_named_inputs": {
+  "Ericksen.Variable.analyticConstraintInterior": [
+   "Ericksen.Variable.mixed_of_analytic_constraint_interior",
+   "Mono.Checkpoint.action_atlas_C3",
+   "Mono.Checkpoint.action_nonrigid",
+   "Mono.Checkpoint.analytic_from_mixed",
+   "Mono.Checkpoint.analytic_from_trace",
+   "Mono.Checkpoint.analytic_particle",
+   "Mono.Checkpoint.analytic_patch",
+   "Mono.Checkpoint.analytic_tests",
+   "Mono.Checkpoint.atlas_split_C3",
+   "Mono.Checkpoint.fixed_inputs_atlas_C3",
+   "Mono.Checkpoint.fixed_inputs_nonrigid",
+   "Mono.Checkpoint.geometric_atlas_C3",
+   "Mono.Checkpoint.geometric_necessity",
+   "Mono.Checkpoint.geometric_nonrigid",
+   "Mono.Checkpoint.marked_necessity",
+   "Mono.Checkpoint.moving_input_atlas_C3",
+   "Mono.Checkpoint.moving_input_nonrigid",
+   "Mono.Checkpoint.nonrigid_split",
+   "Mono.Checkpoint.patch_atlas_C3",
+   "Mono.Checkpoint.patch_nonrigid",
+   "Mono.Checkpoint.remaining_varying",
+   "Mono.Checkpoint.simple_input_atlas_C3",
+   "Mono.Checkpoint.simple_input_nonrigid",
+   "Mono.Checkpoint.varying_chart",
+   "Mono.Checkpoint.varying_material_C3",
+   "Mono.Checkpoint.varying_material_iff",
+   "Mono.Checkpoint.varying_of_regular_subpatch",
+   "Mono.Checkpoint.varying_six",
+   "Mono.Join.ShellAxis.listed_from_stationary",
+   "Mono.Join.ShellAxis.moving_dense_C3",
+   "Mono.Join.ShellAxis.narrow_C3",
+   "Mono.Join.ShellAxis.paired_density_C3",
+   "Mono.Join.ShellAxis.replay_C3",
+   "Mono.Join.ShellAxis.stationary_nonrigid_C3",
+   "Mono.Join.ShellAxis.straight_density_C3"
+  ],
+  "Ericksen.Variable.orderedSpectralDimensionBound": [],
+  "analyticConstraintInterior": [],
+  "orderedSpectralDimensionBound": []
+ },
+ "terminal": {
+  "Mono.Join.fortyfour": {
+   "source": "Mechanics/MCJoin/FortyFour.lean:12",
+   "part": 6,
+   "type_line": 4644,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.fortyfour {b : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement b} (m : Mono.Cartesian.Marks χ) :\n  Mono.Mechanics.Universal m ↔ Mono.Mechanics.FortyFour m"
+  },
+  "Mono.Join.finite": {
+   "source": "Mechanics/MCJoin/Finite.lean:11",
+   "part": 43,
+   "type_line": 46307,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.finite {b : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement b} (m : Mono.Cartesian.Marks χ) :\n  Mono.Mechanics.Universal m ↔ Mono.Mechanics.Cubics.tests m"
+  },
+  "Mono.Join.prescribed_iff": {
+   "source": "Mechanics/MCJoin/Prescribed.lean:56",
+   "part": 109,
+   "type_line": 15065,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.prescribed_iff {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B} (m : Mono.Cartesian.Marks χ)\n  {X : Mono.Cartesian.V} {g h : Ericksen.Local.Motion} {T : Set Mono.Cartesian.V} {f : Ericksen.Local.Family}\n  (s : Mono.Mechanics.Listed.Sector χ X f g h χ.source T)\n  (nr : ¬∃ Q c, Matrix.transpose Q * Q = 1 ∧ Matrix.det Q = 1 ∧ ∀ y ∈ χ.source, χ.place y = Matrix.mulVec Q y + c) :\n  Mono.Mechanics.Universal m ↔\n    match f, s with\n    | Ericksen.Local.Family.affine L b h_1, s => Mono.Join.affine_layout m (Mono.Cartesian.jac χ.place X)\n    | Ericksen.Local.Family.planeCylinder α β γ d h_1, s => Mono.Join.plane_marks m g χ.source\n    | Ericksen.Local.Family.cylinderPlane α β γ h_1, s => Mono.Join.shell_marks m g χ.source\n    | Ericksen.Local.Family.cylinderCylinder A C k δ a b h_1, s =>\n      if C = 0 ∧ δ = 0 ∧ a = 0 then\n        if k ^ 2 = 1 then Mono.Join.affine_layout m (Mono.Cartesian.jac χ.place X)\n        else Mono.Join.polar_marks m g χ.source ∨ Mono.Join.shell_marks m g χ.source\n      else Mono.Join.shell_marks m g χ.source\n    | Ericksen.Local.Family.sphereSphere Q C h_1, s => False\n    | Ericksen.Local.Family.logCylinder A M K E R₀ hA hR h_1, s =>\n      if K = 0 ∧ M ^ 2 = 1 then Mono.Join.affine_layout m (Mono.Cartesian.jac χ.place X)\n      else Mono.Join.polar_marks m g χ.source ∨ K = 0 ∧ Mono.Join.shell_marks m g χ.source"
+  },
+  "Mono.Join.prescribed_tangents_iff": {
+   "source": "Mechanics/MCJoin/ObservedTable.lean:16",
+   "part": 110,
+   "type_line": 16525,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.prescribed_tangents_iff {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} {g h : Ericksen.Local.Motion} {T : Set Mono.Cartesian.V}\n  {f : Ericksen.Local.Family} (s : Mono.Mechanics.Listed.Sector χ X f g h χ.source T) :\n  Mono.Mechanics.Universal m ↔\n    match f, s with\n    | Ericksen.Local.Family.affine L b h_1, s =>\n      if Mono.Cartesian.jac χ.place X * Matrix.transpose (Mono.Cartesian.jac χ.place X) = 1 then\n        (Mono.Mechanics.Tip.gramFrame m).tests ∧\n          (∀ x ∈ B.region,\n              ∀ (i : Fin 2), Mono.Cartesian.dot (m.carried i x) (Mono.Cartesian.grad (Mono.Mechanics.Tip.q m) x) = 0) ∧\n            ∀ x ∈ B.region,\n              Mono.Cartesian.grad (Mono.Mechanics.Tip.q m) x ≠ 0 →\n                ∀\n                  T ∈\n                    [(Mono.Mechanics.Tip.gramFrame m).uu, (Mono.Mechanics.Tip.gramFrame m).vv,\n                      (Mono.Mechanics.Tip.gramFrame m).mixed],\n                  ∀ (i : Fin 2), Mono.Cartesian.dot (m.carried i x) (Mono.Cartesian.divergence T x) = 0\n      else Mono.Join.affine_layout m (Mono.Cartesian.jac χ.place X)\n    | Ericksen.Local.Family.planeCylinder α β γ d h_1, s =>\n      ∃ φ,\n        (∀ (i : Fin 2), ContDiffOn ℝ (↑⊤) (φ i) (Mono.Mechanics.Listed.heights g χ.source)) ∧\n          ∀ Y ∈ χ.source,\n            ∀ (i : Fin 2),\n              ∃ (t : 0 < Mono.Cartesian.dot (m.carried i (χ.place Y)) (m.carried i (χ.place Y))),\n                m.tangent i (χ.place Y) t =\n                  Mono.Mechanics.Listed.cylindrical h (χ.place Y) 0\n                    (Real.cos (φ i (Mono.Mechanics.Listed.reverse g Y 0)))\n                    (Real.sin (φ i (Mono.Mechanics.Listed.reverse g Y 0)))\n    | Ericksen.Local.Family.cylinderPlane α β γ h_1, s =>\n      ∃ φ,\n        (∀ (i : Fin 2), ContDiffOn ℝ (↑⊤) (φ i) (Mono.Mechanics.Listed.radii g χ.source)) ∧\n          ∀ Y ∈ χ.source,\n            ∀ (i : Fin 2),\n              ∃ (t : 0 < Mono.Cartesian.dot (m.carried i (χ.place Y)) (m.carried i (χ.place Y))),\n                m.tangent i (χ.place Y) t =\n                  Mono.Join.Sheet.planar h (Real.cos (φ i (Mono.Early.Shell.r (Mono.Mechanics.Listed.reverse g Y))))\n                    (Real.sin (φ i (Mono.Early.Shell.r (Mono.Mechanics.Listed.reverse g Y))))\n    | Ericksen.Local.Family.cylinderCylinder A C k δ a b h_1, s =>\n      if C = 0 ∧ δ = 0 ∧ a = 0 then\n        if k ^ 2 = 1 ∧ A = 1 then\n          (Mono.Mechanics.Tip.gramFrame m).tests ∧\n            (∀ x ∈ B.region,\n                ∀ (i : Fin 2),\n                  Mono.Cartesian.dot (m.carried i x) (Mono.Cartesian.grad (Mono.Mechanics.Tip.q m) x) = 0) ∧\n              ∀ x ∈ B.region,\n                Mono.Cartesian.grad (Mono.Mechanics.Tip.q m) x ≠ 0 →\n                  ∀\n                    T ∈\n                      [(Mono.Mechanics.Tip.gramFrame m).uu, (Mono.Mechanics.Tip.gramFrame m).vv,\n                        (Mono.Mechanics.Tip.gramFrame m).mixed],\n                    ∀ (i : Fin 2), Mono.Cartesian.dot (m.carried i x) (Mono.Cartesian.divergence T x) = 0\n        else\n          if k ^ 2 = 1 then Mono.Join.affine_layout m (Mono.Cartesian.jac χ.place X)\n          else\n            (∃ φ,\n                ∀ y ∈ B.region,\n                  ∀ (i : Fin 2),\n                    ∃ (t : 0 < Mono.Cartesian.dot (m.carried i y) (m.carried i y)),\n                      m.tangent i y t = Mono.Mechanics.Listed.cylindrical h y (Real.cos (φ i)) (Real.sin (φ i)) 0) ∨\n              ∃ θ,\n                (∀ (i : Fin 2), ContDiffOn ℝ (↑⊤) (θ i) (Mono.Mechanics.Listed.radii h B.region)) ∧\n                  ∀ y ∈ B.region,\n                    ∀ (i : Fin 2),\n                      ∃ (t : 0 < Mono.Cartesian.dot (m.carried i y) (m.carried i y)),\n                        m.tangent i y t =\n                          Mono.Mechanics.Listed.cylindrical h y 0\n                            (Real.cos (θ i (Mono.Early.Shell.r (Mono.Mechanics.Listed.reverse h y))))\n                            (Real.sin (θ i (Mono.Early.Shell.r (Mono.Mechanics.Listed.reverse h y))))\n      else\n        (∀ Y ∈ χ.source,\n            0 < Mono.Early.Shell.r (Mono.Mechanics.Listed.reverse g Y) ∧\n              0 < Mono.Early.Shell.r (Mono.Mechanics.Listed.reverse h (χ.place Y))) ∧\n          ∃ φ,\n            (∀ (i : Fin 2), ContDiffOn ℝ (↑⊤) (φ i) (Mono.Mechanics.Listed.radii g χ.source)) ∧\n              ∀ Y ∈ χ.source,\n                ∀ (i : Fin 2),\n                  ∃ (t : 0 < Mono.Cartesian.dot (m.carried i (χ.place Y)) (m.carried i (χ.place Y))),\n                    m.tangent i (χ.place Y) t =\n                      Mono.Mechanics.Listed.cylindrical h (χ.place Y) 0\n                        (Real.cos (φ i (Mono.Early.Shell.r (Mono.Mechanics.Listed.reverse g Y))))\n                        (Real.sin (φ i (Mono.Early.Shell.r (Mono.Mechanics.Listed.reverse g Y))))\n    | Ericksen.Local.Family.sphereSphere Q C h_1, s =>\n      C = 0 ∧\n        Matrix.det Q = 1 ∧\n          (Mono.Mechanics.Tip.gramFrame m).tests ∧\n            (∀ x ∈ B.region,\n                ∀ (i : Fin 2),\n                  Mono.Cartesian.dot (m.carried i x) (Mono.Cartesian.grad (Mono.Mechanics.Tip.q m) x) = 0) ∧\n              ∀ x ∈ B.region,\n                Mono.Cartesian.grad (Mono.Mechanics.Tip.q m) x ≠ 0 →\n                  ∀\n                    T ∈\n                      [(Mono.Mechanics.Tip.gramFrame m).uu, (Mono.Mechanics.Tip.gramFrame m).vv,\n                        (Mono.Mechanics.Tip.gramFrame m).mixed],\n                    ∀ (i : Fin 2), Mono.Cartesian.dot (m.carried i x) (Mono.Cartesian.divergence T x) = 0\n    | Ericksen.Local.Family.logCylinder A M K E R₀ hA hR h_1, s =>\n      if K = 0 ∧ M ^ 2 = 1 ∧ A = 1 then\n        (Mono.Mechanics.Tip.gramFrame m).tests ∧\n          (∀ x ∈ B.region,\n              ∀ (i : Fin 2), Mono.Cartesian.dot (m.carried i x) (Mono.Cartesian.grad (Mono.Mechanics.Tip.q m) x) = 0) ∧\n            ∀ x ∈ B.region,\n              Mono.Cartesian.grad (Mono.Mechanics.Tip.q m) x ≠ 0 →\n                ∀\n                  T ∈\n                    [(Mono.Mechanics.Tip.gramFrame m).uu, (Mono.Mechanics.Tip.gramFrame m).vv,\n                      (Mono.Mechanics.Tip.gramFrame m).mixed],\n                  ∀ (i : Fin 2), Mono.Cartesian.dot (m.carried i x) (Mono.Cartesian.divergence T x) = 0\n      else\n        if K = 0 ∧ M ^ 2 = 1 then Mono.Join.affine_layout m (Mono.Cartesian.jac χ.place X)\n        else\n          (∃ φ,\n              ∀ y ∈ B.region,\n                ∀ (i : Fin 2),\n                  ∃ (t : 0 < Mono.Cartesian.dot (m.carried i y) (m.carried i y)),\n                    m.tangent i y t = Mono.Mechanics.Listed.cylindrical h y (Real.cos (φ i)) (Real.sin (φ i)) 0) ∨\n            K = 0 ∧\n              ∃ θ,\n                (∀ (i : Fin 2), ContDiffOn ℝ (↑⊤) (θ i) (Mono.Mechanics.Listed.radii h B.region)) ∧\n                  ∀ y ∈ B.region,\n                    ∀ (i : Fin 2),\n                      ∃ (t : 0 < Mono.Cartesian.dot (m.carried i y) (m.carried i y)),\n                        m.tangent i y t =\n                          Mono.Mechanics.Listed.cylindrical h y 0\n                            (Real.cos (θ i (Mono.Early.Shell.r (Mono.Mechanics.Listed.reverse h y))))\n                            (Real.sin (θ i (Mono.Early.Shell.r (Mono.Mechanics.Listed.reverse h y))))"
+  },
+  "Mono.Join.Classification.nonrigid_necessary": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:403",
+   "part": 315,
+   "type_line": 1026,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.nonrigid_necessary {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} (x : X ∈ χ.source)\n  (iso : Mono.Join.Classification.SmoothIsotropic) (nr : ¬Mono.Join.Classification.RigidGerm χ X)\n  (v : Mono.Mechanics.Listed.LocalPressure m X) :\n  Mono.Join.Classification.AffineRow m X ∨ Mono.Join.Classification.SectorRow m X"
+  },
+  "Mono.Join.Classification.nonrigid_converse": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:395",
+   "part": 315,
+   "type_line": 1001,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.nonrigid_converse {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} (x : X ∈ χ.source)\n  (a : Mono.Join.Classification.AffineRow m X ∨ Mono.Join.Classification.SectorRow m X) :\n  Mono.Mechanics.Listed.LocalPressure m X"
+  },
+  "Mono.Join.Classification.nonrigid": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:407",
+   "part": 315,
+   "type_line": 1040,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.nonrigid {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} (x : X ∈ χ.source)\n  (iso : Mono.Join.Classification.SmoothIsotropic) (nr : ¬Mono.Join.Classification.RigidGerm χ X) :\n  Mono.Mechanics.Listed.LocalPressure m X ↔\n    Mono.Join.Classification.AffineRow m X ∨ Mono.Join.Classification.SectorRow m X"
+  },
+  "Mono.Join.Classification.atlas_converse": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:384",
+   "part": 315,
+   "type_line": 968,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.atlas_converse {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} (x : X ∈ χ.source) (a : Mono.Join.Classification.Atlas m X) :\n  Mono.Mechanics.Listed.LocalPressure m X"
+  },
+  "Mono.Join.Classification.local_atlas": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:416",
+   "part": 315,
+   "type_line": 1070,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.local_atlas {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} (x : X ∈ χ.source)\n  (iso : Mono.Join.Classification.SmoothIsotropic) :\n  Mono.Mechanics.Listed.LocalPressure m X ↔ Mono.Join.Classification.Atlas m X"
+  },
+  "Mono.Join.Classification.atlas_fixed_ball": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:390",
+   "part": 315,
+   "type_line": 985,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.atlas_fixed_ball {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} (x : X ∈ χ.source) (a : Mono.Join.Classification.Atlas m X) :\n  ∃ D,\n    ∃ (i : D.region ⊆ B.region),\n      D.center = χ.place X ∧\n        X ∈ (Mono.Mechanics.Listed.cut χ i).source ∧ Mono.Mechanics.Universal (Mono.Mechanics.Listed.labels m i)"
+  },
+  "Mono.Join.Classification.fixed_ball_atlas": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:419",
+   "part": 315,
+   "type_line": 1082,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.fixed_ball_atlas {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} (x : X ∈ χ.source)\n  (iso : Mono.Join.Classification.SmoothIsotropic) :\n  (∃ D,\n      ∃ (i : D.region ⊆ B.region),\n        D.center = χ.place X ∧\n          X ∈ (Mono.Mechanics.Listed.cut χ i).source ∧ Mono.Mechanics.Universal (Mono.Mechanics.Listed.labels m i)) ↔\n    Mono.Join.Classification.Atlas m X"
+  },
+  "Mono.Join.Classification.atlas_on_subballs": {
+   "source": "Mechanics/MCJoin/FixedNeighborhood.lean:20",
+   "part": 315,
+   "type_line": 3241,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.atlas_on_subballs {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} (x : X ∈ χ.source) (a : Mono.Join.Classification.Atlas m X) :\n  Mono.Join.Classification.OnSubballs m X"
+  },
+  "Mono.Join.Classification.subballs_atlas": {
+   "source": "Mechanics/MCJoin/FixedNeighborhood.lean:29",
+   "part": 315,
+   "type_line": 3262,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.subballs_atlas {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} (x : X ∈ χ.source)\n  (iso : Mono.Join.Classification.SmoothIsotropic) :\n  Mono.Join.Classification.OnSubballs m X ↔ Mono.Join.Classification.Atlas m X"
+  },
+  "Mono.Join.Classification.body_necessary": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:465",
+   "part": 315,
+   "type_line": 1165,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.body_necessary {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) (iso : Mono.Join.Classification.SmoothIsotropic) (v : Mono.Mechanics.Universal m) :\n  Mono.Join.Classification.BodyRows m"
+  },
+  "Mono.Join.Classification.body_converse": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:458",
+   "part": 315,
+   "type_line": 1141,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.body_converse {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) (l : Mono.Join.Classification.BodyRows m) : Mono.Mechanics.Universal m"
+  },
+  "Mono.Join.Classification.body_atlas": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:474",
+   "part": 315,
+   "type_line": 1186,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.body_atlas {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) (iso : Mono.Join.Classification.SmoothIsotropic) :\n  Mono.Mechanics.Universal m ↔ Mono.Join.Classification.BodyRows m"
+  },
+  "Mono.Join.Classification.experiments": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:477",
+   "part": 315,
+   "type_line": 1195,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.experiments {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) (iso : Mono.Join.Classification.SmoothIsotropic) :\n  Mono.Mechanics.FortyFour m ↔ Mono.Join.Classification.BodyRows m"
+  },
+  "Mono.Join.Classification.all_particles": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:480",
+   "part": 315,
+   "type_line": 1203,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.all_particles {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) (iso : Mono.Join.Classification.SmoothIsotropic) :\n  Mono.Mechanics.Universal m ↔ ∀ Y ∈ χ.source, Mono.Join.Classification.Atlas m Y"
+  },
+  "Mono.Join.Classification.compatibility": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:485",
+   "part": 315,
+   "type_line": 1214,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.compatibility {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) (iso : Mono.Join.Classification.SmoothIsotropic) :\n  (∀ Y ∈ χ.source, Mono.Join.Classification.Atlas m Y) ↔ Mono.Join.Classification.BodyRows m"
+  },
+  "Mono.Join.Classification.euclidean": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:314",
+   "part": 315,
+   "type_line": 867,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.euclidean {W : Set Mono.Cartesian.V} (f : Mono.Cartesian.Frame W) :\n  f.tests ↔ Mono.Join.Classification.Drawings f"
+  },
+  "Mono.Join.Classification.euclidean_necessary": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:317",
+   "part": 315,
+   "type_line": 873,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.euclidean_necessary {W : Set Mono.Cartesian.V} (f : Mono.Cartesian.Frame W) (h : f.tests) :\n  (∀ y ∈ W, f.twist y = 0 ∧ f.acceleration y = 0) ∧ Mono.Join.Classification.Drawings f"
+  },
+  "Mono.Join.Classification.euclidean_converse": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:321",
+   "part": 315,
+   "type_line": 879,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.euclidean_converse {W : Set Mono.Cartesian.V} (f : Mono.Cartesian.Frame W)\n  (w : Mono.Join.Classification.Drawings f) : f.tests"
+  },
+  "Mono.Join.Classification.frame_theorem": {
+   "source": "Mechanics/MCJoin/FrameConclusion.lean:10",
+   "part": 315,
+   "type_line": 3282,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.frame_theorem {U : Set Mono.Cartesian.V} (f : Mono.Cartesian.Frame U) :\n  f.tests ↔\n    (∀ y ∈ U, f.twist y = 0 ∧ f.acceleration y = 0) ∧\n      (∀ x ∈ U, Mono.Join.LevelNormals.Surfaces f x) ∧\n        Mono.Join.LevelNormals.Trajectories f ∧ Mono.Join.Classification.Drawings f"
+  },
+  "Mono.Join.Classification.calibrated_angles": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:323",
+   "part": 315,
+   "type_line": 885,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.calibrated_angles {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) (h : ∀ y ∈ B.region, Mono.Mechanics.leftStrain χ y = 1) :\n  let g := Mono.Mechanics.Tip.gramFrame m;\n  Mono.Mechanics.Universal m ↔\n    Mono.Join.Classification.Drawings g ∧\n      (∀ x ∈ B.region, ∃ c, Mono.Cartesian.grad (Mono.Mechanics.Tip.q m) x = c • g.n x) ∧\n        ∀ x ∈ B.region,\n          Mono.Cartesian.grad (Mono.Mechanics.Tip.q m) x ≠ 0 →\n            ∀ T ∈ [g.uu, g.vv, g.mixed], ∃ c, Mono.Cartesian.divergence T x = c • g.n x"
+  },
+  "Mono.Join.Classification.rigid_criterion": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:398",
+   "part": 315,
+   "type_line": 1012,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.rigid_criterion {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} (x : X ∈ χ.source) (r : Mono.Join.Classification.RigidGerm χ X) :\n  Mono.Join.SectionJet.Gantry.Available m X ↔ Mono.Join.rigidRow m X"
+  },
+  "Mono.Join.Classification.rigid_pressure": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:280",
+   "part": 315,
+   "type_line": 812,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.Classification.rigid_pressure {B : Mono.Cartesian.Ball} {χ : Mono.Cartesian.Placement B}\n  (m : Mono.Cartesian.Marks χ) {X : Mono.Cartesian.V} (x : X ∈ χ.source) {F : Mono.Cartesian.Mat} {t : Mono.Cartesian.V}\n  (o : Matrix.transpose F * F = 1) (e : ∀ᶠ (Y : Mono.Cartesian.V) in nhds X, χ.place Y = Matrix.mulVec F Y + t) :\n  Mono.Mechanics.Listed.LocalPressure m X ↔ Mono.Join.rigidRow m X"
+  },
+  "Mono.Join.PressureSpin.Ravel.component": {
+   "source": "Mechanics/MCJoin/RavelPhysical.lean:40",
+   "part": 315,
+   "type_line": 2440,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.PressureSpin.Ravel.component {W : Set Mono.Cartesian.V} (f : Mono.Cartesian.Frame W)\n  (T : Mono.Closure.Selected (Mono.Join.augmentedSamples f)) (h : f.tests) (tw : ∀ p ∈ W, f.twist p ≠ 0)\n  (sh : ∀ p ∈ W, f.shearK p ≠ 0) : Algebra.trdeg ℂ (Mono.Closure.Poly ⧸ Mono.Closure.vanishing T.carrier) ≤ 3"
+  },
+  "Mono.Join.PressureSpin.Ravel.twist": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:26",
+   "part": 315,
+   "type_line": 343,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.PressureSpin.Ravel.twist {W : Set Mono.Cartesian.V} (f : Mono.Cartesian.Frame W) (h : f.tests)\n  (y : Mono.Cartesian.V) : y ∈ W → f.twist y = 0"
+  },
+  "Mono.Join.PressureSpin.Ravel.five_column_rank": {
+   "source": "Mechanics/MCJoin/MeasuredRank.lean:28",
+   "part": 315,
+   "type_line": 3209,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.PressureSpin.Ravel.five_column_rank {W : Set Mono.Cartesian.V} (f : Mono.Cartesian.Frame W) (h : f.tests)\n  (tw : ∀ y ∈ W, f.twist y ≠ 0) (sh : ∀ y ∈ W, f.shearK y ≠ 0) (z : Mono.Join.FamilyPoint) (hz : z.2.2 ∈ W) :\n  ∃ (ht : (Mono.Join.familyState f z).t ≠ 0),\n    Module.finrank ℝ ↥(LinearMap.range (Mono.Join.motionMap (Mono.Join.familyState f z) ht)) ≤ 3"
+  },
+  "Mono.Join.motion_pair": {
+   "source": "Mechanics/MCJoin/Paired.lean:32",
+   "part": 8,
+   "type_line": 8051,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.motion_pair {U : Set Mono.Cartesian.V} (f : Mono.Cartesian.Frame U) (h : f.tests) {p : Mono.Cartesian.V}\n  (hp : p ∈ U) (ht : (Mono.Join.familyState f (0, 0, p)).t ≠ 0) (hk : f.shearK p ≠ 0)\n  (rank : Module.finrank ℝ ↥(LinearMap.range (Mono.Join.motionMap (Mono.Join.familyState f (0, 0, p)) ht)) ≤ 3) :\n  ∃ ε,\n    0 < ε ∧\n      Metric.ball p ε ⊆ U ∧\n        ∃ a, (LinearIndependent ℝ fun i => (a i).velocity p) ∧ ∀ (i : Fin 2), (a i).Carries f (Metric.ball p ε)"
+  },
+  "Mono.Join.pair_exclusion": {
+   "source": "Mechanics/MCJoin/PairExclusion.lean:10",
+   "part": 43,
+   "type_line": 49659,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext",
+   "type": "Mono.Join.pair_exclusion {U : Set Mono.Cartesian.V} (f : Mono.Cartesian.Frame U) {p : Mono.Cartesian.V} (h : f.tests)\n  {W : Set Mono.Cartesian.V} (op : IsOpen W) (sub : W ⊆ U) (hp : p ∈ W) (ht : f.twist p ≠ 0) (hk : f.shearK p ≠ 0)\n  (a : Fin 2 → Mono.Join.InfinitesimalSimilarity) (hi : LinearIndependent ℝ fun i => (a i).velocity p)\n  (ha : ∀ (i : Fin 2), (a i).Carries f W) : False"
+  }
+ }
+}

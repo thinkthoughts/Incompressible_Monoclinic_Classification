@@ -1,0 +1,22 @@
+{
+ "label": "13-controls",
+ "command": [
+  "/srv/rlt-replay/r/venv/bin/python",
+  "-I",
+  "/srv/rlt-e-a/final/scripts/controls.py",
+  "src",
+  "mut",
+  "evidence/controls.json"
+ ],
+ "cwd": "/srv/rlt-replay/r",
+ "started_utc": "2026-12-30T03:15:50+00:00",
+ "seconds": 34.73,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 623548,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/13-controls.txt",
+ "log_bytes": 1201,
+ "log_sha256": "25cec5be685fc385379c33a128f96cdadcca828976c9385151afb10cee8d6074"
+}

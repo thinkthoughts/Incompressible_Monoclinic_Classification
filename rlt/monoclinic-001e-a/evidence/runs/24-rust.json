@@ -1,0 +1,19 @@
+{
+ "label": "24-rust",
+ "command": [
+  "bash",
+  "-c",
+  "dl/rustup-init -y --no-modify-path --profile minimal --default-toolchain 1.97.0 2>&1 | tail -5; rustc --version"
+ ],
+ "cwd": "/srv/rlt-e-a",
+ "started_utc": "2026-12-30T02:48:08+00:00",
+ "seconds": 20.1,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 540032,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/24-rust.txt",
+ "log_bytes": 251,
+ "log_sha256": "bee04360bc5ae2907cb4464a7a763ff2b26a03be3a4c04543847ab9474784324"
+}

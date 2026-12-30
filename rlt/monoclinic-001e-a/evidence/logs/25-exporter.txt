@@ -1,0 +1,9 @@
+bae5a4a9c1cddec1fd97a82907cb5be9da884b2d
+leanprover/lean4:v4.19.0
+✔ [2/6] Built Export
+✔ [3/6] Built Main
+✔ [4/6] Built Main:c.o
+✔ [5/6] Built Export:c.o
+✔ [6/6] Built lean4export
+Build completed successfully.
+54cb92b81c853b1c59a78483dc3534b9b977df7041536242e498d5cf08b22176  .lake/build/bin/lean4export

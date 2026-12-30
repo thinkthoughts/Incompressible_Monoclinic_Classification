@@ -1,0 +1,911 @@
+{
+ "projects": {
+  "Leaves": {
+   "lean_files": 1006,
+   "lines": 95746,
+   "bytes": 6828396
+  },
+  "Twist": {
+   "lean_files": 1043,
+   "lines": 82361,
+   "bytes": 6551448
+  },
+  "Contact": {
+   "lean_files": 1448,
+   "lines": 254856,
+   "bytes": 40205439
+  },
+  "Mechanics": {
+   "lean_files": 9003,
+   "lines": 862336,
+   "bytes": 99415072
+  }
+ },
+ "project_import_edges": {
+  "Contact -> Contact": 2837,
+  "Contact -> Leaves": 1,
+  "Contact -> Twist": 5,
+  "Leaves -> Leaves": 1567,
+  "Mechanics -> Contact": 1096,
+  "Mechanics -> Leaves": 458,
+  "Mechanics -> Mechanics": 17483,
+  "Mechanics -> Twist": 553,
+  "Twist -> Leaves": 10,
+  "Twist -> Twist": 1800
+ },
+ "external_imports": {
+  "count": 345,
+  "all_under_Mathlib": false,
+  "other": [
+   "Std"
+  ]
+ },
+ "source_token_scan": {
+  "sorry": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "admit": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "native_decide": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "ofReduceBool": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "reduceBool": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "trustCompiler": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "skipKernelTC": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "implemented_by": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "csimp": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "extern": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "unsafe": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "opaque": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "addDecl": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "run_cmd": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "run_meta": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "elab": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "initialize": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "axiom": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "macro": {
+   "occurrences": 9,
+   "files": 7,
+   "examples": [
+    "MCTwist.DepartNormal",
+    "MCTwist.PolarFirst",
+    "MCTwist.PolarOpposite",
+    "MCTwist.TestedBridge",
+    "MCTwist.TestedParam",
+    "MCTwist.TripleSite",
+    "MCTwist.TripleSlots"
+   ]
+  },
+  "macro_rules": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "syntax": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "partial": {
+   "occurrences": 0,
+   "files": 0,
+   "examples": []
+  },
+  "decide +kernel": {
+   "occurrences": 7674,
+   "files": 2272,
+   "examples": [
+    "MCContact.BClosure",
+    "MCContact.BProjected",
+    "MCContact.BShape",
+    "MCContact.BSpectrum",
+    "MCContact.CubicH0",
+    "MCContact.CubicH1",
+    "MCContact.CubicH10",
+    "MCContact.CubicH11",
+    "MCContact.CubicH12",
+    "MCContact.CubicH13",
+    "MCContact.CubicH14",
+    "MCContact.CubicH15"
+   ]
+  },
+  "by decide": {
+   "occurrences": 14716,
+   "files": 2442,
+   "examples": [
+    "MCContact.BClosure",
+    "MCContact.BProjected",
+    "MCContact.BShape",
+    "MCContact.BaseImage",
+    "MCContact.CenterDual",
+    "MCContact.CenterSupport",
+    "MCContact.ConormalSpectrum",
+    "MCContact.CubicForward",
+    "MCContact.CubicGraph",
+    "MCContact.CubicH0",
+    "MCContact.CubicH1",
+    "MCContact.CubicH10"
+   ]
+  }
+ },
+ "sourced_options": {
+  "maxHeartbeats": 6749,
+  "maxRecDepth": 4436,
+  "synthInstance.maxHeartbeats": 1029,
+  "exponentiation.threshold": 93,
+  "synthInstance.maxSize": 38,
+  "linter.style.longLine": 33,
+  "linter.unusedVariables": 7,
+  "linter.unnecessarySeqFocus": 5,
+  "linter.unusedTactic": 4,
+  "linter.unreachableTactic": 3
+ },
+ "public_kinds": {
+  "abbrev": 623,
+  "def": 18649,
+  "structure": 1023,
+  "theorem": 48810,
+  "inductive": 78
+ },
+ "public_by_project": {
+  "Leaves": {
+   "declarations": 10373,
+   "theorems": 6218
+  },
+  "Twist": {
+   "declarations": 7604,
+   "theorems": 5218
+  },
+  "Contact": {
+   "declarations": 8502,
+   "theorems": 5430
+  },
+  "Mechanics": {
+   "declarations": 42704,
+   "theorems": 31944
+  }
+ },
+ "module_coverage": {
+  "modules_with_public_declarations": 12473,
+  "modules_without_public_declarations": 27
+ },
+ "terminal_coverage": {
+  "entry": "MCJoin.Stage056",
+  "modules": 9223,
+  "modules_outside": 3276,
+  "public_declarations_inside": 51445,
+  "public_declarations_outside": 17738,
+  "public_theorems_outside": 12514
+ },
+ "axiom_sets_of_public_theorems": {
+  "Classical.choice Quot.sound propext": 41619,
+  "Quot.sound propext": 3219,
+  "propext": 3151,
+  "none": 788,
+  "Classical.choice propext": 18,
+  "Quot.sound": 12,
+  "Classical.choice": 3
+ },
+ "printed_keyword_by_indexed_kind": {
+  "theorem printed as theorem": 48810,
+  "def printed as def": 18649,
+  "structure printed as structure": 1023,
+  "abbrev printed as def": 623,
+  "inductive printed as inductive": 78
+ },
+ "closure": {
+  "reachable_reported": 247072,
+  "reachable_names_released": 0,
+  "note": "The archive records 247,072 as a scalar. The visited names are absent, so this count and its membership need a fresh traversal.",
+  "row_kinds": {
+   "module": 12500,
+   "name-flags": 12500,
+   "runtime": 1578072,
+   "reachable": 1,
+   "axiom": 3,
+   "runtime-unresolved": 1486300,
+   "total": 1,
+   "unsafe-only": 5832
+  },
+  "additional_safe_roots": 105861,
+  "repeated_root_names": {
+   "names": 1754,
+   "extra_rows": 7610,
+   "all_equation_lemmas": true,
+   "repeats_within_one_module": 0,
+   "public_names_repeated": 0
+  }
+ },
+ "additional_roots_breakdown": {
+  "private_or_generated_pattern": 97967,
+  "structure_fields_or_constructors": 7546,
+  "auto_named_instances": 134,
+  "other": 214,
+  "other_examples": [
+   "Ericksen.Plane.CollarChain.below.initial",
+   "Ericksen.Plane.CollarChain.below.step",
+   "Mono.Contact.Signed.Cycle.Chain.below.done",
+   "Mono.Contact.Signed.Cycle.Chain.below.step",
+   "Mono.Contact.Signed.Ends.below.done",
+   "Mono.Contact.Signed.Ends.below.step",
+   "Mono.Contact.Signed.Tower.below.root",
+   "Mono.Contact.Signed.Tower.below.step",
+   "Mono.Contact.Signed.Trace.below.done",
+   "Mono.Contact.Signed.Trace.below.step",
+   "Mono.Contact.Test.Divided.Fits.below.cons",
+   "Mono.Contact.Test.Divided.Fits.below.nil",
+   "Mono.Contact.Test.EndPoint.Code.Fits.below.null",
+   "Mono.Contact.Test.EndPoint.Code.Fits.below.sum",
+   "Mono.Contact.Test.EndPoint.Code.Fits.below.term",
+   "Mono.Contact.Test.EndPoint.Nine.Fits.below.null",
+   "Mono.Contact.Test.EndPoint.Nine.Fits.below.sum",
+   "Mono.Contact.Test.EndPoint.Nine.Fits.below.term",
+   "Mono.Contact.Test.EndPoint.Orbit.finite.below.add",
+   "Mono.Contact.Test.EndPoint.Orbit.finite.below.atom",
+   "Mono.Contact.Test.EndPoint.Param.Fits.below.add",
+   "Mono.Contact.Test.EndPoint.Param.Fits.below.null",
+   "Mono.Contact.Test.EndPoint.Param.Fits.below.term",
+   "Mono.Contact.Test.Half.Bi.below.cons",
+   "Mono.Contact.Test.Half.Bi.below.nil",
+   "Mono.Contact.Test.Half.Moving.Reads.below.cons",
+   "Mono.Contact.Test.Half.Moving.Reads.below.nil",
+   "Mono.Contact.Test.SpinLine.Fits.below.cons",
+   "Mono.Contact.Test.SpinLine.Fits.below.nil",
+   "Mono.Contact.Test.SpinLine.Linear.below.cons",
+   "Mono.Contact.Test.SpinLine.Linear.below.nil",
+   "Mono.Join.AxisMark.Bands.below.add",
+   "Mono.Join.AxisMark.Bands.below.eigen",
+   "Mono.Join.ConeB.Packet.Writes.below.nil",
+   "Mono.Join.ConeB.Packet.Writes.below.one",
+   "Mono.Join.ConeB.Packet.Writes.below.sum",
+   "Mono.Join.ConeD.wordDec",
+   "Mono.Join.Macaulay.Residue.Cert.below.add",
+   "Mono.Join.Macaulay.Residue.Cert.below.div",
+   "Mono.Join.Macaulay.Residue.Cert.below.mul",
+   "Mono.Join.Macaulay.Residue.Cert.below.poly",
+   "Mono.Join.Macaulay.Residue.Cert.below.sub",
+   "Mono.Join.Macaulay.Residue.CertP.below.A",
+   "Mono.Join.Macaulay.Residue.CertP.below.B",
+   "Mono.Join.Macaulay.Residue.CertP.below.P",
+   "Mono.Join.Macaulay.Residue.CertP.below.Q",
+   "Mono.Join.Macaulay.Residue.CertP.below.const",
+   "Mono.Join.Macaulay.Residue.CertP.below.h",
+   "Mono.Join.Macaulay.Residue.CertP.below.minus",
+   "Mono.Join.Macaulay.Residue.CertP.below.negate",
+   "Mono.Join.Macaulay.Residue.CertP.below.one",
+   "Mono.Join.Macaulay.Residue.CertP.below.p",
+   "Mono.Join.Macaulay.Residue.CertP.below.plus",
+   "Mono.Join.Macaulay.Residue.CertP.below.power",
+   "Mono.Join.Macaulay.Residue.CertP.below.q",
+   "Mono.Join.Macaulay.Residue.CertP.below.times",
+   "Mono.Join.Macaulay.Residue.CertP.below.zero",
+   "Mono.Join.Macaulay.Residue.fact101",
+   "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.A",
+   "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.add"
+  ]
+ },
+ "other_additional_roots": [
+  "Ericksen.Plane.CollarChain.below.initial",
+  "Ericksen.Plane.CollarChain.below.step",
+  "Mono.Contact.Signed.Cycle.Chain.below.done",
+  "Mono.Contact.Signed.Cycle.Chain.below.step",
+  "Mono.Contact.Signed.Ends.below.done",
+  "Mono.Contact.Signed.Ends.below.step",
+  "Mono.Contact.Signed.Tower.below.root",
+  "Mono.Contact.Signed.Tower.below.step",
+  "Mono.Contact.Signed.Trace.below.done",
+  "Mono.Contact.Signed.Trace.below.step",
+  "Mono.Contact.Test.Divided.Fits.below.cons",
+  "Mono.Contact.Test.Divided.Fits.below.nil",
+  "Mono.Contact.Test.EndPoint.Code.Fits.below.null",
+  "Mono.Contact.Test.EndPoint.Code.Fits.below.sum",
+  "Mono.Contact.Test.EndPoint.Code.Fits.below.term",
+  "Mono.Contact.Test.EndPoint.Nine.Fits.below.null",
+  "Mono.Contact.Test.EndPoint.Nine.Fits.below.sum",
+  "Mono.Contact.Test.EndPoint.Nine.Fits.below.term",
+  "Mono.Contact.Test.EndPoint.Orbit.finite.below.add",
+  "Mono.Contact.Test.EndPoint.Orbit.finite.below.atom",
+  "Mono.Contact.Test.EndPoint.Param.Fits.below.add",
+  "Mono.Contact.Test.EndPoint.Param.Fits.below.null",
+  "Mono.Contact.Test.EndPoint.Param.Fits.below.term",
+  "Mono.Contact.Test.Half.Bi.below.cons",
+  "Mono.Contact.Test.Half.Bi.below.nil",
+  "Mono.Contact.Test.Half.Moving.Reads.below.cons",
+  "Mono.Contact.Test.Half.Moving.Reads.below.nil",
+  "Mono.Contact.Test.SpinLine.Fits.below.cons",
+  "Mono.Contact.Test.SpinLine.Fits.below.nil",
+  "Mono.Contact.Test.SpinLine.Linear.below.cons",
+  "Mono.Contact.Test.SpinLine.Linear.below.nil",
+  "Mono.Join.AxisMark.Bands.below.add",
+  "Mono.Join.AxisMark.Bands.below.eigen",
+  "Mono.Join.ConeB.Packet.Writes.below.nil",
+  "Mono.Join.ConeB.Packet.Writes.below.one",
+  "Mono.Join.ConeB.Packet.Writes.below.sum",
+  "Mono.Join.ConeD.wordDec",
+  "Mono.Join.Macaulay.Residue.Cert.below.add",
+  "Mono.Join.Macaulay.Residue.Cert.below.div",
+  "Mono.Join.Macaulay.Residue.Cert.below.mul",
+  "Mono.Join.Macaulay.Residue.Cert.below.poly",
+  "Mono.Join.Macaulay.Residue.Cert.below.sub",
+  "Mono.Join.Macaulay.Residue.CertP.below.A",
+  "Mono.Join.Macaulay.Residue.CertP.below.B",
+  "Mono.Join.Macaulay.Residue.CertP.below.P",
+  "Mono.Join.Macaulay.Residue.CertP.below.Q",
+  "Mono.Join.Macaulay.Residue.CertP.below.const",
+  "Mono.Join.Macaulay.Residue.CertP.below.h",
+  "Mono.Join.Macaulay.Residue.CertP.below.minus",
+  "Mono.Join.Macaulay.Residue.CertP.below.negate",
+  "Mono.Join.Macaulay.Residue.CertP.below.one",
+  "Mono.Join.Macaulay.Residue.CertP.below.p",
+  "Mono.Join.Macaulay.Residue.CertP.below.plus",
+  "Mono.Join.Macaulay.Residue.CertP.below.power",
+  "Mono.Join.Macaulay.Residue.CertP.below.q",
+  "Mono.Join.Macaulay.Residue.CertP.below.times",
+  "Mono.Join.Macaulay.Residue.CertP.below.zero",
+  "Mono.Join.Macaulay.Residue.fact101",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.A",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.add",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.h",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.lit",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.mul",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.p",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.pow",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.q",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.sub",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.t",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.u",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.v",
+  "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.zero",
+  "Mono.Join.Macaulay.TurnAxis.Code.Vanishing.below.add",
+  "Mono.Join.Macaulay.TurnAxis.Code.Vanishing.below.left",
+  "Mono.Join.Macaulay.TurnAxis.Code.Vanishing.below.lit",
+  "Mono.Join.Macaulay.TurnAxis.Code.Vanishing.below.right",
+  "Mono.Join.Orbit.Axial.Bi.below.X",
+  "Mono.Join.Orbit.Axial.Bi.below.Y",
+  "Mono.Join.Orbit.Axial.Bi.below.add",
+  "Mono.Join.Orbit.Axial.Bi.below.k",
+  "Mono.Join.Orbit.Axial.Bi.below.mul",
+  "Mono.Join.SectionJet.FourthOrder.Bijet.below.const",
+  "Mono.Join.SectionJet.FourthOrder.Bijet.below.step",
+  "Mono.Join.SectionJet.Jet.below.const",
+  "Mono.Join.SectionJet.Jet.below.horner",
+  "Mono.Join.Square.Hit.below.inside",
+  "Mono.Join.Square.Hit.below.step",
+  "Mono.Join.Turn.Residue.Cert.below.add",
+  "Mono.Join.Turn.Residue.Cert.below.div",
+  "Mono.Join.Turn.Residue.Cert.below.mul",
+  "Mono.Join.Turn.Residue.Cert.below.poly",
+  "Mono.Join.Turn.Residue.Cert.below.sub",
+  "Mono.Join.Turn.Residue.CertP.below.A",
+  "Mono.Join.Turn.Residue.CertP.below.B",
+  "Mono.Join.Turn.Residue.CertP.below.P",
+  "Mono.Join.Turn.Residue.CertP.below.Q",
+  "Mono.Join.Turn.Residue.CertP.below.W",
+  "Mono.Join.Turn.Residue.CertP.below.const",
+  "Mono.Join.Turn.Residue.CertP.below.h",
+  "Mono.Join.Turn.Residue.CertP.below.minus",
+  "Mono.Join.Turn.Residue.CertP.below.negate",
+  "Mono.Join.Turn.Residue.CertP.below.one",
+  "Mono.Join.Turn.Residue.CertP.below.p",
+  "Mono.Join.Turn.Residue.CertP.below.plus",
+  "Mono.Join.Turn.Residue.CertP.below.power",
+  "Mono.Join.Turn.Residue.CertP.below.q",
+  "Mono.Join.Turn.Residue.CertP.below.times",
+  "Mono.Join.Turn.Residue.CertP.below.zero",
+  "Mono.Join.connected_twist_free.he_not_axis",
+  "Mono.Leaves.Grid.Taylor.seriesCharZero",
+  "Mono.Leaves.Grid.Taylor.singleCharZero",
+  "Mono.Leaves.Revolve.Expr.Degree.below.h",
+  "Mono.Leaves.Revolve.Expr.Degree.below.lit",
+  "Mono.Leaves.Revolve.Expr.Degree.below.minus",
+  "Mono.Leaves.Revolve.Expr.Degree.below.plus",
+  "Mono.Leaves.Revolve.Expr.Degree.below.power",
+  "Mono.Leaves.Revolve.Expr.Degree.below.quot",
+  "Mono.Leaves.Revolve.Expr.Degree.below.times",
+  "Mono.Leaves.Revolve.Expr.Degree.below.x",
+  "Mono.Leaves.Revolve.Expr.Degree.below.zero",
+  "Mono.Leaves.Revolve.Helm.Bundle.below.atom",
+  "Mono.Leaves.Revolve.Helm.Bundle.below.plus",
+  "Mono.Leaves.Revolve.Helm.Tangent.Meter.below.add",
+  "Mono.Leaves.Revolve.Helm.Tangent.Meter.below.unit",
+  "Mono.Leaves.Revolve.Helm.nested.prime",
+  "Mono.Leaves.Revolve.Packed.below.atom",
+  "Mono.Leaves.Revolve.Packed.below.plus",
+  "Mono.Leaves.Revolve.Six.Bundle.below.atom",
+  "Mono.Leaves.Revolve.Six.Bundle.below.plus",
+  "Mono.Leaves.Revolve.Third.Book.below.add",
+  "Mono.Leaves.Revolve.Third.Book.below.unit",
+  "Mono.Leaves.Revolve.Third.Sail.Book.below.add",
+  "Mono.Leaves.Revolve.Third.Sail.Book.below.unit",
+  "Mono.Leaves.Separation.Spatial.below.add",
+  "Mono.Leaves.Separation.Spatial.below.congr",
+  "Mono.Leaves.Separation.Spatial.below.coord",
+  "Mono.Leaves.Separation.Spatial.below.mul",
+  "Mono.Leaves.Separation.Spatial.below.profile",
+  "Mono.Leaves.Seventh.slotFintype",
+  "Mono.Twist.Chisel.Writes.below.atom",
+  "Mono.Twist.Chisel.Writes.below.nil",
+  "Mono.Twist.Chisel.Writes.below.plus",
+  "Mono.Twist.Four.Writes.below.add",
+  "Mono.Twist.Four.Writes.below.single",
+  "Mono.Twist.Four.Writes.below.zero",
+  "Mono.Twist.Fourteen.Writes.below.add",
+  "Mono.Twist.Fourteen.Writes.below.single",
+  "Mono.Twist.Fourteen.Writes.below.zero",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Basic",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Basic.lit",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Good",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Good.add",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Good.mul",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Good.neg",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Good.num",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Good.sub",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Good.val",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Mark.below.add",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Mark.below.ind",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Mark.below.mul",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.Probe.Carry.Mark.below.num",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.SliceJet.Lane.Wide.below.nil",
+  "Mono.Twist.Frame.Pole.Ordinary.Direction.SliceJet.Lane.Wide.below.step",
+  "Mono.Twist.Frame.Pole.Single.charResidue",
+  "Mono.Twist.Frame.Pole.Tripod.tacticTripodMem",
+  "Mono.Twist.Frame.PolynomialScalar.below.add",
+  "Mono.Twist.Frame.PolynomialScalar.below.const",
+  "Mono.Twist.Frame.PolynomialScalar.below.linear",
+  "Mono.Twist.Frame.PolynomialScalar.below.mul",
+  "Mono.Twist.Hub.Below.below.gone",
+  "Mono.Twist.Hub.Below.below.step",
+  "Mono.Twist.Hub.Resonant.below.done",
+  "Mono.Twist.Hub.Resonant.below.up",
+  "Mono.Twist.Quartic.Writes.below.add",
+  "Mono.Twist.Quartic.Writes.below.single",
+  "Mono.Twist.Quartic.Writes.below.zero",
+  "Mono.Twist.Quintic.Writes.below.add",
+  "Mono.Twist.Quintic.Writes.below.single",
+  "Mono.Twist.Quintic.Writes.below.zero",
+  "Mono.Twist.Seven.Writes.below.add",
+  "Mono.Twist.Seven.Writes.below.single",
+  "Mono.Twist.Seven.Writes.below.zero",
+  "Mono.Twist.SixBit.Writes.below.add",
+  "Mono.Twist.SixBit.Writes.below.single",
+  "Mono.Twist.SixBit.Writes.below.zero",
+  "Mono.Twist.Sixteen.Writes.below.add",
+  "Mono.Twist.Sixteen.Writes.below.single",
+  "Mono.Twist.Sixteen.Writes.below.zero",
+  "Mono.Twist.SmallBox.Writes.below.atom",
+  "Mono.Twist.SmallBox.Writes.below.nil",
+  "Mono.Twist.SmallBox.Writes.below.plus",
+  "Mono.Twist.SpinBox.Writes.below.atom",
+  "Mono.Twist.SpinBox.Writes.below.nil",
+  "Mono.Twist.SpinBox.Writes.below.plus",
+  "Mono.Twist.Spindle.Writes.below.atom",
+  "Mono.Twist.Spindle.Writes.below.nil",
+  "Mono.Twist.Spindle.Writes.below.plus",
+  "Mono.Twist.Spoke.Writes.below.atom",
+  "Mono.Twist.Spoke.Writes.below.nil",
+  "Mono.Twist.Spoke.Writes.below.plus",
+  "Mono.Twist.Sprig.Writes.below.atom",
+  "Mono.Twist.Sprig.Writes.below.nil",
+  "Mono.Twist.Sprig.Writes.below.plus",
+  "Mono.Twist.Spur.Wide.Writes.below.atom",
+  "Mono.Twist.Spur.Wide.Writes.below.nil",
+  "Mono.Twist.Spur.Wide.Writes.below.plus",
+  "Mono.Twist.Ten.Writes.below.add",
+  "Mono.Twist.Ten.Writes.below.single",
+  "Mono.Twist.Ten.Writes.below.zero",
+  "Mono.Twist.Twelve.Writes.below.add",
+  "Mono.Twist.Twelve.Writes.below.single",
+  "Mono.Twist.Twelve.Writes.below.zero",
+  "Mono.Twist.Weight.Writes.below.add",
+  "Mono.Twist.Weight.Writes.below.single",
+  "Mono.Twist.Weight.Writes.below.zero"
+ ],
+ "header_examples_in_public_index": [
+  "Mono.Audit.collisionExample",
+  "Mono.Audit.distinct_lifts_same_record"
+ ],
+ "isotropic_premise": {
+  "public_theorems_naming_SmoothIsotropic": [
+   "Mono.Join.Classification.all_particles",
+   "Mono.Join.Classification.atlas_necessary",
+   "Mono.Join.Classification.body_atlas",
+   "Mono.Join.Classification.body_necessary",
+   "Mono.Join.Classification.compatibility",
+   "Mono.Join.Classification.experiments",
+   "Mono.Join.Classification.fixed_ball_atlas",
+   "Mono.Join.Classification.fixed_witness",
+   "Mono.Join.Classification.local_atlas",
+   "Mono.Join.Classification.nonrigid",
+   "Mono.Join.Classification.nonrigid_necessary",
+   "Mono.Join.Classification.subballs_atlas"
+  ],
+  "public_types_with_implication_into_listed": [
+   "Mono.Checkpoint.action_atlas_C3",
+   "Mono.Checkpoint.action_nonrigid",
+   "Mono.Checkpoint.atlas_split_C3",
+   "Mono.Checkpoint.double_return",
+   "Mono.Checkpoint.fixed_inputs_atlas_C3",
+   "Mono.Checkpoint.fixed_inputs_nonrigid",
+   "Mono.Checkpoint.geometric_atlas_C3",
+   "Mono.Checkpoint.geometric_necessity",
+   "Mono.Checkpoint.geometric_nonrigid",
+   "Mono.Checkpoint.marked_necessity",
+   "Mono.Checkpoint.moving_input_atlas_C3",
+   "Mono.Checkpoint.moving_input_nonrigid",
+   "Mono.Checkpoint.nonrigid_split",
+   "Mono.Checkpoint.patch_atlas_C3",
+   "Mono.Checkpoint.patch_nonrigid",
+   "Mono.Checkpoint.remaining_fixed",
+   "Mono.Checkpoint.remaining_varying",
+   "Mono.Checkpoint.simple_input_atlas_C3",
+   "Mono.Checkpoint.simple_input_nonrigid",
+   "Mono.Join.ShellAxis.smooth_body_iff",
+   "Mono.Join.ShellAxis.smooth_nonrigid_iff",
+   "Mono.Join.ShellAxis.smooth_rows",
+   "Mono.Join.chart_atlas_C3",
+   "Mono.Join.nonrigid_chart_iff",
+   "Mono.Join.observed_atlas_exact_iff",
+   "Mono.Join.observed_atlas_iff",
+   "Mono.Join.observed_atlas_small_iff",
+   "Mono.Join.smooth_cone",
+   "Mono.Join.smooth_divisor",
+   "Mono.Join.smooth_endpoints",
+   "Mono.Join.smooth_exceptional",
+   "Mono.Join.smooth_failure",
+   "Mono.Join.smooth_finite_order_iff",
+   "Mono.Join.smooth_marks_signed",
+   "Mono.Join.smooth_material_iff",
+   "Mono.Join.smooth_nonrigid_material_iff",
+   "Mono.Join.smooth_nonrigid_tangents_iff",
+   "Mono.Join.smooth_outgoing",
+   "Mono.Join.smooth_pressure_split",
+   "Mono.Join.smooth_sector_at",
+   "Mono.Join.smooth_single",
+   "Mono.Join.smooth_stationary",
+   "Mono.Join.smooth_tracks_signed",
+   "Mono.Join.smooth_twist_iff",
+   "Mono.Join.smooth_varied_iff",
+   "Mono.Mechanics.Listed.smooth_sector"
+  ]
+ },
+ "receipts": {
+  "attempts": 12535,
+  "failed_attempts": {
+   "-9": 36
+  },
+  "first_start_utc": "2026-12-27T02:16:03+00:00",
+  "last_start_utc": "2026-12-27T19:04:48+00:00",
+  "all_modules": {
+   "modules": 12499,
+   "cpu_hours_recorded": 65.12,
+   "object_bytes": 12411333072,
+   "largest_rss_kib": 6412380
+  },
+  "terminal_closure": {
+   "modules": 9223,
+   "cpu_hours_recorded": 37.25,
+   "object_bytes": 8088904296,
+   "largest_rss_kib": 5999308
+  }
+ },
+ "entry_point_import_cones": {
+  "MCJoin.FortyFour": {
+   "covers": "Theorem 11.2",
+   "modules": 83,
+   "cpu_hours_recorded": 0.17,
+   "object_bytes": 35426072,
+   "largest_rss_kib": 2549968
+  },
+  "MCJoin.Prescribed": {
+   "covers": "Theorem 13.1, prescribed placement",
+   "modules": 437,
+   "cpu_hours_recorded": 0.67,
+   "object_bytes": 144535552,
+   "largest_rss_kib": 2645812
+  },
+  "MCJoin.ObservedTable": {
+   "covers": "Table 8 with overlaps",
+   "modules": 467,
+   "cpu_hours_recorded": 0.71,
+   "object_bytes": 154343712,
+   "largest_rss_kib": 2645812
+  },
+  "MCJoin.CommonBall": {
+   "covers": "Lemma 24.1",
+   "modules": 94,
+   "cpu_hours_recorded": 0.18,
+   "object_bytes": 38289040,
+   "largest_rss_kib": 2549968
+  },
+  "MCJoin.RavelPhysical": {
+   "covers": "Theorem 32.1",
+   "modules": 8212,
+   "cpu_hours_recorded": 34.08,
+   "object_bytes": 7770047016,
+   "largest_rss_kib": 5999308
+  },
+  "MCJoin.FrameConclusion": {
+   "covers": "Theorem 28.1",
+   "modules": 9133,
+   "cpu_hours_recorded": 35.77,
+   "object_bytes": 8066411904,
+   "largest_rss_kib": 5999308
+  },
+  "MCJoin.RavelClassification": {
+   "covers": "Theorems 13.1 and 14.1, section 37",
+   "modules": 9131,
+   "cpu_hours_recorded": 35.67,
+   "object_bytes": 8065804328,
+   "largest_rss_kib": 5999308
+  },
+  "MCJoin.FixedNeighborhood": {
+   "covers": "Theorem 14.1 on all subballs",
+   "modules": 9132,
+   "cpu_hours_recorded": 35.78,
+   "object_bytes": 8065874664,
+   "largest_rss_kib": 5999308
+  }
+ },
+ "checks": [
+  {
+   "check": "Lean files",
+   "observed": 12500,
+   "expected": 12500,
+   "agree": true
+  },
+  {
+   "check": "configuration and pin files",
+   "observed": 12,
+   "expected": 12,
+   "agree": true
+  },
+  {
+   "check": "module names unique across projects",
+   "observed": 12500,
+   "expected": 12500,
+   "agree": true
+  },
+  {
+   "check": "modules reachable from Audit (driver excluded)",
+   "observed": 12499,
+   "expected": 12499,
+   "agree": true
+  },
+  {
+   "check": "import graph acyclic",
+   "observed": true,
+   "expected": true,
+   "agree": true
+  },
+  {
+   "check": "public declarations",
+   "observed": 69183,
+   "expected": 69183,
+   "agree": true
+  },
+  {
+   "check": "distinct public names",
+   "observed": 69183,
+   "expected": 69183,
+   "agree": true
+  },
+  {
+   "check": "public theorems",
+   "observed": 48810,
+   "expected": 48810,
+   "agree": true
+  },
+  {
+   "check": "index source lines that miss the declared name",
+   "observed": 0,
+   "expected": 0,
+   "agree": true
+  },
+  {
+   "check": "transcript groups",
+   "observed": 315,
+   "expected": 315,
+   "agree": true
+  },
+  {
+   "check": "uncompressed transcript bytes",
+   "observed": 1019947048,
+   "expected": 1019947048,
+   "agree": true
+  },
+  {
+   "check": "transcript lines",
+   "observed": 11387501,
+   "expected": 11387501,
+   "agree": true
+  },
+  {
+   "check": "transcript groups with exit 0",
+   "observed": 315,
+   "expected": 315,
+   "agree": true
+  },
+  {
+   "check": "theorem axiom reports found by scanning",
+   "observed": 48810,
+   "expected": 48810,
+   "agree": true
+  },
+  {
+   "check": "axiom-report names equal indexed theorems",
+   "observed": true,
+   "expected": true,
+   "agree": true
+  },
+  {
+   "check": "union of reported axioms",
+   "observed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "expected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "agree": true
+  },
+  {
+   "check": "axiom reports that differ from the index",
+   "observed": 0,
+   "expected": 0,
+   "agree": true
+  },
+  {
+   "check": "closure module rows",
+   "observed": 12500,
+   "expected": 12500,
+   "agree": true
+  },
+  {
+   "check": "safe roots listed by name",
+   "observed": 182654,
+   "expected": 182654,
+   "agree": true
+  },
+  {
+   "check": "distinct safe roots",
+   "observed": 175044,
+   "expected": 182654,
+   "agree": false
+  },
+  {
+   "check": "theorem constants among safe roots (receipt sum)",
+   "observed": 145082,
+   "expected": 145082,
+   "agree": true
+  },
+  {
+   "check": "closure logical axioms",
+   "observed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "expected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "agree": true
+  },
+  {
+   "check": "public names contained in safe roots",
+   "observed": 0,
+   "expected": 0,
+   "agree": true
+  },
+  {
+   "check": "runtime-only axiom rows",
+   "observed": 5832,
+   "expected": 5832,
+   "agree": true
+  },
+  {
+   "check": "unresolved runtime rows",
+   "observed": 1486300,
+   "expected": 1486300,
+   "agree": true
+  },
+  {
+   "check": "modules with a successful build receipt",
+   "observed": 12499,
+   "expected": 12499,
+   "agree": true
+  },
+  {
+   "check": "receipt source hashes equal archived source",
+   "observed": 0,
+   "expected": 0,
+   "agree": true
+  },
+  {
+   "check": "total successful object bytes",
+   "observed": 12411333072,
+   "expected": 12411333072,
+   "agree": true
+  }
+ ],
+ "mismatches": [
+  {
+   "check": "distinct safe roots",
+   "observed": 175044,
+   "expected": 182654,
+   "agree": false
+  }
+ ]
+}

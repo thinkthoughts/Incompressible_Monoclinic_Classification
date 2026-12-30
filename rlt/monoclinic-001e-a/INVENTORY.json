@@ -1,0 +1,728 @@
+{
+ "source": {
+  "commit": "f3ee6f1cbee971b332490dfb650b1ba795d7d4a1",
+  "tree": "e46df95d7cfdbceb9870523eb4618f494e150df7",
+  "tracked_files": 557,
+  "manifest_entries": 556
+ },
+ "archives": {
+  "Monoclinic-Lean-056.zip": {
+   "sha256": "cbea9e0fb7b39cc94a8219b77d56cb8629e9c7806ed1a73366a1750cc0751c27",
+   "matches_ASSETS": true,
+   "bytes": 50763387,
+   "members": 12512,
+   "duplicates": 0,
+   "missing": [],
+   "unexpected": [],
+   "unsafe_paths": [],
+   "crc_failure": null,
+   "uncompressed_bytes": 153015130
+  },
+  "Monoclinic-Prints-056.zip": {
+   "sha256": "618105b2cbb03b20cfe8e42f6449330492ae8c95d0b1569c81aa1cdb110c3d79",
+   "matches_ASSETS": true,
+   "bytes": 82008062,
+   "members": 630,
+   "duplicates": 0,
+   "missing": [],
+   "unexpected": [],
+   "unsafe_paths": [],
+   "crc_failure": null,
+   "uncompressed_bytes": 82099758
+  },
+  "Monoclinic-Kernel-056.zip": {
+   "sha256": "59c4ff96b7ddefb4d63745388656445acef58605b8b08953da185970549352cb",
+   "matches_ASSETS": true,
+   "bytes": 18216468,
+   "members": 5,
+   "duplicates": 0,
+   "missing": [],
+   "unexpected": [],
+   "unsafe_paths": [],
+   "crc_failure": null,
+   "uncompressed_bytes": 18218136
+  }
+ },
+ "pins": {
+  "Leaves": {
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "siblings": [],
+   "git": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+   }
+  },
+  "Twist": {
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "siblings": [
+    "mc_leaves"
+   ],
+   "git": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+   }
+  },
+  "Contact": {
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "siblings": [
+    "mc_twist",
+    "mc_leaves"
+   ],
+   "git": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+   }
+  },
+  "Mechanics": {
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "siblings": [
+    "mc_contact",
+    "mc_twist",
+    "mc_leaves"
+   ],
+   "git": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+   }
+  }
+ },
+ "projects": {
+  "Leaves": {
+   "lean_files": 1006,
+   "lines": 95746,
+   "bytes": 6828396,
+   "declarations": 10373,
+   "theorems": 6218
+  },
+  "Twist": {
+   "lean_files": 1043,
+   "lines": 82361,
+   "bytes": 6551448,
+   "declarations": 7604,
+   "theorems": 5218
+  },
+  "Contact": {
+   "lean_files": 1448,
+   "lines": 254856,
+   "bytes": 40205439,
+   "declarations": 8502,
+   "theorems": 5430
+  },
+  "Mechanics": {
+   "lean_files": 9003,
+   "lines": 862336,
+   "bytes": 99415072,
+   "declarations": 42704,
+   "theorems": 31944
+  }
+ },
+ "project_import_edges": {
+  "Contact -> Contact": 2837,
+  "Contact -> Leaves": 1,
+  "Contact -> Twist": 5,
+  "Leaves -> Leaves": 1567,
+  "Mechanics -> Contact": 1096,
+  "Mechanics -> Leaves": 458,
+  "Mechanics -> Mechanics": 17483,
+  "Mechanics -> Twist": 553,
+  "Twist -> Leaves": 10,
+  "Twist -> Twist": 1800
+ },
+ "module_coverage": {
+  "modules_with_public_declarations": 12473,
+  "modules_without_public_declarations": 27
+ },
+ "terminal_coverage": {
+  "entry": "MCJoin.Stage056",
+  "modules": 9223,
+  "modules_outside": 3276,
+  "public_declarations_inside": 51445,
+  "public_declarations_outside": 17738,
+  "public_theorems_outside": 12514
+ },
+ "entry_point_import_cones": {
+  "MCJoin.FortyFour": {
+   "covers": "Theorem 11.2",
+   "modules": 83,
+   "cpu_hours_recorded": 0.17,
+   "object_bytes": 35426072,
+   "largest_rss_kib": 2549968
+  },
+  "MCJoin.Prescribed": {
+   "covers": "Theorem 13.1, prescribed placement",
+   "modules": 437,
+   "cpu_hours_recorded": 0.67,
+   "object_bytes": 144535552,
+   "largest_rss_kib": 2645812
+  },
+  "MCJoin.ObservedTable": {
+   "covers": "Table 8 with overlaps",
+   "modules": 467,
+   "cpu_hours_recorded": 0.71,
+   "object_bytes": 154343712,
+   "largest_rss_kib": 2645812
+  },
+  "MCJoin.CommonBall": {
+   "covers": "Lemma 24.1",
+   "modules": 94,
+   "cpu_hours_recorded": 0.18,
+   "object_bytes": 38289040,
+   "largest_rss_kib": 2549968
+  },
+  "MCJoin.RavelPhysical": {
+   "covers": "Theorem 32.1",
+   "modules": 8212,
+   "cpu_hours_recorded": 34.08,
+   "object_bytes": 7770047016,
+   "largest_rss_kib": 5999308
+  },
+  "MCJoin.FrameConclusion": {
+   "covers": "Theorem 28.1",
+   "modules": 9133,
+   "cpu_hours_recorded": 35.77,
+   "object_bytes": 8066411904,
+   "largest_rss_kib": 5999308
+  },
+  "MCJoin.RavelClassification": {
+   "covers": "Theorems 13.1 and 14.1, section 37",
+   "modules": 9131,
+   "cpu_hours_recorded": 35.67,
+   "object_bytes": 8065804328,
+   "largest_rss_kib": 5999308
+  },
+  "MCJoin.FixedNeighborhood": {
+   "covers": "Theorem 14.1 on all subballs",
+   "modules": 9132,
+   "cpu_hours_recorded": 35.78,
+   "object_bytes": 8065874664,
+   "largest_rss_kib": 5999308
+  }
+ },
+ "build_receipts": {
+  "attempts": 12535,
+  "failed_attempts": {
+   "-9": 36
+  },
+  "first_start_utc": "2026-12-27T02:16:03+00:00",
+  "last_start_utc": "2026-12-27T19:04:48+00:00",
+  "all_modules": {
+   "modules": 12499,
+   "cpu_hours_recorded": 65.12,
+   "object_bytes": 12411333072,
+   "largest_rss_kib": 6412380
+  },
+  "terminal_closure": {
+   "modules": 9223,
+   "cpu_hours_recorded": 37.25,
+   "object_bytes": 8088904296,
+   "largest_rss_kib": 5999308
+  }
+ },
+ "schedule": {
+  "critical_path_hours_all": 2.46,
+  "critical_path_hours_terminal": 2.46,
+  "longest_import_chain": 247,
+  "note": "Recorded per-module seconds along the longest import chain. This bounds wall time from below on the audited machine, for any number of cores."
+ },
+ "public_kinds": {
+  "abbrev": 623,
+  "def": 18649,
+  "structure": 1023,
+  "theorem": 48810,
+  "inductive": 78
+ },
+ "axiom_sets_of_public_theorems": {
+  "Classical.choice Quot.sound propext": 41619,
+  "Quot.sound propext": 3219,
+  "propext": 3151,
+  "none": 788,
+  "Classical.choice propext": 18,
+  "Quot.sound": 12,
+  "Classical.choice": 3
+ },
+ "closure": {
+  "reachable_reported": 247072,
+  "reachable_names_released": 0,
+  "note": "The archive records 247,072 as a scalar. The visited names are absent, so this count and its membership need a fresh traversal.",
+  "row_kinds": {
+   "module": 12500,
+   "name-flags": 12500,
+   "runtime": 1578072,
+   "reachable": 1,
+   "axiom": 3,
+   "runtime-unresolved": 1486300,
+   "total": 1,
+   "unsafe-only": 5832
+  },
+  "additional_safe_roots": 105861,
+  "repeated_root_names": {
+   "names": 1754,
+   "extra_rows": 7610,
+   "all_equation_lemmas": true,
+   "repeats_within_one_module": 0,
+   "public_names_repeated": 0
+  }
+ },
+ "additional_roots_breakdown": {
+  "private_or_generated_pattern": 97967,
+  "structure_fields_or_constructors": 7546,
+  "auto_named_instances": 134,
+  "other": 214,
+  "other_examples": [
+   "Ericksen.Plane.CollarChain.below.initial",
+   "Ericksen.Plane.CollarChain.below.step",
+   "Mono.Contact.Signed.Cycle.Chain.below.done",
+   "Mono.Contact.Signed.Cycle.Chain.below.step",
+   "Mono.Contact.Signed.Ends.below.done",
+   "Mono.Contact.Signed.Ends.below.step",
+   "Mono.Contact.Signed.Tower.below.root",
+   "Mono.Contact.Signed.Tower.below.step",
+   "Mono.Contact.Signed.Trace.below.done",
+   "Mono.Contact.Signed.Trace.below.step",
+   "Mono.Contact.Test.Divided.Fits.below.cons",
+   "Mono.Contact.Test.Divided.Fits.below.nil",
+   "Mono.Contact.Test.EndPoint.Code.Fits.below.null",
+   "Mono.Contact.Test.EndPoint.Code.Fits.below.sum",
+   "Mono.Contact.Test.EndPoint.Code.Fits.below.term",
+   "Mono.Contact.Test.EndPoint.Nine.Fits.below.null",
+   "Mono.Contact.Test.EndPoint.Nine.Fits.below.sum",
+   "Mono.Contact.Test.EndPoint.Nine.Fits.below.term",
+   "Mono.Contact.Test.EndPoint.Orbit.finite.below.add",
+   "Mono.Contact.Test.EndPoint.Orbit.finite.below.atom",
+   "Mono.Contact.Test.EndPoint.Param.Fits.below.add",
+   "Mono.Contact.Test.EndPoint.Param.Fits.below.null",
+   "Mono.Contact.Test.EndPoint.Param.Fits.below.term",
+   "Mono.Contact.Test.Half.Bi.below.cons",
+   "Mono.Contact.Test.Half.Bi.below.nil",
+   "Mono.Contact.Test.Half.Moving.Reads.below.cons",
+   "Mono.Contact.Test.Half.Moving.Reads.below.nil",
+   "Mono.Contact.Test.SpinLine.Fits.below.cons",
+   "Mono.Contact.Test.SpinLine.Fits.below.nil",
+   "Mono.Contact.Test.SpinLine.Linear.below.cons",
+   "Mono.Contact.Test.SpinLine.Linear.below.nil",
+   "Mono.Join.AxisMark.Bands.below.add",
+   "Mono.Join.AxisMark.Bands.below.eigen",
+   "Mono.Join.ConeB.Packet.Writes.below.nil",
+   "Mono.Join.ConeB.Packet.Writes.below.one",
+   "Mono.Join.ConeB.Packet.Writes.below.sum",
+   "Mono.Join.ConeD.wordDec",
+   "Mono.Join.Macaulay.Residue.Cert.below.add",
+   "Mono.Join.Macaulay.Residue.Cert.below.div",
+   "Mono.Join.Macaulay.Residue.Cert.below.mul",
+   "Mono.Join.Macaulay.Residue.Cert.below.poly",
+   "Mono.Join.Macaulay.Residue.Cert.below.sub",
+   "Mono.Join.Macaulay.Residue.CertP.below.A",
+   "Mono.Join.Macaulay.Residue.CertP.below.B",
+   "Mono.Join.Macaulay.Residue.CertP.below.P",
+   "Mono.Join.Macaulay.Residue.CertP.below.Q",
+   "Mono.Join.Macaulay.Residue.CertP.below.const",
+   "Mono.Join.Macaulay.Residue.CertP.below.h",
+   "Mono.Join.Macaulay.Residue.CertP.below.minus",
+   "Mono.Join.Macaulay.Residue.CertP.below.negate",
+   "Mono.Join.Macaulay.Residue.CertP.below.one",
+   "Mono.Join.Macaulay.Residue.CertP.below.p",
+   "Mono.Join.Macaulay.Residue.CertP.below.plus",
+   "Mono.Join.Macaulay.Residue.CertP.below.power",
+   "Mono.Join.Macaulay.Residue.CertP.below.q",
+   "Mono.Join.Macaulay.Residue.CertP.below.times",
+   "Mono.Join.Macaulay.Residue.CertP.below.zero",
+   "Mono.Join.Macaulay.Residue.fact101",
+   "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.A",
+   "Mono.Join.Macaulay.TurnAxis.Code.Degree.below.add"
+  ]
+ },
+ "source_token_scan": {
+  "sorry": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "admit": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "native_decide": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "ofReduceBool": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "reduceBool": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "trustCompiler": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "skipKernelTC": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "implemented_by": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "csimp": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "extern": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "unsafe": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "opaque": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "addDecl": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "run_cmd": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "run_meta": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "elab": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "initialize": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "axiom": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "macro": {
+   "occurrences": 9,
+   "files": 7
+  },
+  "macro_rules": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "syntax": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "partial": {
+   "occurrences": 0,
+   "files": 0
+  },
+  "decide +kernel": {
+   "occurrences": 7674,
+   "files": 2272
+  },
+  "by decide": {
+   "occurrences": 14716,
+   "files": 2442
+  }
+ },
+ "isotropic_premise": {
+  "named": [
+   "Mono.Join.Classification.all_particles",
+   "Mono.Join.Classification.atlas_necessary",
+   "Mono.Join.Classification.body_atlas",
+   "Mono.Join.Classification.body_necessary",
+   "Mono.Join.Classification.compatibility",
+   "Mono.Join.Classification.experiments",
+   "Mono.Join.Classification.fixed_ball_atlas",
+   "Mono.Join.Classification.fixed_witness",
+   "Mono.Join.Classification.local_atlas",
+   "Mono.Join.Classification.nonrigid",
+   "Mono.Join.Classification.nonrigid_necessary",
+   "Mono.Join.Classification.subballs_atlas"
+  ],
+  "unfolded": {
+   "narrower or older isotropic input": 31,
+   "smooth two-trace implication, unfolded": 25
+  }
+ },
+ "terminal_entry_points": {
+  "Mono.Join.fortyfour": {
+   "source": "Mechanics/MCJoin/FortyFour.lean:12",
+   "part": 6,
+   "type_line": 4644,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.finite": {
+   "source": "Mechanics/MCJoin/Finite.lean:11",
+   "part": 43,
+   "type_line": 46307,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.prescribed_iff": {
+   "source": "Mechanics/MCJoin/Prescribed.lean:56",
+   "part": 109,
+   "type_line": 15065,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.prescribed_tangents_iff": {
+   "source": "Mechanics/MCJoin/ObservedTable.lean:16",
+   "part": 110,
+   "type_line": 16525,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.nonrigid_necessary": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:403",
+   "part": 315,
+   "type_line": 1026,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.nonrigid_converse": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:395",
+   "part": 315,
+   "type_line": 1001,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.nonrigid": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:407",
+   "part": 315,
+   "type_line": 1040,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.atlas_converse": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:384",
+   "part": 315,
+   "type_line": 968,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.local_atlas": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:416",
+   "part": 315,
+   "type_line": 1070,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.atlas_fixed_ball": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:390",
+   "part": 315,
+   "type_line": 985,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.fixed_ball_atlas": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:419",
+   "part": 315,
+   "type_line": 1082,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.atlas_on_subballs": {
+   "source": "Mechanics/MCJoin/FixedNeighborhood.lean:20",
+   "part": 315,
+   "type_line": 3241,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.subballs_atlas": {
+   "source": "Mechanics/MCJoin/FixedNeighborhood.lean:29",
+   "part": 315,
+   "type_line": 3262,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.body_necessary": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:465",
+   "part": 315,
+   "type_line": 1165,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.body_converse": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:458",
+   "part": 315,
+   "type_line": 1141,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.body_atlas": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:474",
+   "part": 315,
+   "type_line": 1186,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.experiments": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:477",
+   "part": 315,
+   "type_line": 1195,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.all_particles": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:480",
+   "part": 315,
+   "type_line": 1203,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.compatibility": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:485",
+   "part": 315,
+   "type_line": 1214,
+   "isotropic_premise_in_type": true,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.euclidean": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:314",
+   "part": 315,
+   "type_line": 867,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.euclidean_necessary": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:317",
+   "part": 315,
+   "type_line": 873,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.euclidean_converse": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:321",
+   "part": 315,
+   "type_line": 879,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.frame_theorem": {
+   "source": "Mechanics/MCJoin/FrameConclusion.lean:10",
+   "part": 315,
+   "type_line": 3282,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.calibrated_angles": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:323",
+   "part": 315,
+   "type_line": 885,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.rigid_criterion": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:398",
+   "part": 315,
+   "type_line": 1012,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.Classification.rigid_pressure": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:280",
+   "part": 315,
+   "type_line": 812,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.PressureSpin.Ravel.component": {
+   "source": "Mechanics/MCJoin/RavelPhysical.lean:40",
+   "part": 315,
+   "type_line": 2440,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.PressureSpin.Ravel.twist": {
+   "source": "Mechanics/MCJoin/RavelClassification.lean:26",
+   "part": 315,
+   "type_line": 343,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.PressureSpin.Ravel.five_column_rank": {
+   "source": "Mechanics/MCJoin/MeasuredRank.lean:28",
+   "part": 315,
+   "type_line": 3209,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.motion_pair": {
+   "source": "Mechanics/MCJoin/Paired.lean:32",
+   "part": 8,
+   "type_line": 8051,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  },
+  "Mono.Join.pair_exclusion": {
+   "source": "Mechanics/MCJoin/PairExclusion.lean:10",
+   "part": 43,
+   "type_line": 49659,
+   "isotropic_premise_in_type": false,
+   "logical_axioms": "Classical.choice Quot.sound propext"
+  }
+ },
+ "ericksen_seam": {
+  "ericksen_commit": "01f45c0de702b718703aeade8366584ecc1d0c2b",
+  "statement_file": {
+   "stage056": "fd5ceaed5b8dea0b762b4064224d451054cf389e02803b7a959dc8613dd0b3bb",
+   "ericksen": "fd5ceaed5b8dea0b762b4064224d451054cf389e02803b7a959dc8613dd0b3bb",
+   "identical": true
+  },
+  "ericksen_namespace_names_in_stage056": 2467,
+  "of_these_also_declared_in_ericksen_source": 2467,
+  "smoothness_of_law": {
+   "SmoothIsotropic premise": "ContDiffOn ℝ ∞ W Ω",
+   "Ericksen.Local.incompressible": "ContDiffOn ℝ 3 W Ω"
+  },
+  "ericksen_source_mentions": {
+   "incompressible_iff_six_trial_pressures": [
+    "lean/Ericksen/SixConstitutiveCriterion.lean"
+   ],
+   "six_trial_smooth": [
+    "lean/Ericksen/SixConstitutiveGerms.lean"
+   ],
+   "chart_classification": [
+    "lean-appendix-j/integration/PaperClassification.lean"
+   ]
+  },
+  "header_examples_in_public_index": [
+   "Mono.Audit.collisionExample",
+   "Mono.Audit.distinct_lifts_same_record"
+  ]
+ }
+}

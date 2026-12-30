@@ -1,0 +1,21 @@
+{
+ "label": "30-objects",
+ "command": [
+  "/srv/rlt-replay/r/venv/bin/python",
+  "-I",
+  "/srv/rlt-e-a/final/scripts/objects.py",
+  "src",
+  "evidence/objects.json"
+ ],
+ "cwd": "/srv/rlt-replay/r",
+ "started_utc": "2026-12-30T03:38:18+00:00",
+ "seconds": 0.16,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 48904,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/30-objects.txt",
+ "log_bytes": 68,
+ "log_sha256": "b929b08af43c218fc797cf719148c360c9df2cea0b5f5ce3b8d80417e61f8324"
+}

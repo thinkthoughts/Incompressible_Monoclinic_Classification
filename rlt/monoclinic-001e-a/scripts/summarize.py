@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""Write RESULTS.json and INVENTORY.json from the recorded evidence. Run before sealing."""
+import json
+from pathlib import Path
+D = Path(__file__).resolve().parent.parent; E = D/"evidence"
+L = lambda n: json.loads((E/n).read_text())
+def dig(o, p):
+    for k in p.split("/"): o = o[int(k)] if isinstance(o, list) else o[k]
+    return o
+def ev(*items): return [{"file": f, "at": a, "value": dig(L(f), a)} for f, a in items]
+O = []
+def ob(i, title, verdict, basis, evidence, runs=None, open_=None, also=None):
+    O.append({"id": i, "obligation": title, "verdict": verdict, "basis": basis, "runs": runs or {}, "evidence": evidence, **({"parts": also} if also else {}), "remaining": open_ or []})
+ob("E-A01", "Intake", "PASS", "Fresh checkout of the upstream commit by a non-root user; tree equal to the fork; licence, layout, pins and machine resources recorded.",
+   ev(("integrity.json","commit"),("integrity.json","tree"),("integrity.json","tracked_files"),("integrity.json","pins_agree")), {"01-fetch":0,"04-environment":0,"03-venv":1,"03b-venv":0})
+ob("E-A02", "Artifact integrity", "PASS", "Manifest run first on the untouched checkout, then an independent digest, member and path check of the tree and all three archives.",
+   ev(("integrity.json","manifest_entries"),("integrity.json","manifest_digest_failures"),("integrity.json","source_inventory_digest_failures"),*[("integrity.json",f"archives/Monoclinic-{x}-056.zip/{k}") for x in ("Lean","Prints","Kernel") for k in ("sha256","members","missing","unexpected")]), {"02-manifest":0,"16-integrity":0})
+ob("E-A03", "Architecture", "PASS", "Project, import and entry-point inventory recomputed from the Lean text.",
+   ev(*[("accounting.json",f"projects/{p}/lean_files") for p in ("Leaves","Twist","Contact","Mechanics")],("accounting.json","terminal_coverage/modules"),("accounting.json","terminal_coverage/modules_outside"),("accounting.json","terminal_coverage/public_theorems_outside"),("integrity.json","schedule/longest_import_chain")), {"06-lean-source":0})
+ob("E-A04", "Declaration accounting", "PASS", "Every count that the released files can support was recomputed. One mismatch is reported: safe roots are module-by-name rows, 175,044 distinct names.",
+   ev(("accounting.json","mismatches/0/observed"),("accounting.json","mismatches/0/expected"),("accounting.json","closure/repeated_root_names/extra_rows"),("accounting.json","closure/repeated_root_names/all_equation_lemmas"),("accounting.json","header_examples_in_public_index"),("accounting.json","closure/reachable_reported"),("accounting.json","closure/reachable_names_released")), {"11b-account":1},
+   ["The 247,072 reachable constants are recorded as one number, without names. Recounting them needs a fresh traversal."], {"reachable constant count": "UNSUPPORTED by the released data"})
+ob("E-A05", "Evidence replay", "PASS", "Index, source, archived evidence, review, selected check and all 24 calculation groups under the pinned Python packages; nine controls on the checker.",
+   ev(("replays.json","summary/passed"),("replays.json","summary/commands"),("replays.json","summary/identical_after_masking"),("controls.json","all_as_expected")), {"05-lean-index":0,"06-lean-source":0,"07-evidence":0,"08-review":0,"09-check":0,"10-replay":0,"13-controls":0,"14-compare-replays":0},
+   ["`make exact`: this machine has TeX Live 2023, the record asks for the Debian 13 TeX environment."], {"make exact": "NOT_RUN"})
+ob("E-A06", "Mathematical map", "PASS", "Principal printed claims, the 50 comparisons and the exact types read and mapped in CLAIM-MAP.tsv, with direction and assumptions. An overview by an AI reader; semantic equivalence stays a question for mathematicians.",
+   ev(("hypotheses.json","terminal/Mono.Join.fortyfour/isotropic_premise_in_type"),("hypotheses.json","terminal/Mono.Join.Classification.frame_theorem/isotropic_premise_in_type"),("hypotheses.json","terminal/Mono.Join.PressureSpin.Ravel.component/isotropic_premise_in_type"),("hypotheses.json","terminal/Mono.Join.Classification.body_converse/isotropic_premise_in_type"),("hypotheses.json","terminal/Mono.Join.Classification.body_necessary/isotropic_premise_in_type"),("hypotheses.json","terminal/Mono.Join.Classification.subballs_atlas/isotropic_premise_in_type")), {"12-hypotheses":0})
+ob("E-A07", "Trust boundary", "PASS", "Logical axioms, explicit premises, runtime inventory and the reach of the public checker recorded separately.",
+   ev(("accounting.json","axiom_sets_of_public_theorems"),("accounting.json","source_token_scan/sorry/occurrences"),("accounting.json","source_token_scan/native_decide/occurrences"),("accounting.json","source_token_scan/axiom/occurrences"),("accounting.json","source_token_scan/skipKernelTC/occurrences"),("accounting.json","source_token_scan/decide +kernel/occurrences"),("interface.json","statement_file/identical"),("interface.json","smoothness_of_law"),("interface.json","ericksen_namespace_names_in_stage056"),("interface.json","theorems_naming_analyticConstraintInterior/count"),("interface.json","theorems_naming_analyticConstraintInterior/inside_terminal_import_cone"),("interface.json","theorems_with_unfolded_isotropic_premise/count")), {"15-interface":0},
+   ["SmoothIsotropic is an assumption of general necessity. No joint build with the Ericksen project exists."])
+ob("E-A08", "Independent replay readiness", "PASS", "The assessment is complete. A bounded probe compiled the 83-module cone of Theorem 11.2 and ran two further kernels on four small exports.",
+   ev(("fresh_cone.json","modules"),("fresh_cone.json","comparison"),("objects.json","fresh_objects"),("objects.json","identical_to_receipts"),("accounting.json","receipts/all_modules/cpu_hours_recorded"),("accounting.json","receipts/all_modules/object_bytes"),("accounting.json","receipts/terminal_closure/cpu_hours_recorded"),("integrity.json","schedule/critical_path_hours_all")), {"20-elan":1,"20b-toolchain":0,"21-lean-unpack":0,"22-lean-cache":0,"23-lake-fortyfour":0,"28-fresh-cone":0,"30-objects":0,"25-exporter":0,"26-nanoda":0,"27-oxilean":101,"27b-oxilean":0,"29-kernel-probe":0,"29b-kernel-probe":0,"29c-kernel-probe":0},
+   ["Fresh Lean verification of the other 12,416 modules, which include every step of Theorems 28.1, 32.1, 13.1 and 14.1 beyond the probe.", "Large exports to Nanoda and OxiLean."], {"full cold build": "NOT_RUN, excluded by the assignment", "large export": "NOT_RUN, excluded by the assignment"})
+ob("E-A09", "Acceptance and handoff", "PASS", "Report, results, scripts, receipts, run sheet and manifest delivered; a clean replay from an empty directory was rehearsed on this machine.", [], {}, ["Independent acceptance on another machine."], {"independent acceptance": "NOT_RUN"})
+R = {"assignment": "RLT-MONOCLINIC-001E-A", "role": "developer candidate, awaiting independent acceptance", "upstream_commit": L("integrity.json")["commit"],
+  "specification": "thinkthoughts/Incompressible_Monoclinic_Classification_PreLean@6157a2cb5a378cc6e637817978859175564aeb3b:RLT-MONOCLINIC-001E-A.md",
+  "verdict_vocabulary": {"PASS": "the stated criterion was met and is backed by the listed evidence", "FAIL": "the criterion was tested and missed", "UNSUPPORTED": "the released data or tool cannot decide it", "TIMEOUT": "stopped at its time limit", "BLOCKED": "a prerequisite was unavailable", "NOT_RUN": "left undone, with the reason"},
+  "obligations": O,
+  "findings": [
+   {"id": "F1", "class": "documentation", "status": "confirmed", "where": "lean/README.md line 35; kernel/Scope.md", "text": "The two header examples are rows 153 and 154 of the public index, and one is among the 48,810 theorems. The text places them outside it, and Scope.md counts them twice in 69,183 + 2 + 113,469. The additional roots are 113,471 rows."},
+   {"id": "F2", "class": "documentation", "status": "confirmed", "where": "lean/README.md; kernel/Scope.md", "text": "182,654 safe roots and 145,082 theorem constants count module-by-name rows. 1,754 equation lemmas were generated in several modules, giving 7,610 repeated rows. Distinct names: 175,044."},
+   {"id": "F3", "class": "tooling", "status": "confirmed", "where": "lean/check.py, final message of kernel()", "text": "The numbers 182,654 and 247,072 are literal text in the success message. After a consistent change of the recorded total to 247,000 the checker still printed 247,072 (control B2). SHA256SUMS catches the change."},
+   {"id": "Q1", "class": "open question", "status": "for discussion", "where": "SmoothIsotropic; Ericksen.Local.necessity", "text": "Stage 056 assumes balance for smooth laws only. The Ericksen statement assumes it for every C3 law. The stage 056 premise is therefore the stronger implication, and a connecting lemma is needed."},
+   {"id": "Q2", "class": "open question", "status": "for discussion", "where": "Ericksen namespace", "text": "All 2,467 public Ericksen names in Stage 056 are also declared in the Ericksen project, so a joint import needs one copy removed or renamed."}],
+  "disclosure": {"executor": "Claude Opus 5.6 (Anthropic), one session, 29 December 2026", "exposure": "The executor read upstream documentation, scripts and reports before and during the audit, and the RLT specification. It did not open the RLT Theorem A.2 note.", "reused": "Compiled mathlib objects at c44e0c8e came from the public mathlib cache and were not rebuilt."}}
+(D/"RESULTS.json").write_text(json.dumps(R, indent=1, ensure_ascii=False) + "\n")
+a, g, h, i = L("accounting.json"), L("integrity.json"), L("hypotheses.json"), L("interface.json")
+inv = {"source": {k: g[k] for k in ("commit","tree","tracked_files","manifest_entries")}, "archives": g["archives"], "pins": g["pins"],
+  "projects": {p: {**a["projects"][p], **a["public_by_project"][p]} for p in a["projects"]}, "project_import_edges": a["project_import_edges"], "module_coverage": a["module_coverage"], "terminal_coverage": a["terminal_coverage"],
+  "entry_point_import_cones": a["entry_point_import_cones"], "build_receipts": a["receipts"], "schedule": g["schedule"], "public_kinds": a["public_kinds"], "axiom_sets_of_public_theorems": a["axiom_sets_of_public_theorems"],
+  "closure": a["closure"], "additional_roots_breakdown": a["additional_roots_breakdown"], "source_token_scan": {k: {x: v[x] for x in ("occurrences","files")} for k, v in a["source_token_scan"].items()},
+  "isotropic_premise": {"named": h["isotropic"]["named"], "unfolded": h["isotropic"]["unfolded_by_shape"]}, "terminal_entry_points": {n: {k: t[k] for k in ("source","part","type_line","isotropic_premise_in_type","logical_axioms")} for n, t in h["terminal"].items()}, "ericksen_seam": {k: v for k, v in i.items() if not k.startswith("theorems")}}
+(D/"INVENTORY.json").write_text(json.dumps(inv, indent=1, ensure_ascii=False) + "\n")
+print(*(o["id"] + " " + o["verdict"] for o in O))

@@ -1,0 +1,25 @@
+{
+ "label": "15-interface",
+ "command": [
+  "/srv/rlt-replay/r/venv/bin/python",
+  "-I",
+  "/srv/rlt-e-a/final/scripts/interface.py",
+  "src",
+  "x",
+  "ericksen",
+  "evidence/accounting.json",
+  "evidence/hypotheses.json",
+  "evidence/interface.json"
+ ],
+ "cwd": "/srv/rlt-replay/r",
+ "started_utc": "2026-12-30T03:15:47+00:00",
+ "seconds": 2.81,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 129836,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/15-interface.txt",
+ "log_bytes": 2425,
+ "log_sha256": "30fc5d18cf1e216d8883ec2cd5e1bead6b0f39e74602bbc6baa77d36a7e864f3"
+}

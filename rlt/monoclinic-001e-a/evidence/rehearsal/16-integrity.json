@@ -1,0 +1,22 @@
+{
+ "label": "16-integrity",
+ "command": [
+  "/srv/rlt-replay/r/venv/bin/python",
+  "-I",
+  "/srv/rlt-e-a/final/scripts/integrity.py",
+  "src",
+  "x",
+  "evidence/integrity.json"
+ ],
+ "cwd": "/srv/rlt-replay/r",
+ "started_utc": "2026-12-30T03:13:22+00:00",
+ "seconds": 3.83,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 286116,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/16-integrity.txt",
+ "log_bytes": 1498,
+ "log_sha256": "6fbad850e0a40f11548e1f8ffdcd862c7d99fdae8df59f3e60849f05c9e4b42d"
+}

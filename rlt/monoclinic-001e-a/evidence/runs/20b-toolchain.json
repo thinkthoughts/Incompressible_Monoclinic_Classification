@@ -1,0 +1,19 @@
+{
+ "label": "20b-toolchain",
+ "command": [
+  "bash",
+  "-c",
+  "set -e; cd dl; curl -sSfL -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst; sha256sum lean.tar.zst; ls -l lean.tar.zst; python - <<E\nimport zstandard,tarfile\ntarfile.open(fileobj=zstandard.ZstdDecompressor().stream_reader(open(\"lean.tar.zst\",\"rb\")),mode=\"r|\").extractall(\"tc\",filter=\"tar\")\nE\nmkdir -p $ELAN_HOME/toolchains; mv tc/lean-4.19.0-linux $ELAN_HOME/toolchains/leanprover--lean4---v4.19.0; cd ../src/build/lean056/Mechanics; lean --version; lake --version; du -sh $ELAN_HOME"
+ ],
+ "cwd": "/srv/rlt-e-a",
+ "started_utc": "2026-12-30T02:42:23+00:00",
+ "seconds": 11.2,
+ "exit": 0,
+ "timed_out": false,
+ "max_child_rss_kib": 65344,
+ "uid": 30033,
+ "machine": "x86_64",
+ "log": "logs/20b-toolchain.txt",
+ "log_bytes": 294,
+ "log_sha256": "c059cf25d7258a56204f0f989a8aaa10582342467def11cbd80d8216d95d0886"
+}

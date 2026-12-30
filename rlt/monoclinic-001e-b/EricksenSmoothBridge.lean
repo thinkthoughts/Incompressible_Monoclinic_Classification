@@ -22,7 +22,7 @@ def smoothUniversal (c : Chart) : Prop :=
 
 theorem smooth_to_six (c : Chart) (h : smoothLawBalance c) :
     ∀ i : Fin 6, ∃ p : V → ℝ,
-      pressureBalances (elastic c (sixTrialEnergy i)) p (placed c c.base.coords) := by
+      pressureBalances (elastic c (sixTrialEnergy i)) p (Ericksen.Phase.placed c c.base.coords) := by
   intro i
   obtain ⟨p,N,op,mem,_,eq⟩ := h univ (sixTrialEnergy i) isOpen_univ
     (mem_univ _) (six_trial_smooth i).contDiffOn
